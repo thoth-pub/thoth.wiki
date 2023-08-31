@@ -103,12 +103,13 @@ There are several databases of institution identifiers. The largest is GRID (98,
 * [[ISNI]]*
 
 ### Subject Identifiers
-Most subject identifiers are copyrighted schemata with limited reach, especially the schemes of [[Bowker]] and [[Amazon]]. The only open standard is [[Thema]].
+Most subject identifiers are copyrighted schemata with limited reach, especially the schemes of [[Bowker]] and [[KDP]]. The only open standard is [[Thema]].
 
 * [[BIC]]^ (superseded by [[Thema]])
 * [[BISAC]]^
 * [[Bowker]]
 * [[FAST]]
+* [[KDP]]
 * [[LCC]]
 * [[Thema]]^
 
