@@ -9,8 +9,10 @@
 * Content files: [[PDF]]
 * Metadata format: manually filling the online form
 
+[Submission guidelines](https://kdp.amazon.com/en_US/help/topic/G201857950)
+
 ## Subject Identifiers
 
-The classification of Kindle Digital Publishing maps by and large directly onto the [[BISAC]] subject classification, but has a different subdivision of categories.
+The classification of Kindle Digital Publishing maps by and large directly onto the [[BISAC]] subject classification, but has a different subdivision of [categories](https://kdp.amazon.com/en_US/help/topic/G200652170).
 
 ## Ebooks
