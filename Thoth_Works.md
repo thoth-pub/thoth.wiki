@@ -344,7 +344,8 @@ For BISAC, there is a [BISAC-to-Thema translator](https://bisactothema.bibliosha
 
 ### Subject Ordinal (_Required if Subject has been added_)
 
-Integer determining the order codes or keywords.
+Integer determining the order codes or keywords. 
+Ordinals increase per Subject Code type.
 
 ## Issues (_Optional, relevant to Series_)
 
