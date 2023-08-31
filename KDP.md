@@ -1,1 +1,1 @@
-The classification of [[[Kindle Digital Publishing (KDP)]] maps by and large directly onto the [[BISAC]] subject classification, but has a different subdivision of categories.
+The classification of [[Kindle Digital Publishing (KDP)]] maps by and large directly onto the [[BISAC]] subject classification, but has a different subdivision of categories.
