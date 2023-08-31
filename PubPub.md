@@ -1,0 +1,3 @@
+[PubPub](https://www.pubpub.org/) is an open source publishing platform developed by the [Knowledge Futures Group](https://www.knowledgefutures.org/).
+
+> PubPub supports over three thousand communities, from peer-reviewed scholarly journals and books to novel community publishing experiments, and everything in between. These communities are created and maintained by university presses, society publishers, library publishers, independent scholar-led publishers, academic departments, research labs, ad-hoc communities, individuals, and many others. PubPub provides infrastructure for each part of the publishing process, from drafting documents, conducting peer review, and hosting entire journal and book websites to collecting and displaying reader feedback and analytics.
