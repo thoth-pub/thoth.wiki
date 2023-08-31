@@ -194,7 +194,7 @@ Check the [List of National and State Libraries](https://en.wikipedia.org/wiki/L
 ### Consumer Ebook Platforms
 
 * [[Google Play Books]]*
-* [[Kindle]]
+* [[Kindle Digital Publishing (KDP)]]
 * [[Kobo]]
 * [[Nook]]
 
