@@ -1,0 +1,1 @@
+The KDP (Kindle Digital Publishing) classification maps by and large on the [[BISAC]] subject classification, but has a different subdivision of categories.
