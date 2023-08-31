@@ -332,7 +332,11 @@ Publishing platforms allow authors, editors, and publishers to collaborate in a 
 
 # Print Book Distributors
 
-There are basically only two main print book distributors available to OA publishers who wish to use print-on-demand for their hardcopy publications, [[Kindle Digital Publishing]] and [[Ingram Lightning Source]]. Both require the manual input of metadata upload of print-ready PDF files without apparent batch or automated upload options. 
+Print Book Distributors allow both authors and publisher to publish print-on-demand hardcopies. They require the manual input of metadata upload of print-ready PDF files without apparent batch or automated upload options. 
+
+* [[Ingram Lightning Source]]
+* [[Kindle Digital Publishing]]
+* [[Lulu]]
 
 # OER
 
