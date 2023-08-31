@@ -323,7 +323,7 @@ All currently available bibliographic management platforms support import from [
 Publishing platforms allow authors, editors, and publishers to collaborate in a digital, in-browser environment, with a potential to radically transform publishing production pipelines.
 
 * [[Fulcrum]]
-* [[Kotahi]] (formerly [[Editoria]])
+* [[Kotahi]] (formerly Editoria)
 * [[Manifold]]
 * [[Open Monograph Press]] (PKP)
 * [[Pressbooks]]
