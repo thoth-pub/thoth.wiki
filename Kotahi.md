@@ -1,3 +1,3 @@
-[Kotahi](https://kotahi.community/) is an open source publishing platform developed by the Coko Foundation.
+[Kotahi](https://kotahi.community/) is an open source publishing platform developed by the [Coko Foundation](https://coko.foundation/).
 
 > Kotahi is a state-of-the-art scholarly publishing platform developed by Coko. Our open-source software supports multiple end-to-end workflows making it the perfect solution for publishers large and small. We offer smooth data migrations, swift handling of feature requests, and hands-on support to ensure that the platform is configured to meet your needs.
