@@ -28,22 +28,22 @@ These MARC record files can be used by libraries to integrate a publisher's whol
 
 ### MARC21record
 
-* Mattering Press: [Mattering Press' books](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/17d701c1-307e-4228-83ca-d8e90d7b87a6)
-* meson press: [meson press books](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/f0ae98da-c433-45b8-af3f-5c709ad0221b)
-* White Horse Press: [White Horse Press' books](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/ba67afbb-2b43-4ef8-b1cc-d7333706d54e)
-* Open Book Publishers: [OBP books](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/85fd969a-a16c-480b-b641-cb9adf979c3b)
-* punctum books: [punctum books](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/9c41b13c-cecc-4f6a-a151-be4682915ef5)
-* African Minds: [African Minds' books](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/b61217e4-3134-4bfe-8695-30e047ed3f57)
-* mediastudies.press: [mediastudies.press' books](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/4ab3bec2-c491-46d4-8731-47a5d9b33cc5)
+* Mattering Press: [MARC21 record of Mattering Press' catalogue](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/17d701c1-307e-4228-83ca-d8e90d7b87a6)
+* meson press: [MARC21 record of meson press' catalogue](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/f0ae98da-c433-45b8-af3f-5c709ad0221b)
+* White Horse Press: [MARC 21 record of White Horse Press' catalogue](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/ba67afbb-2b43-4ef8-b1cc-d7333706d54e)
+* Open Book Publishers: [MARC21 record of OBP catalogue](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/85fd969a-a16c-480b-b641-cb9adf979c3b)
+* punctum books: [MARC21 record of punctum's catalogue](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/9c41b13c-cecc-4f6a-a151-be4682915ef5)
+* African Minds: [MARC21 record of African Minds' catalogue](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/b61217e4-3134-4bfe-8695-30e047ed3f57)
+* mediastudies.press: [MARC21 record of mediastudies.press' catalogue](https://export.thoth.pub/specifications/marc21record%3A%3Athoth/publisher/4ab3bec2-c491-46d4-8731-47a5d9b33cc5)
 
 ### BibTeX (to import a publisher's catalogue e.g. in Zotero)
 
-* Mattering Press: [Mattering Press' books](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/17d701c1-307e-4228-83ca-d8e90d7b87a6)
-* meson press: [meson press books](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/f0ae98da-c433-45b8-af3f-5c709ad0221b)
-* White Horse Press: [White Horse Press' books](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/ba67afbb-2b43-4ef8-b1cc-d7333706d54e)
-* Open Book Publishers: [OBP books](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/85fd969a-a16c-480b-b641-cb9adf979c3b)
-* punctum books: [punctum books](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/9c41b13c-cecc-4f6a-a151-be4682915ef5)
-* African Minds: [African Minds' books](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/b61217e4-3134-4bfe-8695-30e047ed3f57)
-* mediastudies.press: [mediastudies.press' books](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/4ab3bec2-c491-46d4-8731-47a5d9b33cc5)
+* Mattering Press: [BibTeX, Mattering Press' catalogue](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/17d701c1-307e-4228-83ca-d8e90d7b87a6)
+* meson press: [BibTeX, meson press' catalogue](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/f0ae98da-c433-45b8-af3f-5c709ad0221b)
+* White Horse Press: [BibTeX, White Horse Press' catalogue](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/ba67afbb-2b43-4ef8-b1cc-d7333706d54e)
+* Open Book Publishers: [BibTeX, OBP catalogue](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/85fd969a-a16c-480b-b641-cb9adf979c3b)
+* punctum books: [BibTeX, punctum books catalogue](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/9c41b13c-cecc-4f6a-a151-be4682915ef5)
+* African Minds: [BibTeX, African Minds' catalogue](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/b61217e4-3134-4bfe-8695-30e047ed3f57)
+* mediastudies.press: [BibTeX, mediastudies.press' catalogue](https://export.thoth.pub/specifications/bibtex%3A%3Athoth/publisher/4ab3bec2-c491-46d4-8731-47a5d9b33cc5)
 
 Other formats such as JSON or KBART also available, don't hesitate to get in touch via info@thoth.pub
