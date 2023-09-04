@@ -130,6 +130,7 @@ The following categorization in **Content Platforms and Distributors** and **Cat
 
 | Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
 | :---                            | :---          | :---          |:---|:---    |:---         |
+| [[Baobab ebooks]]*^              | Commercial    | Y             | Y  | Y      | ?        |
 | [[EBSCO ebooks]]*^              | Commercial    | Y             | Y  | Y      | Push        |
 | [[JSTOR]]*^                     | Non-Profit    | Y             | Y  | Y      | Push        |
 | [[Project MUSE]]*^              | Non-Profit    | Y             | Y  | Y      | Push        |
