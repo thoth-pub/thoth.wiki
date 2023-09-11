@@ -1,4 +1,4 @@
-Archival Resource Keys (ARKs) serve as persistent identifiers [...] for information objects. Among other things, they aim to be web addresses (URLs) that don’t return 404 Page Not Found errors. 
+**Archival Resource Keys** (ARKs) serve as persistent identifiers [...] for information objects. Among other things, they aim to be web addresses (URLs) that don’t return 404 Page Not Found errors. 
 
 [The ARK Alliance](https://arks.org/) is an open global community supporting the ARK infrastructure on behalf of research and scholarship.
 
