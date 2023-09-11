@@ -74,6 +74,10 @@ Persistent identifiers allow the unique identification of an [[object]] such as 
 * [[LCCN]]^
 * [[OAI Identifier]]
 * [[OCLC Number]]^
+* [[ARK]]
+* [[URN]]
+* [[PURL]]
+* [[Handle]]
 
 #### DOI Registration Agencies
 * [[CrossRef]]*^
