@@ -176,6 +176,7 @@ The following categorization in **Content Platforms and Distributors** and **Cat
 | Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
 | :---                            | :---          | :---          |:---|:---    |:---         |
 | [[Aaaaarg.fail]]*               | Shadow        | N             | Y  | Y      | Push        |
+| [[Anna’s Archive]]              | Shadow        | N             | ?  | ?      | ?        |
 | [[Library Genesis]]*            | Shadow        | N             | Y  | Y      | Push        |
 | [[Memory of the World]]*        | Shadow        | N             | Y  | Y      | Push        |
 
