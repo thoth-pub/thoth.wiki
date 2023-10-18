@@ -160,6 +160,7 @@ The following categorization in **Content Platforms and Distributors** and **Cat
 | [[Standard Ebooks]]             | Non-Profit    | ?             | Y  | Y      | ?           |
 | [[TOME]] (figshare)             | Non-Profit    | ?             | Y  | Y      | ?           |
 | [[UC Digitalis]]                |               |               |    |        |             |
+| [[Ulibros]]                     | Non-Profit    | N             | Y  | N      | ?        |
 | [[Verdensbiblioteket]]          | Non-Profit    | N             | Y  | N      | ?        |
 | [[Wikibooks]]                   | Non-Profit    | N             | Y  | N      | ?        |
 | [[Wikisource]]                  | Non-Profit    | N             | Y  | N      | ?        |
