@@ -1,0 +1,1 @@
+[mEDRA](https://www.medra.org/en/who.htm) is a DOI Registration Agency (DOI RA) officially appointed by the [International DOI Foundation](http://www.doi.org/) on 1st July 2003 and provides DOI registration services to publishers, academic institutions, research centres and intermediaries in Italy, in the EU market and internationally.
