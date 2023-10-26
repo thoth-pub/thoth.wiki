@@ -31,14 +31,14 @@ Metadata formats are the formats in which the [[metadata]] of an [[object]] are 
 * [[JSON]]^
   * [[commonmeta.org]]
 * [[MAB2]]
-* [[MARC 21]]
+* [[MARC 21]]^
 * [[RDF]]
   * [[BIBFRAME 2.0]]*
   * [[SKOS]]
 * [[Rioxx]]
 * [[XML]]
   * [[MABXML]]
-  * [[MARCXML]]*
+  * [[MARCXML]]*^
   * [[ONIX 2.1]]*^
   * [[ONIX 3.0]]*^
   * [[BITS XML]]
@@ -46,8 +46,7 @@ Metadata formats are the formats in which the [[metadata]] of an [[object]] are 
 * [[WikiData]]
   * [[WikiCite]]
 
-
-## Feed Formats
+### Feed Formats
 
 * [[XML]]
   * [[OAI-PMH]]
@@ -115,7 +114,7 @@ Most subject identifiers are copyrighted schemata with limited reach, especially
 * [[BISAC]]^
 * [[Bowker]]
 * [[FAST]]
-* [[Kindle Digital Publishing]]
+* [[Kindle Digital Publishing]] (variant of [[BISAC]])
 * [[LCC]]
 * [[Thema]]^
 
@@ -132,32 +131,27 @@ The following categorization in **Content Platforms and Distributors** and **Cat
 
 ## Content Platforms
 
-### Ebook Aggregators
+### Content Repositories
 
 | Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
 | :---                            | :---          | :---          |:---|:---    |:---         |
 | [[Baobab ebooks]]*^              | Commercial    | Y             | Y  | Y      | ?        |
-| [[EBSCO ebooks]]*^              | Commercial    | Y             | Y  | Y      | Push        |
-| [[JSTOR]]*^                     | Non-Profit    | Y             | Y  | Y      | Push        |
-| [[Project MUSE]]*^              | Non-Profit    | Y             | Y  | Y      | Push        |
-| [[ProQuest Ebook Central]]^     | Commercial    | Y             | Y  | Y      | Push        |
-
-### OA Platforms and Repositories
-
-| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
-| :---                            | :---          | :---          |:---|:---    |:---         |
 | [[Cairn]]                       |               |               |    |        |             | 
 | [[CEEOL]]|                      |               |               |    |        |             |
 | [[CLACSO]]                      | Non-Profit    | ?             | Y  | N      | ?           |
+| [[EBSCO ebooks]]*^              | Commercial    | Y             | Y  | Y      | Push        |
 | [[Érudit]]                      | Non-Profit    | ?             | Y  | Y      | ?           |
 | [[Finna.fi]]                    | Non-Profit    | ?             | Y  | Y      | ?           |
 | [[Hathi Trust Digital Library]] | Non-Profit    | ?             | Y  | N      | Push        |
 | [[Internet Archive]]*^          | Non-Profit    | N             | Y  | Y      | Push        |
+| [[JSTOR]]*^                     | Non-Profit    | Y             | Y  | Y      | Push        |
 | [[OAPEN]]*^                     | Non-Profit    | Y             | Y  | N      | Push        |
 | [[Open Bookshelf]] (DPLA)       | Non-Profit    | ?             | Y  | Y      | ?           |
 | [[OpenEdition]]                 | Non-Profit    | ?             | Y  | Y      | ?           |
 | [[Open Library]]                | Non-Profit    | Y             | Y  | Y      | Push        |
 | [[Project Gutenberg]]           | Non-Profit    | N             | Y  | N      | Push        |
+| [[Project MUSE]]*^              | Non-Profit    | Y             | Y  | Y      | Push        |
+| [[ProQuest Ebook Central]]^     | Commercial    | Y             | Y  | Y      | Push        |
 | [[ScIELO Books]]                | Non-Profit    | ?             | Y  | Y      | ?           |
 | [[Standard Ebooks]]             | Non-Profit    | ?             | Y  | Y      | ?           |
 | [[TOME]] (figshare)             | Non-Profit    | ?             | Y  | Y      | ?           |
@@ -166,13 +160,6 @@ The following categorization in **Content Platforms and Distributors** and **Cat
 | [[Verdensbiblioteket]]          | Non-Profit    | N             | Y  | N      | ?        |
 | [[Wikibooks]]                   | Non-Profit    | N             | Y  | N      | ?        |
 | [[Wikisource]]                  | Non-Profit    | N             | Y  | N      | ?        |
-
-### Other platforms and repositories
-
-| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
-| :---                            | :---          | :---          |:---|:---    |:---         |
-| [[Academia.edu]]                | For Profit    | Y             | Y  | Y      | Push        | 
-| [[ResearchGate]]                | For Profit    | Y             | Y  | Y      | Push        |
 
 ### Shadow Libraries
 
@@ -199,6 +186,15 @@ Check the [List of National and State Libraries](https://en.wikipedia.org/wiki/L
 
 * [[Europeana]]
 * [[Digital Public Library of America]] (DPLA)
+
+### Green OA Repositories
+
+| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
+| :---                            | :---          | :---          |:---|:---    |:---         |
+| [[Academia.edu]]                | For Profit    | Y             | Y  | Y      | Push        | 
+| [[ResearchGate]]                | For Profit    | Y             | Y  | Y      | Push        |
+
+Preprint servers such as Arxiv are exclusively oriented to articles.
 
 ### Consumer Ebook Platforms
 
