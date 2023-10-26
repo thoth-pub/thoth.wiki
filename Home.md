@@ -302,7 +302,13 @@ Bibliographies managed by scholarly organizations related to a specific field of
 * [[MLA Bibliography]]
 * [[Database of Medieval Digital Resources]] (Medieval Academy of America)
 
-# Bibliographic Reference Management Platforms
+# References and Citations
+
+## Citation Indices
+
+* [[OpenCitations]]
+
+## Bibliographic Reference Management Platforms
 
 All currently available bibliographic management platforms support import from [[BibTeX]] and [[RIS]]. Overall, these appear to be the two major formats. An excellent overview of every single platform is provided on the [OpenOffice wiki](https://wiki.openoffice.org/wiki/Bibliographic/Software_and_Standards_Information).
 
