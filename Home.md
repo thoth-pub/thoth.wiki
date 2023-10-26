@@ -244,7 +244,7 @@ Library-agnostic, global content indices.
 * [[EBSCO Knowledge Base]]
 * [[JISC Knowledge Base+]] (KB+)
 * [[ProQuest 360 Core]] 
-* [[WikiData]]
+* [[WikiData]]+
 * [[WorldCat KnowledgeBase]] (OCLC)
 * [[Diamond Discovery Hub]] (OpenAIRE/EOSC/DIAMAS/CRAFT-OA)
 
