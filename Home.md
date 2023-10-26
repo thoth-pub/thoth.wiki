@@ -336,7 +336,7 @@ Publishing platforms allow authors, editors, and publishers to collaborate in a 
 * [[Fulcrum]]
 * [[Kotahi]] (formerly Editoria)
 * [[Manifold]]
-* [[Open Monograph Press]] (PKP)
+* [[Open Monograph Press]] (PKP)^
 * [[Pressbooks]]
 * [[PubPub]]
 * [[Scalar]]
