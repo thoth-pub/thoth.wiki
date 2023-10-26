@@ -8,11 +8,10 @@ As of 2021-04, a dedicated project funded by Germany's Federal Ministry of Educa
 
 > will allow for data export in customary industry standards, such as BITS, MARC, ONIX, or Crossref, to facilitate compatibility with and extensive distribution across various databases and repositories and will guarantee compliance with common standards and best practices. Source: [ScienceOpen blog](https://blog.scienceopen.com/2021/04/bmbf-funded-open-access-project/)
 
-# Connection with Thoth
-
-Users can export metadata records from ScienceOpen to Thoth. As of 2023 we are working on a closer integration.
-
-
 ## User interface
 
 > The user interface will enable smaller and mid-sized institutional scientific publishers, libraries or university presses to easily maintain and enrich their metadata. These stakeholders will be able to make use of a state-of-the-art system to create from scratch or enrich available input via an easy-to-use user interface storing data in versatile BITS XML format. Source: [ScienceOpen blog](https://blog.scienceopen.com/2021/04/bmbf-funded-open-access-project/)
+
+# Integration with Thoth
+
+Users can export metadata records from ScienceOpen to Thoth. As of 2023 we are working on a closer integration.
