@@ -1,4 +1,4 @@
 The [ISBN-Agentur für die Bundesrepublik Deutschland](https://www.german-isbn.de/) (Agency for Book Market Standards) is the ISBN agency for the Federal Republic of Germany and, in cooperation with [[mEDRA]] (multilingual European DOI Registration Agency), the DOI agency for the German-speaking region.
 
-ISBN-Agentur für die Bundesrepublik Deutschland is run by *[MVB GmbH](https://mvb-online.com/)*, the central, business dealing with book-related metadata dissemination in Germany. 
+ISBN-Agentur für die Bundesrepublik Deutschland is run by [MVB GmbH](https://mvb-online.com/), the central business dealing with book-related metadata dissemination in Germany. 
 Other services offered by MVB GmbH include the _Verzeichnis Lieferbarer Bücher_ ([[VLB]], aka. Directory of Deliverable Books), and [[Metabooks]], a paid-for metadata management platform.
