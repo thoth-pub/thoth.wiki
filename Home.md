@@ -83,6 +83,7 @@ Persistent identifiers allow the unique identification of an [[object]] such as 
 * [[CrossRef]]*^
 * [[DataCite]]
 * [[EZID]]
+* [[mEDRA]]
 
 #### ISBN Registration Agencies
 
