@@ -275,7 +275,7 @@ Search engines built on top of publication databases tailored toward researches.
 * [[PubMed]]
 * [[ResearchGraph]]
 * [[S2ORC - Semantic Scholar Open Research Corpus]]
-* [[ScienceOpen]]
+* [[ScienceOpen]]^
 * [[SciFinder]]
 * [[Scopus]] (RELX)
 * [[Semantic Scholar]]
