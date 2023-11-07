@@ -18,7 +18,7 @@ OAPEN provides multiple [metadata feeds](https://oapen.org/librarians/15635975-m
 
 OAPEN would prefer to ingest data from Thoth via an [[OAI-PMH]] feed. Upon metadata & file retrieval the book will typically be live on OAPEN within 5 working days.
 
-As of 2021, metadata sent to OAPEN is automatically ingested by [[DOAB]]. 
+Metadata sent to OAPEN is automatically ingested by [[DOAB]]. 
 
 
 ## Embargo
