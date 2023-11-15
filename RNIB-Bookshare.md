@@ -4,7 +4,7 @@
 
 #### Files
 
-> We accept publisher book files in EPUB2, EPUB3, RTF and PDF. We can use your EPUB or RTF file to automatically make the title available in a range of accessible formats. Where your supply a PDF only, the book will only be available to download by our members as a PDF. 
+> We accept publisher book files in EPUB2, EPUB3, RTF and PDF. We can use your EPUB or RTF file to automatically make the title available in a range of accessible formats. Where you supply a PDF only, the book will only be available to download by our members as a PDF. 
 Fixed format EPUB: we don’t specifically block the fixed format / enhanced titles. But they do provide a poor automated conversion into other formats.
 Text recognisable PDF: your PDFs must be text recognisable and not saved as images only. Please also ensure that crop marks are removed.
 
