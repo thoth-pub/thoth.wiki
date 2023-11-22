@@ -1,37 +1,39 @@
 
-Persistent identifiers allow the unique identification of an [[object]] such as a book or chapter, institution, project, or [[maker]].
+Persistent identifiers allow the unique identification of a [[Work]] such as a book or chapter, institution, project, or maker.
 
-### Object Identifiers
-* [[DOI]]^
-* [[ISBN]]^
-* [[ISSN]]^
-* [[LCCN]]^
+# Object Identifiers
+
+Thoth currently supports a number of object identifiers, depending on the type of object that needs to be identified:
+
+* [[Work]]
+   * [[DOI]] (for [[Book Chapter]], [[Monograph]], and [[Edited Book]])
+   * [[LCCN]] (for [[Monograph]] and [[Edited Book]])
+   * [[OCLC Number]] (for [[Monograph]] and [[Edited Book]])
+* [[Publication]]
+   * [[ISBN]]
+* [[Series]]
+   * [[ISSN]]
+
+## Other Object Identifiers
+
 * [[OAI Identifier]]
-* [[OCLC Number]]^
 * [[ARK]]
 * [[URN]]
 * [[PURL]]
 * [[Handle]]
 
+# Institution Identifiers
 
-### Institution Identifiers
+There are several databases of institution identifiers. [[Funder Registry]] (21,242 records) is run by [[CrossRef]], which provides Crossref funder IDs. An open and community-led option is [[ROR]] (which has superseded [[GRID]], whose database is correlated with [[Wikidata]], and [[ISNI]].
 
-There are several databases of institution identifiers. The largest is GRID (98,598 records), which is freely downloadable. Funder Registry (21,242 records) is run by Crossref, which provides Crossref funder IDs. An open and community-led option is ROR, whose database is correlated with GRID, Wikidata, and ISNI.
-
-* [[Funder Registry]]*^
-* [[GRID]] (superseded by [[ROR]])
-* [[ISNI]]
-* [[ROR]]*^
-* [[Wikidata]]
-
-### Project Identifiers
+# Project Identifiers
 * [[RAiD]]*
 
-### Maker Identifiers
+# Maker Identifiers
 * [[ORCiD]]*^
 * [[ISNI]]*
 
-### Subject Identifiers
+# Subject Identifiers
 Most subject identifiers are copyrighted schemata with limited reach, especially the schemes of [[Bowker]] and [[Kindle Digital Publishing]]. The only open standard is [[Thema]].
 
 * [[BIC]]^ (superseded by [[Thema]])
