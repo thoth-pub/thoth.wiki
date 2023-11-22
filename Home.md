@@ -16,9 +16,11 @@ In the digital realm, [[Works|Work]] usually consist of two constituent parts: d
 
 Metadata are frequently also part of the Work. For example, the title and author are often mentioned on the opening pages, and the ISBN numbers are usually listed in the colophon. Despite this partial overlap, it is useful to distinguish between data and metadata, as they are handled in distinct manners in the publication pipeline. 
 
+There are specific digital [[Data Formats]] and [[Metadata Formats]] that are supported by Thoth. An important subset of metadata is formed by [[Persistent Identifiers]].
+
 ## Data Formats
 
-A data format is the format in which the textual content of a specific digital [[Publication]] of a [[Work]] is encoded. The Thoth project is agnostic as to which data format is used for digital publications.
+A data format is a format in which the textual content of a specific digital [[Publication]] of a [[Work]] is encoded. The Thoth project is agnostic as to which data format is used for digital publications.
 
 Thoth currently supports the cataloguing of the following digital [[Publication Types|Publication Type]]:
 
