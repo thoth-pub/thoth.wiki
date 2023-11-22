@@ -1,0 +1,1 @@
+FictionBook is [[Publication Type]] in Thoth.
