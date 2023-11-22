@@ -9,6 +9,12 @@ Thoth supports the inclusion of [[ORCiD]] identifiers to a [[Contributor]].
 
 * [[ISNI]]
 
+# Institution Identifiers
+
+There are several databases of institution identifiers. [[Funder Registry]] is run by [[CrossRef]], which provides Crossref funder IDs. An open and community-led option is [[ROR]] (which has superseded [[GRID]], whose database is correlated with [[Wikidata]], and [[ISNI]].
+
+Thoth supports the inclusion of [[Funder Registry]] DOIs and [[ROR]] identifiers to an [[Institution]].
+
 # Object Identifiers
 
 Thoth currently supports a number of object identifiers, depending on the type of object that needs to be identified:
@@ -29,12 +35,6 @@ Thoth currently supports a number of object identifiers, depending on the type o
 * [[URN]]
 * [[PURL]]
 * [[Handle]]
-
-# Institution Identifiers
-
-There are several databases of institution identifiers. [[Funder Registry]] is run by [[CrossRef]], which provides Crossref funder IDs. An open and community-led option is [[ROR]] (which has superseded [[GRID]], whose database is correlated with [[Wikidata]], and [[ISNI]].
-
-Thoth supports the inclusion of [[Funder Registry]] DOIs and [[ROR]] identifiers to an [[Institution]].
 
 # Project Identifiers
 * [[RAiD]]*
