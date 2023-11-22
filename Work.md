@@ -1,4 +1,4 @@
-Work is the top-level category of items in Thoth. Works can have the following [[Work Types|Work Type]]:
+Work is the top-level category of items in Thoth. Works can have one of the following [[Work Types|Work Type]]:
 
 * [[Book Chapter]]
 * [[Monograph]]
