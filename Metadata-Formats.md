@@ -36,10 +36,3 @@ Metadata formats are the formats in which the [[metadata]] of an [[object]] are 
 * [[ENW]]
 * [[RefMan]]
 * [[RIS]]
-
-## Metadata Standards
-
-* [[DORA]]
-* [[Dublin Core]]
-* [[FAIR]]
-* [[Metadata2020]]
