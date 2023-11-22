@@ -1,0 +1,1 @@
+DOCX is [[Publication Type]] in Thoth.
