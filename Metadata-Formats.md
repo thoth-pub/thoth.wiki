@@ -9,7 +9,7 @@ Thoth aims for a holistic approach, being able to export as many formats in as m
 * [[XML]]
   * [[CrossRef DOI Deposit]]
   * [[MARCXML]]
-  * [[ONIX 2.1]] (for [[EBSCO eBooks]], [[ProQuest Ebook Central]])
+  * [[ONIX 2.1]] (for [[EBSCO Host]], [[ProQuest Ebrary]])
   * [[ONIX 3.0]] (for [[JSTOR]], [[Project MUSE]], [[OAPEN]]/[[DOAB]], [[Google Play Books]], [[OverDrive]])
 * [[BibTeX]]
 
