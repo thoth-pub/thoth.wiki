@@ -14,9 +14,9 @@ The Thoth User Manual, for publishers and other creators of metadata records in 
 
 ## Data Formats
 
-A data format is the format in which the textual content of a specific digital [[Publication Type]] of a [[Work]] is encoded. The Thoth project is agnostic as to which data format is used for digital publications.
+A data format is the format in which the textual content of a specific digital [[Publication]] of a [[Work]] is encoded. The Thoth project is agnostic as to which data format is used for digital publications.
 
-Thoth currently supports the cataloguing of the following digital publication types:
+Thoth currently supports the cataloguing of the following digital [[Publication types|Publication Type]]:
 
 * [[PDF]]
 * [[HTML]]
