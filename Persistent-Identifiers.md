@@ -53,4 +53,5 @@ Thoth currently supports the following subject identifiers to be included in a [
 * [[Kindle Digital Publishing]] (degenerate variant of [[BISAC]])
 
 # Project Identifiers
-* [[RAiD]]*
+
+Project Identifiers such as [[RAiD]] provide a standardized way of referring to research projects. Thoth currently doesn't support these.
