@@ -1,1 +1,1 @@
-A publication is either a physical or digital instance of a Work. Publications are assigned a [[Publication Type]].
+Publication is category in Thoth. A Publication is either a physical or digital instance of a Work. Publications are assigned a [[Publication Type]].
