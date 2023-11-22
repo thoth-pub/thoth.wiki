@@ -36,17 +36,21 @@ Thoth currently supports a number of object identifiers, depending on the type o
 * [[PURL]]
 * [[Handle]]
 
-# Project Identifiers
-* [[RAiD]]*
-
-
 # Subject Identifiers
-Most subject identifiers are copyrighted schemata with limited reach, especially the schemes of [[Bowker]] and [[Kindle Digital Publishing]]. The only open standard is [[Thema]].
+Subject identifiers provide a standardized schema of classifying thematic subjects. Most subject identifiers are copyrighted schemata with limited reach, especially the schemes of [[Bowker]] and [[Kindle Digital Publishing]]. The only open standard is [[Thema]].
 
-* [[BIC]]^ (superseded by [[Thema]])
-* [[BISAC]]^
+Thoth currently supports the following subject identifiers to be included in a [[Work]]:
+
+* [[BIC]] (superseded by [[Thema]])
+* [[BISAC]]
+* [[Thema]]
+* [[LCC]]
+
+## Other Subject Identifiers
+
 * [[Bowker]]
 * [[FAST]]
-* [[Kindle Digital Publishing]] (variant of [[BISAC]])
-* [[LCC]]
-* [[Thema]]^
+* [[Kindle Digital Publishing]] (degenerate variant of [[BISAC]])
+
+# Project Identifiers
+* [[RAiD]]*
