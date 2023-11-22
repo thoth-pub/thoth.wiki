@@ -1,0 +1,1 @@
+Series is a category of items in Thoth, consisting of an open or closed set of [[Works|Work]]. Works are assigned a [[Series Type]].
