@@ -1,6 +1,14 @@
 
 Persistent identifiers allow the unique identification of a [[Work]] such as a book or chapter, institution, project, or maker.
 
+# Maker Identifiers
+
+Thoth supports the inclusion of [[ORCiD]] identifiers to a [[Contributor]].
+
+## Other Maker Identifiers
+
+* [[ISNI]]
+
 # Object Identifiers
 
 Thoth currently supports a number of object identifiers, depending on the type of object that needs to be identified:
@@ -26,14 +34,11 @@ Thoth currently supports a number of object identifiers, depending on the type o
 
 There are several databases of institution identifiers. [[Funder Registry]] is run by [[CrossRef]], which provides Crossref funder IDs. An open and community-led option is [[ROR]] (which has superseded [[GRID]], whose database is correlated with [[Wikidata]], and [[ISNI]].
 
-Thoth supports the inclusion of [[Funder Registry]] DOIs and [[ROR]] identifiers for an [[Institution]].
+Thoth supports the inclusion of [[Funder Registry]] DOIs and [[ROR]] identifiers to an [[Institution]].
 
 # Project Identifiers
 * [[RAiD]]*
 
-# Maker Identifiers
-* [[ORCiD]]*^
-* [[ISNI]]*
 
 # Subject Identifiers
 Most subject identifiers are copyrighted schemata with limited reach, especially the schemes of [[Bowker]] and [[Kindle Digital Publishing]]. The only open standard is [[Thema]].
