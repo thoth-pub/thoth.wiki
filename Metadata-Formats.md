@@ -2,7 +2,7 @@ Metadata formats are the formats in which the metadata of a [[Work]] or multiple
 
 Thoth aims for a holistic approach, being able to export as many formats in as many flavors as possible. Thoth currently supports export to the following Metadata Formats:
 
-* [[CSV]]/[[XLSX]]
+* [[CSV]] (easily converted to [[XLSX]])
   * [[KBART]]
 * [[JSON]]
 * [[MARC 21]]
