@@ -10,7 +10,11 @@ The transfer protocols and file specifications listed in this wiki are those whi
 
 The Thoth User Manual, for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
-# Data and Metadata
+# Data and Metadata Formats
+
+In the digital realm, [[Works|Work]] usually consist of two constituent parts: data and metadata. The data comprise the contents of the publications, the information contained in it targeted at humam readers, machine readers, or both. The metadata comprise all the data *about* the publication, such as its author, title, and subject classification. 
+
+Metadata are frequently also part of the Work. For example, the title and author are often mentioned on the opening pages, and the ISBN numbers are usually listed in the colophon. Despite this partial overlap, it is useful to distinguish between data and metadata, as they are handled in distinct manners in the publication pipeline. 
 
 ## Data Formats
 
