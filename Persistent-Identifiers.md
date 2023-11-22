@@ -13,12 +13,6 @@ Persistent identifiers allow the unique identification of an [[object]] such as 
 * [[PURL]]
 * [[Handle]]
 
-#### DOI Registration Agencies
-* [[CrossRef]]*^
-* [[DataCite]]
-* [[EZID]]
-* [[mEDRA]]
-
 #### ISBN Registration Agencies
 
 * [[Bowker]] (USA)
