@@ -13,6 +13,8 @@ Thoth aims for a holistic approach, being able to export as many formats in as m
   * [[ONIX 3.0]] (for [[JSTOR]], [[Project MUSE]], [[OAPEN]]/[[DOAB]], [[Google Play Books]], [[OverDrive]])
 * [[BibTeX]]
 
+# Other Formats
+
 The following Metadata Formats are scheduled for future investigation/development:
 
 * [[DCAT]]
@@ -27,25 +29,15 @@ The following Metadata Formats are scheduled for future investigation/developmen
   * [[MABXML]]
   * [[BITS XML]]
   * [[OPDS]]
+  * [[OAI-PMH]]
+  * [[RSS]]
 * [[WikiData]]
   * [[WikiCite]]
 
+## Citations and Bibliographies
 
+The following metadata formats are mainly used by bibliographic and citation software platforms:
 
-
-
-
-
-
-### Feed Formats
-
-* [[XML]]
-  * [[OAI-PMH]]+
-  * [[RSS]]
-
-### Citations and Bibliographies
-
-* [[BibTeX]]*^
 * [[CSL]]
 * [[ENL]]
 * [[ENW]]
