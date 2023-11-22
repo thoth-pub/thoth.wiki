@@ -1,4 +1,4 @@
-There are several international metadata standards that define best practices around metadata creation and management. 
+There are several international metadata standards that define best practices around metadata creation and management:
 
 * [[CRediT]]
 * [[DORA]]
