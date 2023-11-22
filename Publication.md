@@ -1,1 +1,1 @@
-A publication is either a physical or digital instance of a Work. Publications are assigned a [[Publication Types|Publication Type]].
+A publication is either a physical or digital instance of a Work. Publications are assigned a [[Publication Type]].
