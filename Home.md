@@ -14,15 +14,18 @@ The Thoth User Manual, for publishers and other creators of metadata records in 
 
 ## Data Formats
 
-Data formats are the formats in which the textual content of an [[object]] are commonly digitally encoded. The Thoth project is agnostic as to which data format is used.
+A data format is the format in which the textual content of a specific digital [[Publication Type]] of a [[Work]] is encoded. The Thoth project is agnostic as to which data format is used for digital publications.
 
-* [[AZW3]]
-* [[EPUB]]
-* [[HTML]]
-* [[KFX]]
-* [[MOBI]]
+Thoth currently supports the cataloguing of the following digital publication types:
+
 * [[PDF]]
+* [[HTML]]
 * [[XML]]
+* [[Epub]]
+* [[Mobi]]
+* [[AZW3]]
+* [[DOCX]]
+* [[FictionBook]]
 
 ## Metadata Formats
 
