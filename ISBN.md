@@ -8,4 +8,5 @@ Publishers purchase or receive ISBNs from an [affiliate](https://www.isbn-intern
 
 * [[Bowker]] (USA)
 * [[ISBN-Agentur für die Bundesrepublik Deutschland]] (via MVB GmbH, Germany)
-* [List of National Agencies](https://en.wikipedia.org/wiki/International_Standard_Book_Number#How_ISBNs_are_issued) (Wikipedia)
+
+A [List of National Agencies](https://en.wikipedia.org/wiki/International_Standard_Book_Number#How_ISBNs_are_issued) is provided via Wikipedia.
