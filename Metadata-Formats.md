@@ -21,3 +21,18 @@ Metadata formats are the formats in which the [[metadata]] of an [[object]] are 
   * [[OPDS]]
 * [[WikiData]]
   * [[WikiCite]]
+
+### Feed Formats
+
+* [[XML]]
+  * [[OAI-PMH]]+
+  * [[RSS]]
+
+### Citations and Bibliographies
+
+* [[BibTeX]]*^
+* [[CSL]]
+* [[ENL]]
+* [[ENW]]
+* [[RefMan]]
+* [[RIS]]
