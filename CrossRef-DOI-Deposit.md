@@ -1,0 +1,1 @@
+https://www.crossref.org/documentation/schema-library/
