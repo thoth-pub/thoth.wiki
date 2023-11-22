@@ -5,3 +5,5 @@ Work is the top-level category of items in Thoth. Works can have the following [
 * [[Edited Book]]
 * [[Journal Issue]]
 * [[Book Set]]
+
+A Work comprises one or more [[Publications|Publication]]. A publication is either a physical or digital instance of a Work.
