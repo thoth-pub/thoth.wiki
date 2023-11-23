@@ -32,16 +32,7 @@ The [[Thoth User Manual]], for publishers and other creators of metadata records
 
 ### Authors
 
-### Green OA Repositories
-
-[[Green OA Repositories]] allow authors directly to deposit the data and metadata of their publications without the necessary intervention of a publisher. 
-
-| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
-| :---                            | :---          | :---          |:---|:---    |:---         |
-| [[Academia.edu]]                | For Profit    | Y             | Y  | Y      | Push        | 
-| [[ResearchGate]]                | For Profit    | Y             | Y  | Y      | Push        |
-
-Preprint servers such as Arxiv are exclusively oriented to articles.
+Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on a one of the available commercial or non-profit [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the commercial or non-profit [[Green OA Repositories]].
 
 ## Content Platforms
 
