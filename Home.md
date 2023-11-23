@@ -1,6 +1,8 @@
 <img src="https://punctumbooks.com/punctum/wp-content/uploads/2020/09/thoth-logo-latin.png" alt="Thoth" height="300" align="right"/>
 
-The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
+The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be found [here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
+
+The wiki below provides an overview of Thoth's approach to [Data and Metadata](#data-and-metadata) and its interactions with the [Open Access Book Supply Chain](open-access-book-supply-chain). It also provides an overview of the [[Thoth Archiving Network]](#thoth-archiving-network).
 
 # Data and Metadata
 
@@ -23,6 +25,8 @@ Thoth operates at several level in the Open Access book supply chain. We employ 
 ### Libraries
 
 Libraries, both University Libraries and [[National Libraries]], have become increasingly important Content Funders in the OA Book Supply Chain. Thoth is partially funded by library subscriptions through the [Open Book Collective](https://www.openbookcollective.org/view/package/20/summary/) and in return Thoth provides high-quality metadata in a range of [[Metadata Formats]] including [[MARC 21]] that libraries can ingest into their [[Library Management Systems]].
+
+Additionally, Thoth is working with University Libraries in the context of the [[Thoth Archiving Network]](#thoth-archiving-network).
 
 ## Content Creators
 
