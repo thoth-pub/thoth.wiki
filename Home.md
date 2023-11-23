@@ -48,15 +48,18 @@ Thoth currently supports the export of metadata to [[OAPEN]].
 
 [[Consumer Ebook Platforms]] "offer titles for an individual’s use and access, and do not actively support institutional or library integration" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
 
+Thoth currently supports the export of metadata to [[Google Play Books]].
 
 ### Shadow Libraries
 
+[[Shadow Libraries]] are online databases of readily available content that is normally obscured or otherwise not readily accessible. Such content may be inaccessible for a number of reasons, including the use of paywalls, copyright controls, or other barriers to accessibility placed upon the content by its original owners" ([Wikipedia](https://en.wikipedia.org/wiki/Shadow_library)).
+
 | Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
 | :---                            | :---          | :---          |:---|:---    |:---         |
-| [[Aaaaarg.fail]]*               | Shadow        | N             | Y  | Y      | Push        |
+| [[Aaaaarg.fail]]              | Shadow        | N             | Y  | Y      | Push        |
 | [[Anna’s Archive]]              | Shadow        | N             | ?  | ?      | ?        |
-| [[Library Genesis]]*            | Shadow        | N             | Y  | Y      | Push        |
-| [[Memory of the World]]*        | Shadow        | N             | Y  | Y      | Push        |
+| [[Library Genesis]]            | Shadow        | N             | Y  | Y      | Push        |
+| [[Memory of the World]]        | Shadow        | N             | Y  | Y      | Push        |
 
 ### National Libraries
 
@@ -83,13 +86,6 @@ Check the [List of National and State Libraries](https://en.wikipedia.org/wiki/L
 | [[ResearchGate]]                | For Profit    | Y             | Y  | Y      | Push        |
 
 Preprint servers such as Arxiv are exclusively oriented to articles.
-
-### Consumer Ebook Platforms
-
-* [[Google Play Books]]*
-* [[Kindle Digital Publishing]]
-* [[Kobo]]
-* [[Nook]]
 
 ## Ebook Distributors 
 
