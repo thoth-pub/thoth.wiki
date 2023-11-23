@@ -78,7 +78,7 @@ Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Book
 
 [[Third-party Content Indices]] are more specialized types of products that promote metadata curation and discovery. 
 
-Thoth currently supports the export of metadata to [[[DOAB]].
+Thoth currently supports the export of metadata to [[DOAB]].
 
 ### Knowledge Bases
 [[Knowledge Bases]] are library-agnostic global content indices. 
