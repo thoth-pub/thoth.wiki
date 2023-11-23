@@ -81,15 +81,11 @@ A special category of OA Platforms and Repositories are [[Digital OER Libraries]
 
 ### Topic-specific bibliographies
 
-Bibliographies managed by scholarly organizations related to a specific field of inquiry.
+[[Topic-specific Bibliographies]] are managed by scholarly organizations related to a specific field of inquiry.
 
-* [[MLA Bibliography]]
-* [[Database of Medieval Digital Resources]] (Medieval Academy of America)
+### Citation Indices
 
-## Citation Indices
-
-* [[OpenCitations]]
-
+Citation Indices, such as [[OpenCitations]], provide specific indexing for citations and references.
 
 # Thoth Archiving Network
 
