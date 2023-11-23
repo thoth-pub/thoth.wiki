@@ -10,3 +10,5 @@ Documentation of the OAI interface is available at: http://oai.base-search.net/ 
 Next to OAI, BASE also provides a HTTP interface for easy integration with external services; this interface is accessible via https://api.base-search.net/ 
 
 New / unlisted content providers can [apply to be added to BASE](https://www.base-search.net/about/en/suggest.php).
+
+'Note Nov 2023': BASE is currently not accepting new applications to become a content provider. Form likely to be reactivated in Jan 2024.
