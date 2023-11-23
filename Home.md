@@ -32,20 +32,6 @@ Thoth is primarily designed as a platform for Content Creators, in particular Op
 
 Publishers may use one of the available [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating collaborating with [[Open Monograph Press]] and [[PubPub]] to improve integration with their in-platform metadata management functionalities.
 
-# Publishing Platforms
-
-Publishing platforms 
-
-* [[Fulcrum]]
-* [[Kotahi]] (formerly Editoria)
-* [[Manifold]]
-* [[Open Monograph Press]] (PKP)+
-* [[Pressbooks]]
-* [[PubPub]]+
-* [[Scalar]]
-
-
-
 ### Authors
 
 Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on a one of the available commercial or open source [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the [[Green OA Repositories]].
