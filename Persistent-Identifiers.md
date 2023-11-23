@@ -3,7 +3,7 @@ A Persistent Identifier allows for the unique identification of a categories suc
 
 # Maker Identifiers
 
-Thoth supports the inclusion of [[ORCiD]] identifiers to a [[Contributor]].
+Thoth supports the inclusion of [[ORCiD]] identifiers to a [[Contributor|Thoth_Contributors]].
 
 ## Other Maker Identifiers
 
