@@ -40,9 +40,13 @@ Thoth currently supports the export of metadata to [[Baobab ebooks]], [[EBSCO eB
 
 ### OA Platforms and Repositories
 
-Unlike [[Ebook Aggregators]], [[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
+[[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
 
 Thoth currently supports the export of metadata to [[OAPEN]].
+
+### Consumer Ebook Platforms
+
+[[Consumer Ebook Platforms]] "offer titles for an individual’s use and access, and do not actively support institutional or library integration" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
 
 
 ### Shadow Libraries
