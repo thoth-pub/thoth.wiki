@@ -22,7 +22,7 @@ Thoth operates at several level in the Open Access book supply chain. We employ 
 
 ### Libraries
 
-Libraries, both University Libraries and [[National Libraries]], have become increasingly important Content Funders in the OA Book Supply Chain. Thoth is partially funded by library subscriptions through the [Open Book Collective](https://www.openbookcollective.org/view/package/20/summary/) and in return Thoth provides high-quality metadata in a range of [[Metadata Formats]] including [[MARC 21]]. We are working closely with library partners to better integrate Thoth into library cataloguing systems.
+Libraries, both University Libraries and [[National Libraries]], have become increasingly important Content Funders in the OA Book Supply Chain. Thoth is partially funded by library subscriptions through the [Open Book Collective](https://www.openbookcollective.org/view/package/20/summary/) and in return Thoth provides high-quality metadata in a range of [[Metadata Formats]] including [[MARC 21]] that libraries can ingest into their [[Library Management Systems]].
 
 ## Content Creators
 
@@ -71,18 +71,6 @@ Thoth currently does not support export of metadata to any of the shadow librari
 Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Bookshare]].
 
 ## Catalogs and Indices
-
-### Library Management Systems
-
-[[Library Management Systems]] allow a librarian to "manage their institution’s locally curated catalog of titles" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
-
-* [[ExLibris]] Alma (ProQuest)
-* [[Folio]]
-* [[Koha]]
-* [[VuFind]]
-* [[Evergreen]]
-* [[Worldshare]] (OCLC)
-
 
 ### Knowledge Bases
 
