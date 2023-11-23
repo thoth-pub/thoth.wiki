@@ -11,4 +11,4 @@ Next to OAI, BASE also provides a HTTP interface for easy integration with exter
 
 New / unlisted content providers can [apply to be added to BASE](https://www.base-search.net/about/en/suggest.php).
 
-'Note Nov 2023': BASE is currently not accepting new applications to become a content provider. Form likely to be reactivated in Jan 2024.
+`Note Nov 2023`: BASE is currently not accepting new applications to become a content provider. Form likely to be reactivated in Jan 2024. (Source: [BASE](https://web.archive.org/web/20231123150759/https://www.base-search.net/about/en/suggest.php))
