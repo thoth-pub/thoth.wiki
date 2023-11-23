@@ -16,7 +16,7 @@ In the digital realm, a [[Work]] usually consists of two constituent parts: data
 
 Metadata are frequently also part of the Work. For example, the title and author are often mentioned on the opening pages, and the ISBN numbers are usually listed in the colophon. Despite this partial overlap, it is useful to distinguish between data and metadata, as they are handled in distinct manners in the Open Access book supply chain. There are several international [[Metadata Standards]] setting baseline quality criteria for metadata.
 
-There are specific digital [[Data Formats]] and [[Metadata Formats]] that are supported by Thoth. An important subset of metadata is formed by [[Persistent Identifiers]].
+There are specific digital [[Data Formats]] and [[Metadata Formats]] that are supported by Thoth. An important subset of metadata is formed by [[Persistent Identifiers|Persistent Identifier]].
 
 # Open Access Book Supply Chain
 
