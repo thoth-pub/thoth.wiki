@@ -1,4 +1,4 @@
-Metadata formats are the formats in which the metadata of a [[Work]] or multiple Works are stored. Metadata formats have been developed as part of software packages or as consortial standards and may be constructed on top of higher-level metadata syntax. Different stakeholders in the scholcomm landscape use different metadata formats for different purposes. Moreover, different stakeholders maintain different subsets of the metadata potentially contained in specific formats. 
+Metadata formats are the formats in which the metadata of a [[Work|Thoth_Works]] or multiple Works are stored. Metadata formats have been developed as part of software packages or as consortial standards and may be constructed on top of higher-level metadata syntax. Different stakeholders in the scholcomm landscape use different metadata formats for different purposes. Moreover, different stakeholders maintain different subsets of the metadata potentially contained in specific formats. 
 
 Thoth aims for a holistic approach, being able to export as many formats in as many flavors as possible. Thoth currently supports export to the following Metadata Formats:
 
