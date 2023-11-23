@@ -38,6 +38,8 @@ Individuals authors are not a targeted user group of Thoth. They may manage thei
 
 Thoth currently supports the export of metadata to all available [[Bibliographic Reference Management Platforms]] via [[BibTeX]].
 
+Authors are also end-users of the metadata provided by Thoth by accessing [[Knowledge Graphs]] and [[Web-Scale Search Engines]] and using any of the Content Platforms to access publications during their research phase.
+
 ## Content Platforms
 
 ### Ebook Aggregators
@@ -72,65 +74,22 @@ Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Book
 
 ## Catalogs and Indices
 
-### Knowledge Bases
-
-Library-agnostic, global content indices.
-
-* [[Central KnowledgeBase]] (ProQuest ExLibris Alma)
-* [[BDSLive]]* 
-* [[EBSCO Knowledge Base]]
-* [[JISC Knowledge Base+]] (KB+)
-* [[ProQuest 360 Core]] 
-* [[WikiData]]+
-* [[WorldCat KnowledgeBase]] (OCLC)
-* [[Diamond Discovery Hub]] (OpenAIRE/EOSC/DIAMAS/CRAFT-OA)
-
 ### Third-party Content Indices 
 
-* [[DOAB]]*^    
-* [[Unpaywall]]
+[[Third-party Content Indices]] are more specialized types of products that promote metadata curation and discovery. 
 
-### Publication Database Search Engines / Knowledge Graphs
+Thoth currently supports the export of metadata to [[[DOAB]].
 
-Search engines built on top of publication databases tailored toward researches. See [Jeroen Bosman's excellent Scholarly search engine comparison](https://tinyurl.com/searchenginecomparison) for useful information regarding availability of publication types, etc. See also the [recent comparative study](https://arxiv.org/abs/2005.10732) by Visser, Van Eck, and Waltman. 
+### Knowledge Bases
+[[Knowledge Bases]] are library-agnostic global content indices. 
 
-* [[BASE]] (Bielefeld Academic Search Engine)
-* [[Connected Papers]]
-* [[Dimensions]]
-* [[FAIRsFAIR]]
-* [[FatCat]] (Internet Archive)
-* [[FederatedFAIR]]
-* [[IEEE Xplore]]
-* [[Inciteful]]
-* [[Internet Archive Scholar]] (Internet Archive)
-* [[ISIDORE]] (huma-num)
-* [[Lens]]
-* [[LexisNexis]]
-* [[Library Hub Discover]]* (Jisc)
-* [[MathSciNet]]
-* [[OpenAIRE Research Graph]]
-* [[OpenAlex]]
-* [[Open Research Knowledge graph]]
-* [[OpenTexts.World]] 
-* [[Orion Search]]
-* [[PubMed]]
-* [[ResearchGraph]]
-* [[S2ORC - Semantic Scholar Open Research Corpus]]
-* [[ScienceOpen]]+
-* [[SciFinder]]
-* [[Scopus]] (RELX)
-* [[Semantic Scholar]]
-* [[SHARE]] (ARL/COS)
-* [[Summon]] (ProQuest)
-* [[Triple]]
-* [[Web of Science]] (Clarivate)
-* [[WorldCat Discovery]]* (OCLC)
+Thoth currently supports the export of metadata to [[BDSLive]] and [[EBSCO Knowledge Base]].
 
-### Web-scale Search Engines
+## Search Engines
 
-* [[Google Scholar]]
-* [[Microsoft Academic]]
-* [[Semantic Scholar]]
+
+
+
 
 ## Topic-specific bibliographies
 
