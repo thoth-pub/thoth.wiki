@@ -34,7 +34,7 @@ Publishers may use one of the available [[Publishing Platforms]], which allow au
 
 ### Authors
 
-Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on a one of the available commercial or open source [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the [[Green OA Repositories]].
+Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on one of the available commercial or open source [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the [[Green OA Repositories]].
 
 Thoth currently supports the export of metadata to all available [[Bibliographic Reference Management Platforms]] via [[BibTeX]].
 
@@ -72,11 +72,9 @@ Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Book
 
 ## Catalogs and Indices
 
-Platforms that aggregate and host metadata, promoting discovery of particular titles. 
+### Library Management Systems
 
-## Library Management Systems
-
-Catalog management systems for individual libraries.
+[[Library Management Systems]] allow a librarian to "manage their institution’s locally curated catalog of titles" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
 
 * [[ExLibris]] Alma (ProQuest)
 * [[Folio]]
@@ -86,7 +84,7 @@ Catalog management systems for individual libraries.
 * [[Worldshare]] (OCLC)
 
 
-## Knowledge Bases
+### Knowledge Bases
 
 Library-agnostic, global content indices.
 
@@ -99,12 +97,12 @@ Library-agnostic, global content indices.
 * [[WorldCat KnowledgeBase]] (OCLC)
 * [[Diamond Discovery Hub]] (OpenAIRE/EOSC/DIAMAS/CRAFT-OA)
 
-## Third-party Content Indices 
+### Third-party Content Indices 
 
 * [[DOAB]]*^    
 * [[Unpaywall]]
 
-## Publication Database Search Engines / Knowledge Graphs
+### Publication Database Search Engines / Knowledge Graphs
 
 Search engines built on top of publication databases tailored toward researches. See [Jeroen Bosman's excellent Scholarly search engine comparison](https://tinyurl.com/searchenginecomparison) for useful information regarding availability of publication types, etc. See also the [recent comparative study](https://arxiv.org/abs/2005.10732) by Visser, Van Eck, and Waltman. 
 
@@ -140,7 +138,7 @@ Search engines built on top of publication databases tailored toward researches.
 * [[Web of Science]] (Clarivate)
 * [[WorldCat Discovery]]* (OCLC)
 
-## Web-scale Search Engines
+### Web-scale Search Engines
 
 * [[Google Scholar]]
 * [[Microsoft Academic]]
