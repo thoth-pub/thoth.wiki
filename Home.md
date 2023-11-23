@@ -54,12 +54,7 @@ Thoth currently supports the export of metadata to [[Google Play Books]].
 
 [[Shadow Libraries]] are online databases of readily available content that is normally obscured or otherwise not readily accessible. Such content may be inaccessible for a number of reasons, including the use of paywalls, copyright controls, or other barriers to accessibility placed upon the content by its original owners" ([Wikipedia](https://en.wikipedia.org/wiki/Shadow_library)).
 
-| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
-| :---                            | :---          | :---          |:---|:---    |:---         |
-| [[Aaaaarg.fail]]              | Shadow        | N             | Y  | Y      | Push        |
-| [[Anna’s Archive]]              | Shadow        | N             | ?  | ?      | ?        |
-| [[Library Genesis]]            | Shadow        | N             | Y  | Y      | Push        |
-| [[Memory of the World]]        | Shadow        | N             | Y  | Y      | Push        |
+Thoth currently does not support export of metadata to any of the shadow libraries.
 
 ### National Libraries
 
@@ -89,10 +84,9 @@ Preprint servers such as Arxiv are exclusively oriented to articles.
 
 ## Ebook Distributors 
 
-Ebook distributors differ from Digital Libraries in the sense that they do not claim to offer a scholarly function, be that to research institutions or to the general public. Distributors repackage and normalize ebook metadata. Most ebook distributors operate some form of monetization scheme, which may not be hospitable to OA books.
+[[Ebook Distributors]] differ from Digital Libraries in the sense that they do not claim to offer a scholarly function, be that to research institutions or to the general public. Distributors repackage and normalize ebook metadata. Most ebook distributors operate some form of monetization scheme, which may not be hospitable to OA books.
 
 * [[Axiell]]
-* [[Open Edition]] 
 * [[Open Research Library]]
 * [[OverDrive]]*^
 * [[RNIB Bookshare]]
