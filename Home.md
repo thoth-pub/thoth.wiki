@@ -18,7 +18,7 @@ Thoth operates at several level in the Open Access book supply chain. We employ 
 
 ### Funders
 
-[[Work]] records in Thoth allow Content Creators to add information about [[Funding]] by referencing an [[Institution]] by means of [[Persistent Identifiers]] as well as further grant program and project information. Content Funders are able to harvest these data through one of the Thoth [[Metadata Formats]] or our [[Open API]].
+[[Work]] records in Thoth allow Content Creators to add information about [[Funding]] by referencing an [[Institution]] by means of [[Persistent Identifiers]] as well as further grant program and project information. Content Funders are able to harvest these data through one of the Thoth [[Metadata Formats]] or our [Open API](https://api.thoth.pub/graphiql).
 
 ### Libraries
 
