@@ -36,9 +36,7 @@ Whereas this wiki focuses on mainly on the digital OA book supply chain, many OA
 
 ### Authors
 
-Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on one of the available commercial or open source [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the [[Green OA Repositories]].
-
-Thoth currently supports the export of metadata to all available [[Bibliographic Reference Management Platforms]] via [[BibTeX]].
+Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on one of the available commercial or open source [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the [[Green OA Repositories]]. Thoth currently supports the export of metadata to all available [[Bibliographic Reference Management Platforms]] via [[BibTeX]].
 
 Authors are also end-users of the metadata provided by Thoth by accessing [[Knowledge Graphs]] and [[Web-Scale Search Engines]] and using any of the [[Content Platforms]] to access publications during their research phase.
 
@@ -46,46 +44,32 @@ Authors are also end-users of the metadata provided by Thoth by accessing [[Know
 
 ### Ebook Aggregators
 
-[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). 
-
-Thoth currently supports the export of metadata to [[Baobab ebooks]], [[EBSCO eBooks]], [[JSTOR]], [[Project MUSE]], and [[ProQuest Ebook Central]].
+[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). Thoth currently supports the export of metadata to [[Baobab ebooks]], [[EBSCO eBooks]], [[JSTOR]], [[Project MUSE]], and [[ProQuest Ebook Central]].
 
 ### OA Platforms and Repositories
 
-[[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
-
-Thoth currently supports the export of metadata to [[OAPEN]].
+[[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). Thoth currently supports the export of metadata to [[OAPEN]].
 
 ### Consumer Ebook Platforms
 
-[[Consumer Ebook Platforms]] "offer titles for an individual’s use and access, and do not actively support institutional or library integration" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
-
-Thoth currently supports the export of metadata to [[Google Play Books]].
+[[Consumer Ebook Platforms]] "offer titles for an individual’s use and access, and do not actively support institutional or library integration" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). Thoth currently supports the export of metadata to [[Google Play Books]].
 
 ### Shadow Libraries
 
-[[Shadow Libraries]] are online databases of readily available content that is normally obscured or otherwise not readily accessible. Such content may be inaccessible for a number of reasons, including the use of paywalls, copyright controls, or other barriers to accessibility placed upon the content by its original owners" ([Wikipedia](https://en.wikipedia.org/wiki/Shadow_library)).
-
-Thoth currently does not support export of metadata to any of the shadow libraries.
+[[Shadow Libraries]] are online databases of readily available content that is normally obscured or otherwise not readily accessible. Such content may be inaccessible for a number of reasons, including the use of paywalls, copyright controls, or other barriers to accessibility placed upon the content by its original owners" ([Wikipedia](https://en.wikipedia.org/wiki/Shadow_library)). Thoth currently does not support export of metadata to any of the shadow libraries.
 
 ## Ebook Distributors 
 
-[[Ebook Distributors]] differ from Digital Libraries in the sense that they do not claim to offer a scholarly function, be that to research institutions or to the general public. Distributors repackage and normalize ebook metadata. Most ebook distributors operate some form of monetization scheme, which may not be hospitable to OA books.
-
-Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Bookshare]].
+[[Ebook Distributors]] differ from Digital Libraries in the sense that they do not claim to offer a scholarly function, be that to research institutions or to the general public. Distributors repackage and normalize ebook metadata. Most ebook distributors operate some form of monetization scheme, which may not be hospitable to OA books. Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Bookshare]].
 
 ## Catalogs and Indices
 
 ### Third-party Content Indices 
 
-[[Third-party Content Indices]] are more specialized types of products that promote metadata curation and discovery. 
-
-Thoth currently supports the export of metadata to [[DOAB]].
+[[Third-party Content Indices]] are more specialized types of products that promote metadata curation and discovery. Thoth currently supports the export of metadata to [[DOAB]].
 
 ### Knowledge Bases
-[[Knowledge Bases]] are library-agnostic global content indices. 
-
-Thoth currently supports the export of metadata to [[BDSLive]] and [[EBSCO Knowledge Base]].
+[[Knowledge Bases]] are library-agnostic global content indices. Thoth currently supports the export of metadata to [[BDSLive]] and [[EBSCO Knowledge Base]].
 
 ### Topic-specific bibliographies
 
@@ -98,27 +82,6 @@ Bibliographies managed by scholarly organizations related to a specific field of
 
 * [[OpenCitations]]
 
-
-
-# OER
-
-Open Educational Resources (OER) focus mainly on textbooks rather than scholarly publications. 
-
-## Digital OER Libraries
-
-| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
-| :---                            | :---          | :---          |:---|:---    |:---         |
-| [[BCcampus OpenEd]]             | Public        | N             | Y  | N      | Push |
-| [[Merlot]]                      | Public        | Y             | Y  | N      | Push | 
-| [[OER Commons]]                 | Non-Profit    | Y             | Y  | N      | Push |
-| [[Open Textbook Library]]       | Non-Profit    | N             | Y  | N      | Push | 
-
-## OER Citation Indexes/Discovery Platforms
-
-* [[OASIS]]
-* [[Mason OER Metafinder]]
-* [[OERWorldmap]]
-* [[Pressbooks Directory]]
 
 # Thoth Archiving Network
 
@@ -199,4 +162,24 @@ See also list: https://coptr.digipres.org/Category:Preservation_System
 * [[Figshare]]
 * [[LibreCat]]
 * [[Invenio]] (Zenodo)
+
+# Open Educational Resources
+
+Open Educational Resources (OER) focus mainly on textbooks rather than scholarly publications. 
+
+## Digital OER Libraries
+
+| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
+| :---                            | :---          | :---          |:---|:---    |:---         |
+| [[BCcampus OpenEd]]             | Public        | N             | Y  | N      | Push |
+| [[Merlot]]                      | Public        | Y             | Y  | N      | Push | 
+| [[OER Commons]]                 | Non-Profit    | Y             | Y  | N      | Push |
+| [[Open Textbook Library]]       | Non-Profit    | N             | Y  | N      | Push | 
+
+## OER Citation Indexes/Discovery Platforms
+
+* [[OASIS]]
+* [[Mason OER Metafinder]]
+* [[OERWorldmap]]
+* [[Pressbooks Directory]]
 
