@@ -1,0 +1,1 @@
+[CEEOL](https://www.ceeol.com/) is a leading provider of academic eJournals, eBooks and Grey Literature documents in Humanities and Social Sciences from and about Central, East and Southeast Europe.
