@@ -29,8 +29,10 @@ The following Metadata Formats are scheduled for future investigation/developmen
   * [[MABXML]]
   * [[BITS XML]]
   * [[OPDS]]
-  * [[OAI-PMH]]
-  * [[RSS]]
+  * [[OAI-PMH]] (for broadcasting)
+  * [[RSS]] (for broadcasting)
+  * [[METS]] (for archiving)
+  * [[PREMIS]] (for archiving)
 * [[WikiData]]
   * [[WikiCite]]
 
