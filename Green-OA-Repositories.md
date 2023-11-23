@@ -5,3 +5,5 @@
 | [[Academia.edu]]                | Commercial   |
 | [[Humanities Commons]]          | Non-Profit  |
 | [[ResearchGate]]                | Commercial    | 
+
+Preprint servers such as [Arxiv](https://arxiv.org/) are exclusively oriented to articles.
