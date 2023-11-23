@@ -17,12 +17,11 @@ Clicking on any record allows you to edit it. Save the record by clicking **Save
 # Work Type (Mandatory)
 
 Select the type of the work from the dropdown list:
-* Book Chapter
-* Monograph
-* Edited Book
-* Textbook
-* Journal Issue
-* Book Set
+* [[Book Chapter]]
+* [[Monograph]]
+* [[Edited Book]]
+* [[Journal Issue]]
+* [[Book Set]]
 
 Not all fields are available for all Work Types. Non-available fields are greyed out.
 
