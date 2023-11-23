@@ -1,13 +1,5 @@
 <img src="https://punctumbooks.com/punctum/wp-content/uploads/2020/09/thoth-logo-latin.png" alt="Thoth" height="300" align="right"/>
 
-The following wiki lists all output formats, platforms, and other stakeholders that relate to the development of [[open]] source metadata management system Thoth. 
-
-* Those wikis marked with an asterisk (*) are identified in the [WP5 Scoping Report](https://copim.pubpub.org/pub/wp5-scoping-report-building-open-dissemination-system/) and are indexed as an issue in the [Thoth Project](https://github.com/thoth-pub/thoth/projects). 
-* Those wikis marked with a caret (^) have been successfully integrated in Thoth. 
-* Integration with those wikis marked with a addition sign (+) are currently under development.
-
-The transfer protocols and file specifications listed in this wiki are those which have current or future support by Thoth. Any updates are welcome at info@thoth.pub.
-
 The Thoth User Manual, for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
 # Data and Metadata
