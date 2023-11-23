@@ -56,6 +56,13 @@ Thoth currently supports the export of metadata to [[Google Play Books]].
 
 Thoth currently does not support export of metadata to any of the shadow libraries.
 
+## Ebook Distributors 
+
+[[Ebook Distributors]] differ from Digital Libraries in the sense that they do not claim to offer a scholarly function, be that to research institutions or to the general public. Distributors repackage and normalize ebook metadata. Most ebook distributors operate some form of monetization scheme, which may not be hospitable to OA books.
+
+Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Bookshare]].
+
+
 ### National Libraries
 
 Check the [List of National and State Libraries](https://en.wikipedia.org/wiki/List_of_national_and_state_libraries) (Wiki)
@@ -82,16 +89,7 @@ Check the [List of National and State Libraries](https://en.wikipedia.org/wiki/L
 
 Preprint servers such as Arxiv are exclusively oriented to articles.
 
-## Ebook Distributors 
 
-[[Ebook Distributors]] differ from Digital Libraries in the sense that they do not claim to offer a scholarly function, be that to research institutions or to the general public. Distributors repackage and normalize ebook metadata. Most ebook distributors operate some form of monetization scheme, which may not be hospitable to OA books.
-
-* [[Axiell]]
-* [[Open Research Library]]
-* [[OverDrive]]*^
-* [[RNIB Bookshare]]
-* [[StreetLib]]
-* [[Unglue.it]]
 
 # Catalogs and Indices
 
