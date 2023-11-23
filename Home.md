@@ -38,7 +38,7 @@ Whereas this wiki focuses on mainly on the digital OA book supply chain, many OA
 
 Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on one of the available commercial or open source [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the [[Green OA Repositories]]. Thoth currently supports the export of metadata to all available [[Bibliographic Reference Management Platforms]] via [[BibTeX]].
 
-Authors are also end-users of the metadata provided by Thoth by accessing [[Knowledge Graphs]] and [[Web-Scale Search Engines]] and using any of the [[Content Platforms]] to access publications during their research phase.
+Authors are also end-users of the metadata provided by Thoth by accessing [[Knowledge Graphs]] and [[Web-Scale Search Engines]] and using any of the [Content Platforms](#content-platforms) to access publications during their research phase.
 
 ## Content Platforms
 
