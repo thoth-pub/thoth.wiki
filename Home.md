@@ -70,21 +70,7 @@ Thoth currently does not support export of metadata to any of the shadow librari
 
 Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Bookshare]].
 
-
-### National Libraries
-
-
-
-### GLAM libraries
-
-* [[Europeana]]
-* [[Digital Public Library of America]] (DPLA)
-
-
-
-
-
-# Catalogs and Indices
+## Catalogs and Indices
 
 Platforms that aggregate and host metadata, promoting discovery of particular titles. 
 
