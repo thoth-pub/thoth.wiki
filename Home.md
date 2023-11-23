@@ -34,6 +34,8 @@ The [[Thoth User Manual]], for publishers and other creators of metadata records
 
 Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on a one of the available commercial or non-profit [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the commercial or non-profit [[Green OA Repositories]].
 
+Thoth currently supports the export of metadata to [[Zotero]].
+
 ## Content Platforms
 
 ### Ebook Aggregators
