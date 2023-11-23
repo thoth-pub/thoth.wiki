@@ -1,7 +1,5 @@
 <img src="https://punctumbooks.com/punctum/wp-content/uploads/2020/09/thoth-logo-latin.png" alt="Thoth" height="300" align="right"/>
 
-The Thoth User Manual, for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
-
 # Data and Metadata
 
 In the digital realm, a [[Work]] usually consists of two constituent parts: data and metadata. The data comprise the contents of the publications, the information contained in it targeted at human readers, machine readers, or both. The metadata comprise all the data *about* the publication, such as its author, title, and subject classification. 
@@ -29,6 +27,8 @@ Libraries have become increasingly important Content Funders in the OA Book Supp
 ### Publishers
 
 Thoth is primarily designed as a platform for Content Creators, in particular Open Access Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [[Content Platforms]], [[Distributors]], and [[Catalogs & Indices]].
+
+The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
 
 
