@@ -39,7 +39,7 @@ Thoth currently supports a number of object identifiers, depending on the type o
 # Subject Identifiers
 Subject identifiers provide a standardized schema of classifying thematic subjects. Most subject identifiers are copyrighted schemata with limited reach, especially the schemes of [[Bowker]] and [[Kindle Digital Publishing]]. The only open standard is [[Thema]].
 
-Thoth currently supports the following subject identifiers to be included in a [[Work]]:
+Thoth currently supports the following subject identifiers to be included in a [[Work|Thoth_Works]]:
 
 * [[BIC]] (superseded by [[Thema]])
 * [[BISAC]]
