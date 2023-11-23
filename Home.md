@@ -4,7 +4,7 @@ The [[Thoth User Manual]], for publishers and other creators of metadata records
 
 # Data and Metadata
 
-In the digital realm, a [[Work]] usually consists of two constituent parts: data and metadata. The data comprise the contents of the publications, the information contained in it targeted at human readers, machine readers, or both. The metadata comprise all the data *about* the publication, such as its author, title, and subject classification. 
+In the digital realm, a [[Work|Thoth_Works]] usually consists of two constituent parts: data and metadata. The data comprise the contents of the publications, the information contained in it targeted at human readers, machine readers, or both. The metadata comprise all the data *about* the publication, such as its author, title, and subject classification. 
 
 Metadata are frequently also part of the Work. For example, the title and author are often mentioned on the opening pages, and the ISBN numbers are usually listed in the colophon. Despite this partial overlap, it is useful to distinguish between data and metadata, as they are handled in distinct manners in the Open Access book supply chain. There are several international [[Metadata Standards]] setting baseline quality criteria for metadata.
 
@@ -18,7 +18,7 @@ Thoth operates at several level in the Open Access book supply chain. We employ 
 
 ### Funders
 
-[[Work]] records in Thoth allow Content Creators to add information about [[Funding]] by referencing an [[Institution]] by means of [[Persistent Identifiers]] as well as further grant program and project information. Content Funders are able to harvest these data through one of the Thoth [[Metadata Formats]] or our [Open API](https://api.thoth.pub/graphiql).
+[[Work|Thoth_Works]] records in Thoth allow Content Creators to add information about [[Funding]] by referencing an [[Institution|Thoth_Institutions]] by means of [[Persistent Identifiers]] as well as further grant program and project information. Content Funders are able to harvest these data through one of the Thoth [[Metadata Formats]] or our [Open API](https://api.thoth.pub/graphiql).
 
 ### Libraries
 
