@@ -1,5 +1,5 @@
 
-Persistent identifiers allow the unique identification of a categories such as a book or chapter, institution, project, or maker. The aim of a persistent identifier is to provide a single, unambiguous, machine-readable reference to a physical or digital object. This has proved to be impossible without strict top-down human data management, but we're trying.
+A Persistent Identifier allows for the unique identification of a categories such as a book or chapter, institution, project, or maker. The aim of a persistent identifier is to provide a single, unambiguous, machine-readable reference to a physical or digital object. This has proved to be impossible without strict top-down human data management, but we're trying.
 
 # Maker Identifiers
 
