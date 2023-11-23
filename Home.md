@@ -30,6 +30,19 @@ Thoth is primarily designed as a platform for Content Creators, in particular Op
 
 The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
+### Authors
+
+### Green OA Repositories
+
+[[Green OA Repositories]] allow authors directly to deposit the data and metadata of their publications without the necessary intervention of a publisher. 
+
+| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
+| :---                            | :---          | :---          |:---|:---    |:---         |
+| [[Academia.edu]]                | For Profit    | Y             | Y  | Y      | Push        | 
+| [[ResearchGate]]                | For Profit    | Y             | Y  | Y      | Push        |
+
+Preprint servers such as Arxiv are exclusively oriented to articles.
+
 ## Content Platforms
 
 ### Ebook Aggregators
@@ -65,29 +78,14 @@ Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Book
 
 ### National Libraries
 
-Check the [List of National and State Libraries](https://en.wikipedia.org/wiki/List_of_national_and_state_libraries) (Wiki)
 
-* [[British Library]]*
-* [[Library of Congress]]*
-* [[National Library of France]]
-* [[National Library of Germany]]
-* [[National Library of Scotland]]
-* [[National Library of Spain]]
-* [[National Library of Sweden]]
 
 ### GLAM libraries
 
 * [[Europeana]]
 * [[Digital Public Library of America]] (DPLA)
 
-### Green OA Repositories
 
-| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
-| :---                            | :---          | :---          |:---|:---    |:---         |
-| [[Academia.edu]]                | For Profit    | Y             | Y  | Y      | Push        | 
-| [[ResearchGate]]                | For Profit    | Y             | Y  | Y      | Push        |
-
-Preprint servers such as Arxiv are exclusively oriented to articles.
 
 
 
