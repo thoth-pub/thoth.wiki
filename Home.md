@@ -34,39 +34,13 @@ The [[Thoth User Manual]], for publishers and other creators of metadata records
 
 ### Ebook Aggregators
 
-[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725))
+[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
+
+### OA Platforms and Repositories
+
+Unlike [[Ebook Aggregators]], [[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
 
 
-
-### Content Repositories
-
-| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
-| :---                            | :---          | :---          |:---|:---    |:---         |
-| [[Baobab ebooks]]*^              | Commercial    | Y             | Y  | Y      | ?        |
-| [[Cairn]]                       |               |               |    |        |             | 
-| [[CEEOL]]|                      |               |               |    |        |             |
-| [[CLACSO]]                      | Non-Profit    | ?             | Y  | N      | ?           |
-| [[EBSCO ebooks]]*^              | Commercial    | Y             | Y  | Y      | Push        |
-| [[Érudit]]                      | Non-Profit    | ?             | Y  | Y      | ?           |
-| [[Finna.fi]]                    | Non-Profit    | ?             | Y  | Y      | ?           |
-| [[Hathi Trust Digital Library]] | Non-Profit    | ?             | Y  | N      | Push        |
-| [[Internet Archive]]*^          | Non-Profit    | N             | Y  | Y      | Push        |
-| [[JSTOR]]*^                     | Non-Profit    | Y             | Y  | Y      | Push        |
-| [[OAPEN]]*^                     | Non-Profit    | Y             | Y  | N      | Push        |
-| [[Open Bookshelf]] (DPLA)       | Non-Profit    | ?             | Y  | Y      | ?           |
-| [[OpenEdition]]                 | Non-Profit    | ?             | Y  | Y      | ?           |
-| [[Open Library]]                | Non-Profit    | Y             | Y  | Y      | Push        |
-| [[Project Gutenberg]]           | Non-Profit    | N             | Y  | N      | Push        |
-| [[Project MUSE]]*^              | Non-Profit    | Y             | Y  | Y      | Push        |
-| [[ProQuest Ebook Central]]^     | Commercial    | Y             | Y  | Y      | Push        |
-| [[ScIELO Books]]                | Non-Profit    | ?             | Y  | Y      | ?           |
-| [[Standard Ebooks]]             | Non-Profit    | ?             | Y  | Y      | ?           |
-| [[TOME]] (figshare)             | Non-Profit    | ?             | Y  | Y      | ?           |
-| [[UC Digitalis]]                |               |               |    |        |             |
-| [[Ulibros]]                     | Non-Profit    | N             | Y  | N      | ?        |
-| [[Verdensbiblioteket]]          | Non-Profit    | N             | Y  | N      | ?        |
-| [[Wikibooks]]                   | Non-Profit    | N             | Y  | N      | ?        |
-| [[Wikisource]]                  | Non-Profit    | N             | Y  | N      | ?        |
 
 ### Shadow Libraries
 
