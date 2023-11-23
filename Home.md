@@ -2,7 +2,7 @@
 
 The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be found [here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
-The wiki below provides an overview of Thoth's approach to [Data and Metadata](#data-and-metadata) and its interactions with the [Open Access Book Supply Chain](open-access-book-supply-chain). It also provides an overview of the [[Thoth Archiving Network]](#thoth-archiving-network).
+The wiki below provides an overview of Thoth's approach to [Data and Metadata](#data-and-metadata) and its interactions with the [Open Access Book Supply Chain](open-access-book-supply-chain). It also provides an overview of the [Thoth Archiving Network](#thoth-archiving-network).
 
 # Data and Metadata
 
@@ -26,7 +26,7 @@ Thoth operates at several level in the Open Access book supply chain. We employ 
 
 Libraries, both University Libraries and [[National Libraries]], have become increasingly important Content Funders in the OA Book Supply Chain. Thoth is partially funded by library subscriptions through the [Open Book Collective](https://www.openbookcollective.org/view/package/20/summary/) and in return Thoth provides high-quality metadata in a range of [[Metadata Formats]] including [[MARC 21]] that libraries can ingest into their [[Library Management Systems]].
 
-Additionally, Thoth is working with University Libraries in the context of the [[Thoth Archiving Network]](#thoth-archiving-network).
+Additionally, Thoth is working with University Libraries in the context of the [Thoth Archiving Network](#thoth-archiving-network).
 
 ## Content Creators
 
@@ -89,83 +89,26 @@ Bibliographies managed by scholarly organizations related to a specific field of
 
 # Thoth Archiving Network
 
-For open archiving there is an Open Archiving Information System ([[OAIS]]) ISO definition.
+The Thoth Archiving Network comprises an expanding number of institutional repositories that archive the metadata stored in Thoth and its linked data for long-term preservation purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
 
-## Existing Preservation Solutions
-See also list: https://coptr.digipres.org/Category:Preservation_System
-* [[Archive-It]]
-* [[Archivematica]]
-* [[Arkivum Perpetua]]
-* [[APTrust]]
-* [[CINES]]
-* [[CLOCKSS]]
-* [[Conifer]]
-* [[Digital Bedrock]]
-* [[Emulation as a Service Infrastructure (EaaSI)]]
-* [[Fulcrum]]
-* [[GitHub Archive Programme]]
-* [[HathiTrust]]
+The following [[Preservation Repositories]] are currently connected to Thoth as part of the Thoth Archiving Network:
+
 * [[Internet Archive]]
-* [[LIBSAFE]]
-* [[LOCKSS]]
-* [[MetaArchive]]
-* [[Perma.cc]]
-* [[Portico]]
-* [[Preservica]]
-* [[ReplayWeb.Page]]
-* [[RODA]]
-* [[Samvera]]
-* [[Wayback Machine]]
-* [[WebCite]]
-* [[Zenodo]]
+* Cambridge University Library "Apollo" Repostory (via [[DSpace]])
+* Loughborough University Library Repository (via [[Figshare]])
+
+
+
 
 ## Metadata Schemas
 
-* [[XML]]
-  * [[METS]]
-  * [[PREMIS]]
 
-## Archiving Formats
 
-* [[SWORD]]
-
-### Web Archiving Formats
-
-* [[ARC]]
-* [[BagIt]]
-* [[HAR]]
-* [[WACZ]]
-* [[WARC]]
-* [[WBN]]
-
-### General File Archiving Formats
-
-* [[TAR]]
-* [[ZIP]]
-
-### Image Compression Formats
-
-* [[G4]]
-* [[ITU]] 
-* [[JP2 (JPEG 2000 part 1)]]
-* [[TIFF]]
-
-### Molecular Data Archiving Formats
-
-* [[CDX]]
-
-### Other Formats
-
-* [[Unicode OCR]] (??)
 
 
 ## Repository Systems
 
-* [[DSpace]]
-* [[EPrints]]
-* [[Figshare]]
-* [[LibreCat]]
-* [[Invenio]] (Zenodo)
+
 
 # Open Educational Resources
 
