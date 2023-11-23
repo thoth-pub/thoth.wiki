@@ -6,8 +6,8 @@ The **Publications** page will display the Publications the user has access to. 
 | Work Title   | Title of the Work the Publication belongs to |
 | Work DOI    | DOI of the Work the Publication belongs to |
 | Publisher      | Name of the Publisher |
-| Type | Publication Type |
-| ISBN | Publication ISBN |
+| Type | [[Publication Type]] |
+| ISBN | Publication [[ISBN]] |
 | URL | Publication URL |
 | UpdatedAt    | Date/time of most recent update |
 
