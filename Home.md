@@ -30,7 +30,9 @@ Libraries, both University Libraries and [[National Libraries]], have become inc
 
 Thoth is primarily designed as a platform for Content Creators, in particular Open Access Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [Content Platforms](#content-platforms), [Ebook Distributors](#ebook-distributors), and [Catalogs and Indices](#catalogs-and-indices).
 
-Publishers may use one of the available [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating collaborating with [[Open Monograph Press]] and [[PubPub]] to improve integration with their in-platform metadata management functionalities.
+Publishers may use one of the available commercial [[Title Management Platforms]] or [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating collaborating with [[Open Monograph Press]] and [[PubPub]] to improve integration with their in-platform metadata management functionalities.
+
+Whereas this wiki focuses on mainly on the digital OA book supply chain, many OA publishers also publish print books via one of the commercial [[Print Book Distributors]].
 
 ### Authors
 
@@ -85,45 +87,18 @@ Thoth currently supports the export of metadata to [[DOAB]].
 
 Thoth currently supports the export of metadata to [[BDSLive]] and [[EBSCO Knowledge Base]].
 
-## Search Engines
-
-
-
-
-
-## Topic-specific bibliographies
+### Topic-specific bibliographies
 
 Bibliographies managed by scholarly organizations related to a specific field of inquiry.
 
 * [[MLA Bibliography]]
 * [[Database of Medieval Digital Resources]] (Medieval Academy of America)
 
-# References and Citations
-
 ## Citation Indices
 
 * [[OpenCitations]]
 
-## Bibliographic Reference Management Platforms
 
-
-# Title Management Platforms
-
-* [[Bibliosuite]]
-* [[BookSonix]]
-* [[Consonance]]
-* [[Firebrand]]
-* [[Klopotek]]
-
-
-
-# Print Book Distributors
-
-Print Book Distributors allow both authors and publisher to publish print-on-demand hardcopies. They require the manual input of metadata upload of print-ready PDF files without apparent batch or automated upload options. 
-
-* [[Ingram Lightning Source]]
-* [[Kindle Digital Publishing]]
-* [[Lulu]]
 
 # OER
 
