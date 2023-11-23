@@ -20,7 +20,7 @@ Thoth operates at several level in the Open Access book supply chain. We employ 
 
 ### Libraries
 
-Libraries have become increasingly important Content Funders in the OA Book Supply Chain. Thoth is partially funded by library subscriptions through the [Open Book Collective](https://www.openbookcollective.org/view/package/20/summary/) and in return Thoth provides high-quality metadata in a range of [[Metadata Formats]] including [[MARC 21]]. We are working closely with library partners to better integrate Thoth into library cataloguing systems.
+Libraries, both University Libraries and [[National Libraries]], have become increasingly important Content Funders in the OA Book Supply Chain. Thoth is partially funded by library subscriptions through the [Open Book Collective](https://www.openbookcollective.org/view/package/20/summary/) and in return Thoth provides high-quality metadata in a range of [[Metadata Formats]] including [[MARC 21]]. We are working closely with library partners to better integrate Thoth into library cataloguing systems.
 
 ## Content Creators
 
