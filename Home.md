@@ -34,7 +34,7 @@ The [[Thoth User Manual]], for publishers and other creators of metadata records
 
 ### Ebook Aggregators
 
-Ebook aggregators "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725))
+[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725))
 
 
 
