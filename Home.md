@@ -54,6 +54,8 @@ Authors are also end-users of the metadata provided by Thoth by accessing [[Know
 
 [[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). Thoth currently supports the export of metadata to [[OAPEN]].
 
+A special category of OA Platforms and Repositories are [[Digital OER Libraries]], which focus mainly on textbooks rather than scholarly publications. 
+
 ### Consumer Ebook Platforms
 
 [[Consumer Ebook Platforms]] "offer titles for an individual’s use and access, and do not actively support institutional or library integration" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). Thoth currently supports the export of metadata to [[Google Play Books]].
@@ -70,7 +72,9 @@ Authors are also end-users of the metadata provided by Thoth by accessing [[Know
 
 ### Third-party Content Indices 
 
-[[Third-party Content Indices]] are more specialized types of products that promote metadata curation and discovery. Thoth currently supports the export of metadata to [[DOAB]].
+[[Third-party Content Indices]] are more specialized types of products that promote metadata curation and discovery. Thoth currently supports the export of metadata to [[DOAB]]. 
+
+[[OER Discovery Platforms]] provide similar services for open textbooks.
 
 ### Knowledge Bases
 [[Knowledge Bases]] are library-agnostic global content indices. Thoth currently supports the export of metadata to [[BDSLive]] and [[EBSCO Knowledge Base]].
@@ -89,7 +93,7 @@ Bibliographies managed by scholarly organizations related to a specific field of
 
 # Thoth Archiving Network
 
-The Thoth Archiving Network comprises an expanding number of institutional repositories that archive the metadata stored in Thoth and its linked data for long-term preservation purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
+The Thoth Archiving Network comprises an expanding number of institutional repositories that archive the metadata stored in Thoth and its linked data for long-term preservation purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]] such as [[DSpace]] or [[Figshare]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
 
 The following [[Preservation Repositories]] are currently connected to Thoth as part of the Thoth Archiving Network:
 
@@ -100,33 +104,5 @@ The following [[Preservation Repositories]] are currently connected to Thoth as 
 
 
 
-## Metadata Schemas
 
-
-
-
-
-## Repository Systems
-
-
-
-# Open Educational Resources
-
-Open Educational Resources (OER) focus mainly on textbooks rather than scholarly publications. 
-
-## Digital OER Libraries
-
-| Name                            | Governance    | Membership    | OA | non-OA | Ingest      |
-| :---                            | :---          | :---          |:---|:---    |:---         |
-| [[BCcampus OpenEd]]             | Public        | N             | Y  | N      | Push |
-| [[Merlot]]                      | Public        | Y             | Y  | N      | Push | 
-| [[OER Commons]]                 | Non-Profit    | Y             | Y  | N      | Push |
-| [[Open Textbook Library]]       | Non-Profit    | N             | Y  | N      | Push | 
-
-## OER Citation Indexes/Discovery Platforms
-
-* [[OASIS]]
-* [[Mason OER Metafinder]]
-* [[OERWorldmap]]
-* [[Pressbooks Directory]]
 
