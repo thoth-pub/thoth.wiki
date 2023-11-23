@@ -14,13 +14,19 @@ The Thoth User Manual, for publishers and other creators of metadata records in 
 
 In the digital realm, a [[Work]] usually consists of two constituent parts: data and metadata. The data comprise the contents of the publications, the information contained in it targeted at human readers, machine readers, or both. The metadata comprise all the data *about* the publication, such as its author, title, and subject classification. 
 
-Metadata are frequently also part of the Work. For example, the title and author are often mentioned on the opening pages, and the ISBN numbers are usually listed in the colophon. Despite this partial overlap, it is useful to distinguish between data and metadata, as they are handled in distinct manners in the Open Access supply chain. There are several international [[Metadata Standards]] setting baseline quality criteria for metadata.
+Metadata are frequently also part of the Work. For example, the title and author are often mentioned on the opening pages, and the ISBN numbers are usually listed in the colophon. Despite this partial overlap, it is useful to distinguish between data and metadata, as they are handled in distinct manners in the Open Access book supply chain. There are several international [[Metadata Standards]] setting baseline quality criteria for metadata.
 
 There are specific digital [[Data Formats]] and [[Metadata Formats]] that are supported by Thoth. An important subset of metadata is formed by [[Persistent Identifiers]].
 
-# Content Platforms and Distributors
+# Open Access Book Supply Chain
 
-The following categorization in **Content Platforms and Distributors** and **Catalogs and Indices** has been adapted from Michael Clarke and Laura Ricci's draft report [*OA Books Supply Chain Mapping*](https://drive.google.com/file/d/1iCu5OlT1cFDyq6r6yBC6orgjoEMJthor/view).
+Thoth operates at several level in the Open Access book supply chain. We employ here the categorization of key stakeholders and intermediaries proposed in Michael Clarke and Laura Ricci's 2021 report [*OA Books Supply Chain Mapping*](https://zenodo.org/records/4681725).
+
+## Content Funders
+
+Content Funders can be categorized into *funders* and *libraries.* [[Work]] records in Thoth allow Content Creators to add information about [[Funding]] by referencing an [[Institution]] by means of a [[Persistent Identifier]] as well as further grant program and project information. Content Funders are able to harvest these data through one of the Thoth [[Metadata Formats]] or our [[Open API]].
+
+
 
 ## Content Platforms
 
