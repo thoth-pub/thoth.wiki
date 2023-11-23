@@ -19,13 +19,13 @@ Thoth supports the inclusion of [[Funder Registry]] DOIs and [[ROR]] identifiers
 
 Thoth currently supports a number of object identifiers, depending on the type of object that needs to be identified:
 
-* [[Work]]
+* [[Work|Thoth_Works]]
    * [[DOI]] (for [[Book Chapter]], [[Monograph]], and [[Edited Book]])
    * [[LCCN]] (for [[Monograph]] and [[Edited Book]])
    * [[OCLC Number]] (for [[Monograph]] and [[Edited Book]])
-* [[Publication]]
+* [[Publication|Thoth_Publications]]
    * [[ISBN]]
-* [[Series]]
+* [[Series|Thoth_Series]]
    * [[ISSN]]
 
 ## Other Object Identifiers
