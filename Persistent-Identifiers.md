@@ -13,7 +13,7 @@ Thoth supports the inclusion of [[ORCiD]] identifiers to a [[Contributor|Thoth_C
 
 There are several databases of institution identifiers. [[Funder Registry]] is run by [[CrossRef]], which provides Crossref funder IDs. An open and community-led option is [[ROR]] (which has superseded [[GRID]], whose database is correlated with [[Wikidata]], and [[ISNI]].
 
-Thoth supports the inclusion of [[Funder Registry]] DOIs and [[ROR]] identifiers to an [[Institution]].
+Thoth supports the inclusion of [[Funder Registry]] DOIs and [[ROR]] identifiers to an [[Institution|Thoth_Institutions]].
 
 # Object Identifiers
 
