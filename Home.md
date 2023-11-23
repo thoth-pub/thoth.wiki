@@ -16,8 +16,6 @@ Thoth operates at several level in the Open Access book supply chain. We employ 
 
 ## Content Funders
 
-Content Funders can be categorized into Funders and Libraries.
-
 ### Funders
 
 [[Work]] records in Thoth allow Content Creators to add information about [[Funding]] by referencing an [[Institution]] by means of [[Persistent Identifiers]] as well as further grant program and project information. Content Funders are able to harvest these data through one of the Thoth [[Metadata Formats]] or our [[Open API]].
@@ -25,6 +23,14 @@ Content Funders can be categorized into Funders and Libraries.
 ### Libraries
 
 Libraries have become increasingly important Content Funders in the OA Book Supply Chain. Thoth is partially funded by library subscriptions through the [Open Book Collective](https://www.openbookcollective.org/view/package/20/summary/) and in return Thoth provides high-quality metadata in a range of [[Metadata Formats]] including [[MARC 21]]. We are working closely with library partners to better integrate Thoth into library cataloguing systems.
+
+## Content Creators
+
+### Publishers
+
+Thoth is primarily designed as a platform for Content Creators, in particular Open Access Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [[Content Platforms]], [[Distributors]], and [[Catalogs & Indices]].
+
+
 
 
 
