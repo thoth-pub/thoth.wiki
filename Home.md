@@ -28,7 +28,7 @@ Libraries, both University Libraries and [[National Libraries]], have become inc
 
 ### Publishers
 
-Thoth is primarily designed as a platform for Content Creators, in particular Open Access Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [Content Platforms](#content-platforms), [Distributors](#distributors), and [Catalogs & Indices](#catalogs-&-indices).
+Thoth is primarily designed as a platform for Content Creators, in particular Open Access Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [Content Platforms](#content-platforms), [Ebook Distributors](#ebook-distributors), and [Catalogs and Indices](#catalogs-and-indices).
 
 Publishers may use one of the available [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating collaborating with [[Open Monograph Press]] and [[PubPub]] to improve integration with their in-platform metadata management functionalities.
 
