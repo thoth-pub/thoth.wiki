@@ -1,5 +1,7 @@
 <img src="https://punctumbooks.com/punctum/wp-content/uploads/2020/09/thoth-logo-latin.png" alt="Thoth" height="300" align="right"/>
 
+The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
+
 # Data and Metadata
 
 In the digital realm, a [[Work]] usually consists of two constituent parts: data and metadata. The data comprise the contents of the publications, the information contained in it targeted at human readers, machine readers, or both. The metadata comprise all the data *about* the publication, such as its author, title, and subject classification. 
@@ -28,13 +30,27 @@ Libraries, both University Libraries and [[National Libraries]], have become inc
 
 Thoth is primarily designed as a platform for Content Creators, in particular Open Access Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [[Content Platforms]], [[Distributors]], and [[Catalogs & Indices]].
 
-The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
+Publishers may use one of the available [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating collaborating with [[Open Monograph Press]] and [[PubPub]] to improve integration with their in-platform metadata management functionalities.
+
+# Publishing Platforms
+
+Publishing platforms 
+
+* [[Fulcrum]]
+* [[Kotahi]] (formerly Editoria)
+* [[Manifold]]
+* [[Open Monograph Press]] (PKP)+
+* [[Pressbooks]]
+* [[PubPub]]+
+* [[Scalar]]
+
+
 
 ### Authors
 
-Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on a one of the available commercial or non-profit [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the commercial or non-profit [[Green OA Repositories]].
+Individuals authors are not a targeted user group of Thoth. They may manage their private bibliographic metadata on a one of the available commercial or open source [[Bibliographic Reference Management Platforms]] and upload their research directly to one of the [[Green OA Repositories]].
 
-Thoth currently supports the export of metadata to [[Zotero]].
+Thoth currently supports the export of metadata to all available [[Bibliographic Reference Management Platforms]] via [[BibTeX]].
 
 ## Content Platforms
 
@@ -173,20 +189,6 @@ Bibliographies managed by scholarly organizations related to a specific field of
 
 ## Bibliographic Reference Management Platforms
 
-All currently available bibliographic management platforms support import from [[BibTeX]] and [[RIS]]. Overall, these appear to be the two major formats. An excellent overview of every single platform is provided on the [OpenOffice wiki](https://wiki.openoffice.org/wiki/Bibliographic/Software_and_Standards_Information).
-
-| Name             | Target User   | Type        | [[BibTeX]] | [[RIS]] |
-| :---             | :---          | :---        | :---       | :---    |
-| [[BibDesk]]      | Individual    | Open Source | [Y](https://bibdesk.sourceforge.io/manual/BibDeskHelp_16.html) | [Y](https://bibdesk.sourceforge.io/manual/BibDeskHelp_6.html) | 
-| [[Bibliographix]]| Individual    | Open Source | [Y](http://mybibliographix.de/wp/datenimport/) | [Y](http://mybibliographix.de/wp/datenimport/) |
-| [[Biblioscape]]  | Individual    | Commercial  | Y | Y |
-| [[Bibus]]        | Individual    | Open Source | ? | ? |
-| [[Citavi]]       | Individual    | Commercial  | [Y](https://www1.citavi.com/sub/manual5/en/index.html?importing_a_bibtex_file.html) | [Y](https://www1.citavi.com/sub/manual5/en/index.html?importing_a_ris_file.html)|
-| [[EndNote]]      | Individual    | Commercial  | ? | [Y](https://support.clarivate.com/Endnote/s/article/EndNote-Importing-RIS-files-and-associating-them-with-EndNote?language=en_US)| 
-| [[Mendeley]]     | Individual    | Commercial  | [Y](https://guides.libraries.psu.edu/mendeley/add)| [Y](https://guides.libraries.psu.edu/mendeley/add)|
-| [[Papers]]       | Individual    | Commercial  | [Y](https://support.papersapp.com/support/solutions/articles/30000026491-how-do-i-import-from-another-reference-manager-endnote-mendeley-zotero-refworks-reference-manager-) | Y |
-| [[RefWorks]]     | Individual    | Commercial  | ? | [Y](https://knowledge.exlibrisgroup.com/RefWorks/Legacy_RefWorks/03Get_References/020Converting_from_Other_Bibliographic_Management_Programs) |
-| [[Zotero]]*      | Individual    | Open Source | [Y](https://www.zotero.org/support/kb/importing_standardized_formats)| [Y](https://www.zotero.org/support/kb/importing_standardized_formats)|
 
 # Title Management Platforms
 
@@ -196,17 +198,7 @@ All currently available bibliographic management platforms support import from [
 * [[Firebrand]]
 * [[Klopotek]]
 
-# Publishing Platforms
 
-Publishing platforms allow authors, editors, and publishers to collaborate in a digital, in-browser environment, with a potential to radically transform publishing production pipelines.
-
-* [[Fulcrum]]
-* [[Kotahi]] (formerly Editoria)
-* [[Manifold]]
-* [[Open Monograph Press]] (PKP)+
-* [[Pressbooks]]
-* [[PubPub]]+
-* [[Scalar]]
 
 # Print Book Distributors
 
