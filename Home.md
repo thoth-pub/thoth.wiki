@@ -10,7 +10,7 @@ There are specific digital [[Data Formats]] and [[Metadata Formats]] that are su
 
 # Open Access Book Supply Chain
 
-Thoth operates at several level in the Open Access book supply chain. We employ here the categorization of key stakeholders and intermediaries proposed in Michael Clarke and Laura Ricci's 2021 report [*OA Books Supply Chain Mapping*](https://zenodo.org/records/4681725).
+Thoth operates at several level in the Open Access book supply chain. We employ here the categorization of key stakeholders and intermediaries proposed in Michael Clarke and Laura Ricci's 2021 report *OA Books Supply Chain Mapping* ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
 
 ## Content Funders
 
@@ -30,11 +30,13 @@ Thoth is primarily designed as a platform for Content Creators, in particular Op
 
 The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be [found here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
-
-
-
-
 ## Content Platforms
+
+### Ebook Aggregators
+
+Ebook aggregators "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725))
+
+
 
 ### Content Repositories
 
