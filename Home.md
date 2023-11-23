@@ -34,12 +34,15 @@ The [[Thoth User Manual]], for publishers and other creators of metadata records
 
 ### Ebook Aggregators
 
-[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
+[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). 
+
+Thoth currently supports the export of metadata to [[Baobab ebooks]], [[EBSCO eBooks]], [[JSTOR]], [[Project MUSE]], and [[ProQuest Ebook Central]].
 
 ### OA Platforms and Repositories
 
 Unlike [[Ebook Aggregators]], [[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
 
+Thoth currently supports the export of metadata to [[OAPEN]].
 
 
 ### Shadow Libraries
@@ -250,7 +253,7 @@ Open Educational Resources (OER) focus mainly on textbooks rather than scholarly
 * [[OERWorldmap]]
 * [[Pressbooks Directory]]
 
-# Archiving and Preservation 
+# Thoth Archiving Network
 
 For open archiving there is an Open Archiving Information System ([[OAIS]]) ISO definition.
 
