@@ -301,7 +301,7 @@ Select the language relation from a dropdown list.
 ### Main
 Select whether the language is the main language of the work from a dropdown list.
 
-## Subjects (_Optional on chapter level, recommended on book level entries)
+## Subjects (_Optional on chapter level, recommended on book level entries_)
 
 Click **Add Subject** to add a new subject.
 
