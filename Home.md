@@ -2,7 +2,7 @@
 
 The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be found [here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
-The wiki below provides an overview of Thoth's approach to [Data and Metadata](#data-and-metadata) and its interactions with the [Open Access Book Supply Chain](open-access-book-supply-chain). It also provides an overview of the [Thoth Archiving Network](#thoth-archiving-network).
+The wiki below provides an overview of Thoth's approach to [Data and Metadata](#data-and-metadata) and its interactions with the [Open Access Book Supply Chain](#open-access-book-supply-chain). It also provides an overview of the [Thoth Archiving Network](#thoth-archiving-network).
 
 # Data and Metadata
 
