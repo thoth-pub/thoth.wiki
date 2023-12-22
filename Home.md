@@ -48,17 +48,17 @@ Authors are also end-users of the metadata provided by Thoth by accessing [[Know
 
 ### Ebook Aggregators
 
-[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). Thoth currently supports the export of metadata to [[Baobab ebooks]], [[EBSCO eBooks]], [[JSTOR]], [[Project MUSE]], and [[ProQuest Ebook Central]].
+[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clarke & Ricci 2021](https://doi.org/10.5281/zenodo.4681725)). Thoth currently supports the export of metadata to [[Baobab ebooks]], [[EBSCO eBooks]], [[JSTOR]], [[Project MUSE]], and [[ProQuest Ebook Central]].
 
 ### OA Platforms and Repositories
 
-[[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). Thoth currently supports the export of metadata to [[OAPEN]].
+[[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clarke & Ricci 2021](https://doi.org/10.5281/zenodo.4681725)). Thoth currently supports the export of metadata to [[OAPEN]].
 
 A special category of OA Platforms and Repositories are [[Digital OER Libraries]], which focus mainly on textbooks rather than scholarly publications. 
 
 ### Consumer Ebook Platforms
 
-[[Consumer Ebook Platforms]] "offer titles for an individual’s use and access, and do not actively support institutional or library integration" ([Clark & Ricci 2021](https://zenodo.org/records/4681725)). Thoth currently supports the export of metadata to [[Google Play Books]].
+[[Consumer Ebook Platforms]] "offer titles for an individual’s use and access, and do not actively support institutional or library integration" ([Clarke & Ricci 2021](https://doi.org/10.5281/zenodo.4681725)). Thoth currently supports the export of metadata to [[Google Play Books]].
 
 ### Shadow Libraries
 
