@@ -14,7 +14,7 @@ There are specific digital [[Data Formats]] and [[Metadata Formats]] that are su
 
 # Open Access Book Supply Chain
 
-Thoth operates at several level in the Open Access book supply chain. We employ here the categorization of key stakeholders and intermediaries proposed in Michael Clarke and Laura Ricci's 2021 report *OA Books Supply Chain Mapping* ([Clark & Ricci 2021](https://zenodo.org/records/4681725)).
+Thoth operates at several level in the Open Access book supply chain. We employ here the categorization of key stakeholders and intermediaries proposed in Michael Clarke and Laura Ricci's 2021 report *OA Books Supply Chain Mapping* ([Clarke & Ricci 2021](https://doi.org/10.5281/zenodo.4681725)).
 
 ## Content Funders
 
