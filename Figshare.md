@@ -4,7 +4,7 @@ It has a well-documented [public API](https://docs.figshare.com/) which account 
 
 ## An in-depth look at the Figshare API: notes for repository users and developers
 
-_This text was originally compiled in early 2022. Some aspects of the API may have changed since then._
+_The bulk of this text was originally compiled in early 2022. Some aspects of the API may have changed since then._
 
 This is a compilation of notes made during initial attempts to connect Thoth to the Figshare API, testing against the Loughborough University Figshare repository with the aim of making a proof-of-concept deposit. While Thoth-specific, these notes go into a lot of technical detail about the Figshare API, covering many points that should assist others aiming to interact with it.
 
@@ -343,6 +343,13 @@ File type considerations:
 * Figshare accepts all uploads as binary data and streams the received data directly to storage as-is. This presumably means that any file type is accepted, although there may be limits on which formats Figshare is able to display/preview in addition to providing for direct download. It may also mean that corrupted data is not detected (if it was already corrupted before the upload process began).
 * Figshare handles zip files reasonably well: files included within a zip file cannot be previewed within the user interface, but Figshare is able to display a tree of the zip file's contents, including all file names. This is acceptable for many purposes, e.g. checking whether all expected files are present/users deciding whether they want to go on to download the file.
   * OBP XML publications can be accessed via a direct link as a zip file, which contains separate XML files for each chapter (unlike e.g. the single-file PDF version). We could either attempt to unpack these and upload each XML file separately (matching the previous manual testing), or settle for uploading the single zip file as-is.
+
+Storage quotas:
+
+* Administrators of Figshare repositories can set both per-Project and per-Group storage quotas.
+  * For example, a single Project could have a maximum size of 10 GB, and a Group could use a maximum of 100 GB of storage across all Projects contained within it.
+* When uploading files to Projects within a Group, we discovered that the amount of storage used by a Group is calculated by multiplying the number of its Projects by the per-Project quota, rather than by measuring the Projects' actual size.
+  * In the scenario above, once the Group contained ten Projects, it would have reached its maximum storage allocation (10 x 10 GB = 100 GB), even if each Project only actually contained 1 GB of data.
 
 ##### Projects
 
