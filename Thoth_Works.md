@@ -191,7 +191,7 @@ Relation Types are symmetrical. The converse Relation Type is added to the selec
 
 ### Relation Ordinal (_Required if Related Work has been added_)
 
-Integer determining the order in which Related Works are listed, start with `1`.
+Integer determining the order in which Related Works are listed, start with `1`. For Relation Types which have explicit numbering systems (e.g. "chapter number" for Is Child), the Relation Ordinals used do not need to correspond to them.
 
 ## Contributions (_Recommended if Related Work has been added_)
 
@@ -207,7 +207,7 @@ Select the contribution type from the dropdown list:
 * Music Editor
 * Foreword by
 * Introduction by
-* Afterward by
+* Afterword by
 * Preface by
 
 In case the Work is an Edited Book, **do _not_ add chapter contributors as Authors**. Chapter contributors are to be recorded on the individual chapter level via the chapters listed under Related Works.
@@ -352,7 +352,7 @@ Use the searchbar to find a [[Series|Thoth_Series]] belonging under the [[Imprin
 
 ### Issue Ordinal
 
-The number of the Work in the Series.
+Integer determining the order in which Works in the same Series are listed. If the Series has explicit "issue numbers", the Issue Ordinals used do not need to correspond to them.
 
 ## Funding (_Optional, recommended where available_)
 
