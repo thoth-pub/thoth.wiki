@@ -2,6 +2,7 @@
 
 [Google Play Books](https://play.google.com/books/publish/), formerly Google Ebooks, is the ebook distribution platform of Google. 
 
+[ONIX 3.0 Submission specifications](https://support.google.com/books/partner/answer/6374180)
 * File transfer: online interface
 * Cover file: [[JPEG]] (150dpi)
 * Content files: [[EPUB]]
