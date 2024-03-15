@@ -11,6 +11,8 @@
 
 OAPEN provides guidelines for [uploading books and metadata](https://cloud.copim.ac.uk/s/C7KPbNDaLwJcfL5) and a [sample ONIX 3.0 file](https://cloud.copim.ac.uk/s/PjxsDr7TbjxGgPJ).
 
+In March 2024 OAPEN moved to Thema classification codes because of the deprecation of the BIC schema. Uploads must now contain Thema codes rather than BIC codes. [You can download the conversion table here.](https://oapen.fra1.digitaloceanspaces.com/96511135b6034781addc8e9044fad527.xlsx)
+
 OAPEN provides multiple [metadata feeds](https://oapen.org/librarians/15635975-metadata), including [[MARCXML]], [[ONIX 3.0]], and [[CSV]].
 
 
