@@ -138,7 +138,7 @@ Total number of video fragments.
 
 ## License (Mandatory)
 
-URL of the pertinent [[Creative Commons]] license.
+URL of the license which applies to this work (frequently a [[Creative Commons]] license for open-access works).
 
 ## Copyright Holder (Mandatory)
 
