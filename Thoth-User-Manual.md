@@ -2,7 +2,7 @@ This user manual gives an overview of the main features of Thoth with the aim of
 
 A video walkthrough of Thoth's metadata manager can be found at https://youtu.be/DiEZI_3Ksmg [archived at [doi 10.5281/zenodo.7744470](https://doi.org/10.5281/zenodo.7744470)].
 
-This manual has been updated on `Aug 08, 2023`, and pertains to Thoth version `0.11.2`. 
+This manual has been updated on `April 16, 2024`, and pertains to Thoth version `0.12.2`. 
 
 # [[Catalogue|Thoth_Catalogue]]
 
