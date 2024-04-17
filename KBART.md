@@ -1,4 +1,4 @@
-[Issue 88](https://github.com/thoth-pub/thoth/issues/88)
+~~[Issue 88](https://github.com/thoth-pub/thoth/issues/88)~~, now continued by [Issue 284](https://github.com/thoth-pub/thoth/issues/284)
 
 KBART is a NISO Recommended Practice. A definition of the KBART format is provided in NISO's ["Knowledge Bases and Related Tools (KBART) Recommended Practice" (NISO RP-9-2014)](https://www.niso.org/publications/rp/rp-9-2014/).
 
