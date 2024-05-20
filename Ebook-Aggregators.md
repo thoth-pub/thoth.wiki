@@ -6,7 +6,7 @@
 | [[Cairn]]                       | Commercial    | France |
 | [[CEEOL]]                       | Commercial    | Central and Eastern Europe |   
 | [[EBSCO eBooks]]                | Commercial    | International |
-| [[eLibros]]                | Commercial    | International |
+| [[eLibro]] (also e-libro)                | Commercial    | International |
 | [[Finna.fi]]                    | Non-Profit    | Finland |
 | [[JSTOR]]                       | Non-Profit    | International |
 | [[Open Library]]                | Non-Profit    | International |
