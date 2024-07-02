@@ -209,6 +209,10 @@ Select the contribution type from the dropdown list:
 * Introduction by
 * Afterword by
 * Preface by
+* Software by
+* Research by
+* Contributions by
+* Indexer
 
 In case the Work is an Edited Book, **do _not_ add chapter contributors as Authors**. Chapter contributors are to be recorded on the individual chapter level via the chapters listed under Related Works.
 
