@@ -197,7 +197,7 @@ Integer determining the order in which Related Works are listed, start with `1`.
 
 Conontributors need to first be recorde in a dedicated [[Contributor|Thoth_Contributors]] record. Once this has been done, come back to this view and use the searchbar to find a [[Contributor|Thoth_Contributors]]. The **Contributor's Given Name**, **Contributor's Family Name**, and **Contributor's Full Name** are bein pulled from the [[Contributor|Thoth_Contributors]] record. 
 
-👀 _Note_: Once the Contributor record has been loaded, it is possible to edit this entry to reflect the contributor's choice of name at the point of publication (so a Contributor with a full name John W. H. Smith _could_ choose to be credited as John Smith. The Thoth database will store this variation together with a link to the central [[Contributor|Thoth_Contributors]] record.
+👀 _Note_: Once the Contributor record has been loaded, it is possible to edit this entry to reflect the contributor's choice of name at the point of publication. To provide an example, a Contributor with full name of John W. H. Smith _could_ choose to be credited as John Smith. The Thoth database will store this variation together with a link to the central [[Contributor|Thoth_Contributors]] record.
 
 ### Contribution Type
 Select the contribution type from the dropdown list:
