@@ -1,1 +1,1 @@
-[SIMEH](https://simeh.co/), short for Sistema Integrado de Metadata Estandarizada (aka. "Integrated Standardised Metadata System") is a commercial, paid-for Title Management System solution widely used in Latin America. 
+[SIMEH](https://simeh.co/), short for Sistema Integrado de Metadata Estandarizada (aka. "Integrated Standardised Metadata System") is a commercial, paid-for Title Management System solution used in Latin America, which has been developed by Colombian company Hipertexto. 
