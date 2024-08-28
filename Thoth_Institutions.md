@@ -29,5 +29,5 @@ The [[ROR]] ID of the institution.
 
 ## Country
 
-The country of the institution.
+The [three-letter ISO 3166-1 code](https://www.iso.org/iso-3166-country-codes.html) representing the country of the institution.
 
