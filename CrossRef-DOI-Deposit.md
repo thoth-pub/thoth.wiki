@@ -15,7 +15,9 @@ In order to participate in Crossmark, publishers must first create an update pol
 After completing this step, add the DOI to the relevant Publisher Imprint’s record in Thoth under the Crossmark DOI field. All Crossref DOI Deposit exports using the Thoth Export API will now include Crossmark metadata to indicate the publishers’ participation in Crossmark, whether or not a given Work has specific update metadata. Below is an excerpt from a Crossref DOI Deposit XML output, containing Crossmark metadata for a Work with no relevant updates:
 
 `          <crossmark>`
+
             `<crossmark_version>2</crossmark_version>`
+
             `<crossmark_policy>10.1111/hex.12487</crossmark_policy>`
 
 ### Providing Crossmark updates using Thoth
