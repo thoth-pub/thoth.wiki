@@ -15,8 +15,8 @@ In order to participate in Crossmark, publishers must first create an update pol
 After completing this step, add the DOI to the relevant Publisher Imprint’s record in Thoth under the Crossmark DOI field. All Crossref DOI Deposit exports using the Thoth Export API will now include Crossmark metadata to indicate the publishers’ participation in Crossmark, whether or not a given Work has specific update metadata. Below is an excerpt from a Crossref DOI Deposit XML output, containing Crossmark metadata for a Work with no relevant updates:
 
  `          <crossmark>`  
-             `<crossmark_version>2</crossmark_version>`  
-             `<crossmark_policy>10.1111/hex.12487</crossmark_policy>`  
+                  `<crossmark_version>2</crossmark_version>`  
+                  `<crossmark_policy>10.1111/hex.12487</crossmark_policy>`  
 
 
 
@@ -35,12 +35,12 @@ In addition, the old edition must have a Work Status of Withdrawn, and a Withdra
 
 When these steps are completed, the Crossref DOI deposit XML output for the New Edition will contain:
 
-`          <crossmark>`
-            `<crossmark_version>2</crossmark_version>`
-            `<crossmark_policy>10.1111/hex.12487</crossmark_policy>`
-            `<updates>`
-              `<update type="new_edition" date="2024-03-05">10.11647/obp.0300</update>`
-            `</updates>`
+`          <crossmark>`  
+                `<crossmark_version>2</crossmark_version>`  
+                `<crossmark_policy>10.1111/hex.12487</crossmark_policy>`    
+                `<updates>`  
+                    `<update type="new_edition" date="2024-03-05">10.11647/obp.0300</update>`  
+                `</updates>`  
 
 Note that the DOI included in the update metadata for the New Edition is the DOI of the _old edition_ of the Work that Is Replaced By the New Edition of the Work, not the DOI of the New Edition itself, which is contained elsewhere in the metadata.
 
@@ -48,11 +48,11 @@ Note that the DOI included in the update metadata for the New Edition is the DOI
 
 Sometimes, Works may be Withdrawn from publication, without the publication of a new edition. In this case, simply mark the Work as Withdrawn and set a Withdrawn Date, as in the directions above. The Crossmark metadata for the Withdrawn work will appear as below:
 
-`          <crossmark>`
-            `<crossmark_version>2</crossmark_version>`
-            `<crossmark_policy>10.1111/hex.12487</crossmark_policy>`
-            `<updates>`
-              `<update type="withdrawal" date="2024-12-12">10.11647/obp.0300</update>`
-            `</updates>`
+`          <crossmark>`   
+               `<crossmark_version>2</crossmark_version>`  
+               `<crossmark_policy>10.1111/hex.12487</crossmark_policy>`  
+               `<updates>`  
+                   `<update type="withdrawal" date="2024-12-12">10.11647/obp.0300</update>`  
+               `</updates>`  
 
 In this case, the DOI included the Crossmark metadata will be the DOI of the Withdrawn Work itself.
