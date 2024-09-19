@@ -9,6 +9,8 @@ Automated Crossref DOI Deposit is available via the [Thoth Dissemination Service
 
 Publishers who are already Crossref members can participate for free in Crossmark. Thoth supports Crossmark as part of Crossref DOI Deposit metadata export using the Export API. 
 
+Publishers who join [Thoth Plus](https://thoth.pub/pricing) have free Crossref membership included, as well as automated DOI registration with Crossref, including updates to the DOI with all changes to metadata in Thoth. Thoth Free publishers can export updated xml using the Thoth Export API, and register updates with Crossref directly.
+
 ## Participating in Crossmark and metadata export
 In order to participate in Crossmark, publishers must first create an update policy page on their website, and assign it a DOI. More details from Crossref can be [found here](https://www.crossref.org/documentation/crossmark/participating-in-crossmark/#00277).
 
