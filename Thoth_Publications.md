@@ -43,6 +43,12 @@ Select the platform on which the publication is hosted. The following options ar
 * Proquest ExLibris
 * EBSCO KB
 * Jisc KB
+* Google Books
+* Internet Archive
+* Science Open
+* SciELO Books
+* Zenodo
+* Publisher Website
 * Other 
 
 ### Canonical
