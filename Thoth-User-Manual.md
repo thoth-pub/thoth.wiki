@@ -1,8 +1,12 @@
 This user manual gives an overview of the main features of Thoth with the aim of helping publishers using Thoth to create, manage, and disseminate title metadata. This manual is a work in progress and has been written from the perspective of a publisher managing their metadata in Thoth. 
 
-A video walkthrough of Thoth's metadata manager can be found at https://youtu.be/DiEZI_3Ksmg [archived at [doi 10.5281/zenodo.7744470](https://doi.org/10.5281/zenodo.7744470)].
+A **video walkthrough** of Thoth's metadata manager / backend is available in multiple languages here:
 
-This manual has been updated on `April 16, 2024`, and pertains to Thoth version `0.12.2`. 
+* Spanish: Demostración de la interfaz de Thoth para editoriales: https://youtu.be/GkTNis6kRyM
+* Brazilian-Portuguese: Demonstração da interface do Thoth para editoras: https://youtu.be/iYLaBib_jfY
+* English: Thoth's interface for publishers: https://youtu.be/sPwynCcU_O0
+
+This manual has been updated on `September 26, 2024`, and pertains to Thoth version `0.12.9` (see [changelog](https://github.com/thoth-pub/thoth/releases)). 
 
 # [[Catalogue|Thoth_Catalogue]]
 
