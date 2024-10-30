@@ -2,7 +2,7 @@
 
 The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be found [here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
-The wiki below provides an overview of Thoth's approach to [Data and Metadata](#data-and-metadata) and its interactions with the [Open Access Book Supply Chain](#open-access-book-supply-chain). It also provides an overview of the [Thoth Archiving Network](#thoth-archiving-network).
+The wiki below provides an overview of Thoth's approach to [Data and Metadata](#data-and-metadata) and its interactions with the [Open Access Book Supply Chain](#open-access-book-supply-chain). It also provides an overview of the [Thoth Open Archiving Network](#thoth-open-archiving-network).
 
 # Data and Metadata
 
@@ -26,7 +26,7 @@ Thoth operates at several level in the Open Access book supply chain. We employ 
 
 Libraries, both University Libraries and [[National Libraries]], have become increasingly important Content Funders in the OA Book Supply Chain. Thoth is partially funded by library subscriptions through the [Open Book Collective](https://www.openbookcollective.org/view/package/20/summary/) and in return Thoth provides high-quality metadata in a range of [[Metadata Formats]] including [[MARC 21]] that libraries can ingest into their [[Library Management Systems]].
 
-Additionally, Thoth is working with University Libraries in the context of the [Thoth Archiving Network](#thoth-archiving-network).
+Additionally, Thoth is working with University Libraries in the context of the [Thoth Open Archiving Network](#thoth-open-archiving-network).
 
 ## Content Creators
 
@@ -87,11 +87,11 @@ A special category of OA Platforms and Repositories are [[Digital OER Libraries]
 
 Citation Indices, such as [[OpenCitations]], provide specific indexing for citations and references.
 
-# Thoth Archiving Network
+# Thoth Open Archiving Network
 
-The Thoth Archiving Network comprises an expanding number of institutional repositories that archive the metadata stored in Thoth and its linked data for long-term preservation purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]] such as [[DSpace]] or [[Figshare]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
+The Thoth Open Archiving Network comprises an expanding number of institutional repositories that archive the metadata stored in Thoth and its linked data for long-term preservation purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]] such as [[DSpace]] or [[Figshare]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
 
-The following [[Preservation Repositories]] are currently connected to Thoth as part of the Thoth Archiving Network:
+The following [[Preservation Repositories]] are currently connected to Thoth as part of the Thoth Open Archiving Network:
 
 * [[Internet Archive]]
 * Cambridge University Library "Apollo" Repostory (via [[DSpace]])
