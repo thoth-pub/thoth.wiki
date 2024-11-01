@@ -106,9 +106,11 @@ Metadata standards that include accessibility tags:
 * [[MARC Accessibility]]
 * [[ONIX Accessibility]]
 
-Metadata standards that allow provision of accessibility features and tools:
-* [WAI-ARIA 1.2](https://www.w3.org/TR/wai-aria-1.2/)
-* [DAISY, also known as ANSI/NISO Z39.86-2005 (R2012)](https://daisy.org/activities/standards/daisy/daisy-3/)
+Standards that allow provision of accessibility features and tools:
+* [[EPUB Accessibility]]
+* [[PDF/UA]]
+* [[WAI-ARIA]]
+* [[DAISY]]
 
 Markup languages that allow provision of accessibility features and tools:
 * [MathML, also known as ISO/IEC 40314:2016](https://www.iso.org/standard/58439.html)
