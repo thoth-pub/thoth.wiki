@@ -105,6 +105,7 @@ Metadata standards that include accessibility tags:
 * [[EPUB Accessibility]]
 * [[MARC Accessibility]]
 * [[ONIX Accessibility]]
+* [[BIBFRAME Accessibility]]
 
 Standards that allow provision of accessibility features and tools:
 * [[EPUB Accessibility]]
