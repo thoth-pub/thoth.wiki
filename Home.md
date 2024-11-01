@@ -103,7 +103,7 @@ The accessibility of the eBook output of small publishers to print disabled indi
 
 Metadata standards that include accessibility tags:
 * [[EPUB Accessibility 1.1]]
-* MARC
+* [[MARC Accessibility]]
 * [ONIX](https://www.editeur.org/83/overview/)
 
 Metadata standards that allow provision of accessibility features and tools:
