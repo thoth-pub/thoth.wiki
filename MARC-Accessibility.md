@@ -1,0 +1,3 @@
+[MAchine-Readable Cataloging (MARC)](https://www.loc.gov/marc/) standards are a set of digital formats for the description of items catalogued by libraries, such as books. MARC 21 was designed to redefine the original MARC record format for the 21st century and to make it more accessible to the international community. MARC 21 has formats for the following five types of data: Bibliographic Format, Authority Format, Holdings Format, Community Format, and Classification Data Format.
+
+Within the Bibliographic Format, there are[ specific fields to include accessibility metadata](https://www.loc.gov/marc/bibliographic/bd532.html).
