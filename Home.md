@@ -102,7 +102,7 @@ The following [[Preservation Repositories]] are currently connected to Thoth as 
 The accessibility of the eBook output of small publishers to print disabled individuals is supported through metadata. This can be in the form of metadata standards including data on the accessibility of the work, or metadata standards used to provide accessibility features. In addition, there are various digital accessibility standards that apply to web sites and the documents available on them, that form part of legal requirements in certain countries. 
 
 Metadata standards that include accessibility tags:
-* [EPUB Accessibility 1.1]([[EPUB Accessibility 1.1]])
+* [[EPUB Accessibility 1.1]]
 * MARC
 * [ONIX](https://www.editeur.org/83/overview/)
 
