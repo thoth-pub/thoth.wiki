@@ -8,3 +8,8 @@ MARC21 is the main metadata record file format used within institutional librari
 (whereas ".mrk" is a "[mnemonic MARC text file](https://librarycarpentry.org/lc-marcedit/aio/index.html)", which is more or less the ".mrc" version broken up into lines for ease of reading)
 
 Conversion toolkit to/from MARCXML: https://www.loc.gov/standards/marcxml/
+
+## Accessibility
+
+MARC 21 has formats for the following five types of data: Bibliographic Format, Authority Format, Holdings Format, Community Format, and Classification Data Format.
+ Within the Bibliographic Format, there are[ specific fields to include accessibility metadata](https://www.loc.gov/marc/bibliographic/bd532.html).
