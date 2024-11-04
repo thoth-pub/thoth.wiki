@@ -104,12 +104,12 @@ The accessibility of the eBook output of small publishers to print disabled indi
 Metadata standards that include accessibility tags:
 * [EPUB Accessibility](https://github.com/thoth-pub/thoth/wiki/Epub#accessibility)
 * [MARC Accessibility](https://github.com/thoth-pub/thoth/wiki/MARC-21#accessibility)
-* [ONIX Accessibility]([ONIX](https://github.com/thoth-pub/thoth/wiki/ONIX-3.0#accessibility)
-* [BIBFRAME Accessibility]
+* [ONIX Accessibility](https://github.com/thoth-pub/thoth/wiki/ONIX-3.0#accessibility)
+* [BIBFRAME Accessibility](https://github.com/thoth-pub/thoth/wiki/BIBFRAME-2.0#accessibility)
 
 Standards that allow provision of accessibility features and tools:
-* [[EPUB Accessibility]]
-* [[PDF/UA]]
+* [EPUB Accessibility](https://github.com/thoth-pub/thoth/wiki/Epub#accessibility)
+* [PDF/UA](https://github.com/thoth-pub/thoth/wiki/PDF#pdf--ua)
 * [[WAI-ARIA]]
 * [[DAISY]]
 
