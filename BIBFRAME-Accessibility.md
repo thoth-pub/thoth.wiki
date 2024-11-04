@@ -1,1 +1,0 @@
-[Bibliographic Framework (BIBFRAME) ](https://www.loc.gov/bibframe/docs/bibframe2-model.html)was designed to replace the MARC standards, and to use linked data principles to make bibliographic data more useful both within and outside the library community. Bibframe includes the property [Contentaccessibility](http://id.loc.gov/ontologies/bibframe/contentAccessibility)
