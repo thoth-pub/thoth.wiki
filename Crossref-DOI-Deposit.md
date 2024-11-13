@@ -20,7 +20,7 @@ After completing this step, add the DOI to the relevant Publisher Imprint’s re
 `    <crossmark_version>2</crossmark_version>`  
 `    <crossmark_policy>10.1111/hex.12487</crossmark_policy>`  
 
-
+Once registered for Crossmark publisher can insert a Crossmark image with an associated url into the digital editions of the work. A selection of Crossmark images are available from Crossref [here](https://www.crossref.org/documentation/crossmark/participating-in-crossmark/#00277)
 
 ### Providing Crossmark updates using Thoth
 Thoth currently supports two kinds of Crossmark updates: **new edition**, for Works that replace an older edition, and **withdrawal**, for Works that are withdrawn and no longer available from the publisher.
