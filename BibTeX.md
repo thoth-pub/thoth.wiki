@@ -7,3 +7,7 @@ BibTeX files will allow ingest into
 * Nearly all bibliographic reference management software
 
 Opensource DOI to BibTeX convertor is available at https://doi2bib.org/
+
+## Accessibility
+
+There are no accessibility sections associated with this metadata standard.
