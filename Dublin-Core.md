@@ -47,5 +47,6 @@ A different example from [Wikipedia](https://en.wikipedia.org/wiki/Dublin_Core),
 
 Dublin Core specs can be used inside [[OPDS]] feeds.
 
+## Accessibility
 
-
+There are no accessibility sections associated with this metadata standard.
