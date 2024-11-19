@@ -104,4 +104,5 @@ The OPDS specs would allow Thoth to publish a syndication feed that pushes out u
  </entry>
 </feed>
 ```
-
+## Accessibility
+There are no accessibility sections associated with this metadata standard.
