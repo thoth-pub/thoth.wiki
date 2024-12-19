@@ -22,6 +22,7 @@ Select the type of the work from the dropdown list:
 * [[Book Chapter]]
 * [[Monograph]]
 * [[Edited Book]]
+* [[Textbook]]
 * [[Journal Issue]]
 * [[Book Set]]
 
