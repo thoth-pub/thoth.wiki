@@ -1,4 +1,4 @@
-A Work Type is a type of [[Work]]. Thoth recognizes the following Work Types:
+A Work Type is a type of [[Thoth_Works]]. Thoth recognizes the following Work Types:
 
 * [[Book Chapter]]
 * [[Monograph]]
