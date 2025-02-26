@@ -443,7 +443,7 @@ Although optional, and not a substitute for a controlled subject schema such as 
 For fiction, important keywords might include character names, locations, genre words.
 For non-fiction, key personal names and terms of art from the subject matter. You need not include words already used within the BISAC, BIC or Thema subject schemes.
 
-Additional information about keywords can be found in the [BISG Best Practices for Keywords in Metadata](https://www.bisg.org/best-practices-keywords-metadata). [BISG, _Revised Best Practices for Book Metadata_, 110]
+Additional information about keywords can be found in the [BISG Best Practices for Keywords in Metadata](https://www.bisg.org/products/revised-best-practices-for-keywords-in-metadata). [BISG, _Revised Best Practices for Book Metadata_, 110]
 
 👀 Note: [[BIC]], [[BISAC]], and [[LCC]] are all legacy classifications that are no longer properly maintained and are copyright-protected. Only [[Thema]] is consistently maintained, has the widest collection of categories, and is open. **Hence, Thoth recommends focusing on [[Thema]] and [[BISAC]] classifications.** 
 
