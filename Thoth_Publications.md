@@ -49,11 +49,12 @@ Select the platform on which the publication is hosted. The following options ar
 * SciELO Books
 * Zenodo
 * Publisher Website
+* Thoth - use only for publications hosted on [Thoth File Hosting](https://thoth.pub/solutions/hosting)
 * Other 
 
 ### Canonical
 
-Indicate whether this is the canonical location for this specific publication. For print books this may be the main platform on which the book is sold, for ebooks the official version of record hosted on the publisher's own server.
+Indicate whether this is the canonical location for this specific publication. For print books this may be the main platform on which the book is sold, for ebooks the official version of record hosted on the publisher's own server, or [Thoth File Hosting](https://thoth.pub/solutions/hosting).
 
 ## Prices
 
@@ -72,7 +73,9 @@ The price of the publication in the selected currency.
 
 ### _FAQ: I have the publication file to enter into Thoth but no publication URL. How can I generate a publication URL?_
 
-Thoth does not host book or chapter files. If you do not have a publication URL yet upon entering metadata into Thoth you can freely generate one via one of the following two options. Once your metadata and book/chapter is live on a third-party hosting platform additional publication URLs can be added within Thoth.
+If you are a [Thoth Plus publisher](https://thoth.pub/pricing), [Thoth Hosting](https://thoth.pub/solutions/hosting) is included as free file hosting service, which will allow you to generate publication URLs.
+
+If you are not a Thoth Plus publisher and you do not have a publication URL yet upon entering metadata into Thoth you can freely generate one via one of the following two options. Once your metadata and book/chapter is live on a third-party hosting platform additional publication URLs can be added within Thoth.
 
 ### Dropbox
 
