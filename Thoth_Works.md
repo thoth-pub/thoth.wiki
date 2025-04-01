@@ -197,7 +197,7 @@ Copyright holder of the work.
 
 `Recommended`
 
-URL of the web page of the work.
+URL of the web page of the work. This should be a valid URL where users can access the work, e.g. the book's landing page on a publisher's website. This URL should not be a DOI. Including a DOI in this field will cause an error with Crossref metadata deposits and DOI registration. 
 
 ## Long Abstract
 
