@@ -128,7 +128,38 @@ Digital accessibility standards:
 * [EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/02.01.02_60/en_301549v020102p.pdf) Annex A - Similar to WCAG 2.1 and is required by EU law
 
 
+# Useful tools for publishers
 
+The following tools and manuals have been shared by publishers using Thoth as hands-on solutions to problems they have been facing in parts of their publishing workflow.
+
+_Please note that Thoth is not directly involved in the development of those tools. Please be in touch with each publisher directly if have  questions or feedback_ 
+
+## Cit-ex
+
+ A tool to extract citation data from EPUBs and upload it to a metadata repository.
+ 
+ https://github.com/OpenBookPublishers/cit-ex
+ 
+ 👀 Please note that this tool has so far been only used with OBP epub titles, and additional tweaks might be necessary to make it work for other documents. Any feedback most welcome via the Github repository.
+ 
+## Workflow: Extraction of DOI References & Import into Thoth
+ 
+van Gerven Oei, V. W. J. (2025). Extracting DOI References and Importing Them into Thoth Metadata Records. _Punctum Books_. https://doi.org/10.21428/ae6a44a6.223e847b
+
+## epublius
+
+ Generates a stylised HTML site from an ePub book 
+ 
+ https://github.com/OpenBookPublishers/epublius
+ 
+## Chapter Splitter
+ 
+  Splits PDF books by chapters and write metadata into the generated files. 
+  
+  https://github.com/OpenBookPublishers/epublius
+  
+  
+ 
 
 
 
