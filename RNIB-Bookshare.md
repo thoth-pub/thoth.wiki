@@ -13,4 +13,4 @@ Text recognisable PDF: your PDFs must be text recognisable and not saved as imag
 > We accept metadata in ONIX 2.0 as a .xml file. We use a subset of a valid ONIX file based on the standards defined by EDItEUR.  If the ONIX meets those standards, we should be able to process it. Download the ONIX standards.
 If sending multiple ONIX files, please ensure they have unique file names. The system will reject files with the same name and only process the last one in.
 
-Source: https://www.rnibbookshare.org/cms/supplying-files
+Source: https://www.rnibbookshare.org/get-involved/share-your-books/how-to-upload-on-rnib-bookshare
