@@ -32,7 +32,7 @@ Not all fields are available for all Work Types. Non-available fields are greyed
 
 `Mandatory`
 
- - **Forthcoming**: The work is in progress and is expected to be published. This is the typical status for a work that has not yet been released but is planned for publication.
+ - **Forthcoming**: The work is in progress and is expected to be published. This is the typical status for a work that has not yet been released but is planned for publication. The Forthcoming Work Status can also be used for older Works that have already been published, but the metadata being entered in Thoth is a draft and is not yet ready for distribution.
  - **Active**: The work is published and currently available. This status indicates that the work is officially released.
  - **Withdrawn**: The work has been withdrawn from publication and will be removed from all distribution channels. This status indicates that the work is no longer available for sale or distribution and will no longer be accessible.
  - **Superseded**: The work has been replaced by a new edition, with the previous edition now considered outdated. The two editions should be linked using a [WorkRelation](#related-works-optional) of type `REPLACES`/`IS_REPLACED_BY`.
@@ -50,6 +50,12 @@ graph TD;
     ACTIVE -.->|Require removal| WITHDRAWN;
     ACTIVE -.->|New edition| SUPERSEDED;
 ```
+
+## Publishing a Work in Thoth by updating Work Status
+
+Once a Work's Work Status has been set to Active in Thoth, it is considered published. For [Thoth Plus](https://thoth.pub/pricing) members, once a Work is published, all changes to metadata are automatically distributed to Crossref as part of Thoth's [DOI registration](https://thoth.pub/solutions/doi) service. For this reason, Thoth enforces the Work Status flowchart shown above, and published works cannot be subsequently unpublished or deleted. **Works should only be set to Active when they have been officially released, and are ready for distribution to other platforms.**
+
+As shown in the flowchart above, published (i.e. Active) Works in Thoth can only be set to Withdrawn or Superseded. They cannot be set to Postponed Indefinitely or Cancelled. 
 
 # Imprint
 
