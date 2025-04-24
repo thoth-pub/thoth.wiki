@@ -6,7 +6,7 @@ A **video walkthrough** of Thoth's metadata manager / backend is available in mu
 * Brazilian-Portuguese: Demonstração da interface do Thoth para editoras: https://youtu.be/iYLaBib_jfY
 * English: Thoth's interface for publishers: https://youtu.be/sPwynCcU_O0
 
-This manual has been updated on `September 26, 2024`, and pertains to Thoth version `0.12.9` (see [changelog](https://github.com/thoth-pub/thoth/releases)). 
+This manual has been updated on `April 24, 2025`, and pertains to Thoth version `0.13.9` (see [changelog](https://github.com/thoth-pub/thoth/releases)). 
 
 # [[Catalogue|Thoth_Catalogue]]
 
