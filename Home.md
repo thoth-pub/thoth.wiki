@@ -1,4 +1,4 @@
-<img src="https://punctumbooks.com/punctum/wp-content/uploads/2020/09/thoth-logo-latin.png" alt="Thoth" height="300" align="right"/>
+<img src="https://cdn.thoth.pub/THOTH_Head_ca1a683108.png" alt="Thoth" height="300" align="right"/>
 
 The [[Thoth User Manual]], for publishers and other creators of metadata records in Thoth, can be found [here](https://github.com/thoth-pub/thoth/wiki/Thoth-User-Manual).
 
