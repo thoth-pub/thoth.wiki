@@ -18,3 +18,6 @@ OA books in the [[OAPEN]] repository are automatically indexed in the [[DOAB]] p
 ## Ingest
 
 DOAB would prefer to ingest data from Thoth via an [[OAI-PMH]] feed. Upon metadata retrieval the book will typically be live on DOAB within 5 working days.
+
+## Publisher Records
+DOAB records can be browsed by publisher [here](https://directory.doabooks.org/browse?type=publisher&locale-attribute=en).
