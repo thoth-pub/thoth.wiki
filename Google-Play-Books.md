@@ -8,3 +8,6 @@
 * Content files: [[EPUB]]
 * Metadata format: manually filling the online form
 * Other accepted metadata formats: Batch upload in [[CSV]]
+
+## Publisher Records
+The catalog of Google Books can be searched by publisher via their [Advanced Search](https://books.google.com/advanced_book_search).
