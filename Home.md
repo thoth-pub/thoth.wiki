@@ -133,17 +133,10 @@ Digital accessibility standards:
 The following tools and manuals have been shared by publishers using Thoth as hands-on solutions to problems they have been facing in parts of their publishing workflow.
 
 _Please note that Thoth is not directly involved in the development of those tools. Please be in touch with each publisher directly if have  questions or feedback_ 
-
-## Cit-ex
-
- A tool to extract citation data from EPUBs and upload it to a metadata repository.
- 
- https://github.com/OpenBookPublishers/cit-ex
- 
- 👀 Please note that this tool has so far been only used with OBP epub titles, and additional tweaks might be necessary to make it work for other documents. Any feedback most welcome via the Github repository.
  
 * [[Chapter Splitter]] splits PDF books by chapters and writes metadata into the generated files. 
-* [[DOI Extraction via Python Script]]
+* [[Cit-ex]] extracts citation data from EPUBs and uploads it to a metadata repository.
+* [[DOI Extraction via Python Script]] to extract and upload DOI references to Thoth.
 * [[epublius]] generates a stylised HTML site from an ePub book.
 
 
