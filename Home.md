@@ -77,7 +77,7 @@ A special category of OA Platforms and Repositories are [[Digital OER Libraries]
 [[OER Discovery Platforms]] provide similar services for open textbooks.
 
 ### Knowledge Bases
-[[Knowledge Bases]] are library-agnostic global content indices. Thoth currently supports the export of metadata to [[BDSLive]] and [[EBSCO Knowledge Base]].
+[[Knowledge Bases]] are library-agnostic global content indices. Thoth currently supports the export of metadata to [[BDSLive]], [[OCLC Knowledge Base]] and [[EBSCO Knowledge Base]].
 
 ### Topic-specific bibliographies
 
