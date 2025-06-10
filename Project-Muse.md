@@ -46,3 +46,6 @@ Submit the EPUB, along with the cover JPEG and PDF, using the Project MUSE book 
 
 For more information on submitting Open Access files and metadata, [please refer to these detailed instructions](https://about.muse.jhu.edu/pub/docs/oa-books-instructions).
 
+## Publisher Records
+The records of open access publishers can be filtered out on Project Muse, [here](https://muse.jhu.edu/search?action=oa_browse).
+
