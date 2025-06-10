@@ -14,9 +14,6 @@ OBP: EBSCO knowledge base accepts KBART data via FTP, and requires an email aler
 
 * EBSCO Host
 
-## Publisher Records
-Publisher records on EBSCO ebooks are not public.
-
 OBP: EBSCO Host accepts ONIX files and ebook files (pdf, epub) to be uploaded via FTP. Since the introduction of the EBSCO Host OA eBook collection can accept OA content (at no cost and thus also no earnings). A naming convention required for ebook files submitted. email alert to be sent when new content uploaded.
 
 * GOBI
@@ -24,3 +21,6 @@ OBP: EBSCO Host accepts ONIX files and ebook files (pdf, epub) to be uploaded vi
 OBP: Printed works submitted. No metadata provided. GOBI creates their own metadata from printed editions.
 
 See also the Wiki page for [EBSCO Knowledge Base (KB)](https://github.com/thoth-pub/thoth/wiki/EBSCO-Knowledge-Base-(KB)).
+
+## Publisher Records
+Publisher records on EBSCO ebooks are not public.
