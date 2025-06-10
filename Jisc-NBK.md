@@ -8,3 +8,6 @@ The NBK is the most complete aggregation of UK academic, national and specialist
 * preferred metadata format: MARC
 
 Documentation: https://contribute.libraryhub.jisc.ac.uk/documentation/
+
+## Publisher Records
+Publisher records on Jisc NBK are not public.
