@@ -142,21 +142,12 @@ _Please note that Thoth is not directly involved in the development of those too
  
  👀 Please note that this tool has so far been only used with OBP epub titles, and additional tweaks might be necessary to make it work for other documents. Any feedback most welcome via the Github repository.
  
-## Workflow: Extraction of DOI References & Import into Thoth
- 
-van Gerven Oei, V. W. J. (2025). Extracting DOI References and Importing Them into Thoth Metadata Records. _Punctum Books_. https://doi.org/10.21428/ae6a44a6.223e847b
+* [[Chapter Splitter]] splits PDF books by chapters and writes metadata into the generated files. 
+* [[DOI Extraction via Python Script]]
+* [[epublius]] generates a stylised HTML site from an ePub book.
 
-## epublius
 
- Generates a stylised HTML site from an ePub book 
  
- https://github.com/OpenBookPublishers/epublius
- 
-## Chapter Splitter
- 
-  Splits PDF books by chapters and write metadata into the generated files. 
-  
-  https://github.com/OpenBookPublishers/epublius
   
   
  
