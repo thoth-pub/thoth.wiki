@@ -26,5 +26,5 @@ OA books in the OAPEN repository are automatically indexed in the [[DOAB]] provi
 
 OAPEN can support embargo periods for books (typically up to 3 months). The book page will be live, including description but the book file(s) cannot be accessed yet. Upon request and for special occasions only OAPEN can manually input a title and its metadata on an exact day to ensure it won't appear in any form online prior to the desired date.
 
-## Publisher Catalog
+## Publisher Records
 The OAPEN catalog can be browsed by publisher [here](https://library.oapen.org/browse?type=publisher).
