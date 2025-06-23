@@ -46,16 +46,6 @@ Individuals authors are not a targeted user group of Thoth. They may manage thei
 
 Authors are also end-users of the metadata provided by Thoth by accessing [[Knowledge Graphs]] and [[Web-Scale Search Engines]] and using any of the [Content Platforms](#content-platforms) to access publications during their research phase.
 
-## Content Consumers
-
-### Human Readers
-
-Thoth is not directly oriented toward human readers. However, the data and much of the metadata stored in it is. We are constantly working with our clients to improve the quality of both, also with regards to the evolving [[Accessibility]] standards of digital objects.
-
-### Nonhuman Readers
-
-With the development of Large Language Models and associated AI technologies, an increasing amount of internet traffic to ebooks is handled by nonhuman readers, also referred to as "bots." As of April 2024, [nearly 50% of internet traffic was caused by bots](https://www.imperva.com/company/press_releases/bots-make-up-half-of-all-internet-traffic-globally/). XML-based data formats such as [[ePub]] are friendlier to nonhuman readers than print-legacy formats such as [[PDF]]. As the database of Thoth is publicly exposed and contains well-structured data in a native [[JSON]] format, it most likely has many nonhuman readers.
-
 ## Content Platforms
 
 Content Platforms usually host both metadata and data (ebook files, and often also cover files). Thoth clients who opt for either of the Thoth Plus packages are able to distribute, besides their metadata, their data to select Content Platforms.
@@ -109,6 +99,16 @@ The following [[Preservation Repositories]] are currently connected to Thoth as 
 * [[Zenodo]]
 * Cambridge University Library "Apollo" Repostory (via [[DSpace]])
 * Loughborough University Library Repository (via [[Figshare]])
+
+## Content Consumers
+
+### Human Readers
+
+Thoth is not directly oriented toward human readers. However, the data and much of the metadata stored in it is, and so are the Content Platforms and Catalogs and Indices listed above. We are constantly working with our clients to improve the quality of both, also with regards to the evolving [[Accessibility]] standards of digital objects.
+
+### Nonhuman Readers
+
+With the development of Large Language Models and associated AI technologies, an increasing amount of internet traffic to ebooks is handled by nonhuman readers, also referred to as "bots." As of April 2024, [nearly 50% of internet traffic was caused by bots](https://www.imperva.com/company/press_releases/bots-make-up-half-of-all-internet-traffic-globally/). XML-based data formats such as [[ePub]] are friendlier to nonhuman readers than print-legacy formats such as [[PDF]]. As the database of Thoth is publicly exposed and contains well-structured data in a native [[JSON]] format, it most likely has many nonhuman readers.
 
 
 
