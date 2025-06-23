@@ -32,7 +32,7 @@ Additionally, Thoth is working with University Libraries in the context of the [
 
 ### Publishers
 
-Thoth is primarily designed as a platform for Content Creators, in particular Open Access Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [Content Platforms](#content-platforms), [Ebook Distributors](#ebook-distributors), and [Catalogs and Indices](#catalogs-and-indices).
+Thoth is primarily designed as a platform for Content Creators, in particular Open Access and Hybrid-Model Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [Content Platforms](#content-platforms) and [Catalogs and Indices](#catalogs-and-indices).
 
 Publishers may use one of the available commercial [[Title Management Platforms]] or [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating collaborating with [[Open Monograph Press]] and [[Janeway]] to improve integration with their in-platform metadata management functionalities.
 
@@ -44,37 +44,47 @@ Individuals authors are not a targeted user group of Thoth. They may manage thei
 
 Authors are also end-users of the metadata provided by Thoth by accessing [[Knowledge Graphs]] and [[Web-Scale Search Engines]] and using any of the [Content Platforms](#content-platforms) to access publications during their research phase.
 
+## Content Consumers
+
+### Human Readers
+
+Thoth is not directly oriented toward human readers. However, the data and much of the metadata stored in it is. We are constantly working with our clients to improve the quality of both, also with regards to the evolving [[Accessibility]] standards of digital objects.
+
+### Nonhuman Readers
+
+With the development of Large Language Models and associated AI technologies, an increasing amount of internet traffic to ebooks is handled by nonhuman readers, also referred to as "bots." As of April 2024, [nearly 50% of internet traffic was caused by bots](https://www.imperva.com/company/press_releases/bots-make-up-half-of-all-internet-traffic-globally/). XML-based data formats such as [[ePub]] are friendlier to nonhuman readers than print-legacy formats such as [[PDF]]. As the database of Thoth is publicly exposed and contains well-structured data in a native [[JSON]] format, it most likely has many nonhuman readers.
+
 ## Content Platforms
 
-### Ebook Aggregators
-
-[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clarke & Ricci 2021](https://doi.org/10.5281/zenodo.4681725)). Thoth currently supports the export of metadata to [[Baobab ebooks]], [[EBSCO eBooks]], [[JSTOR]], [[Project MUSE]], and [[ProQuest Ebook Central]].
+Content Platforms usually host both metadata and data (ebook files, and often also cover files). Thoth clients who opt for either of the Thoth Plus packages are able to distribute, besides their metadata, their data to select Content Platforms.
 
 ### OA Platforms and Repositories
 
 [[OA Platforms and Repositories]] "have no underlying infrastructure for the buying and selling of books, and are intended to host exclusively free or OA content" ([Clarke & Ricci 2021](https://doi.org/10.5281/zenodo.4681725)). Thoth currently supports the export of metadata to [[OAPEN]].
 
-A special category of OA Platforms and Repositories are [[Digital OER Libraries]], which focus mainly on textbooks rather than scholarly publications. 
+### Ebook Aggregators
+
+[[Ebook Aggregators]] "license and consolidate titles from many publishers into one combined database, [… and] often combine OA and paid-access titles for greater discoverability and convenience" ([Clarke & Ricci 2021](https://doi.org/10.5281/zenodo.4681725)). Thoth currently supports the export of metadata to [[Baobab ebooks]], [[EBSCO eBooks]], [[JSTOR]], [[Project MUSE]], and [[ProQuest Ebook Central]].
+
+### Shadow Libraries
+
+[[Shadow Libraries]] are online databases of readily available content that is normally obscured or otherwise not readily accessible. Such content may be inaccessible for a number of reasons, including the use of paywalls, copyright controls, or other barriers to accessibility placed upon the content by its original owners" ([Wikipedia](https://en.wikipedia.org/wiki/Shadow_library)). Thoth currently does not support export of metadata to any of the shadow libraries, as they don't support automated ingest.
 
 ### Consumer Ebook Platforms
 
 [[Consumer Ebook Platforms]] "offer titles for an individual’s use and access, and do not actively support institutional or library integration" ([Clarke & Ricci 2021](https://doi.org/10.5281/zenodo.4681725)). Thoth currently supports the export of metadata to [[Google Play Books]].
 
-### Shadow Libraries
+### Ebook Distributors 
 
-[[Shadow Libraries]] are online databases of readily available content that is normally obscured or otherwise not readily accessible. Such content may be inaccessible for a number of reasons, including the use of paywalls, copyright controls, or other barriers to accessibility placed upon the content by its original owners" ([Wikipedia](https://en.wikipedia.org/wiki/Shadow_library)). Thoth currently does not support export of metadata to any of the shadow libraries.
-
-## Ebook Distributors 
-
-[[Ebook Distributors]] differ from Digital Libraries in the sense that they do not claim to offer a scholarly function, be that to research institutions or to the general public. Distributors repackage and normalize ebook metadata. Most ebook distributors operate some form of monetization scheme, which may not be hospitable to OA books. Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Bookshare]].
+[[Ebook Distributors]] do not claim to offer a scholarly function, be that to research institutions or to the general public. Distributors repackage and normalize ebook metadata. Most ebook distributors operate some form of monetization scheme, which may not be hospitable to OA books. Thoth currently supports the export of metadata to [[OverDrive]] and [[RNIB Bookshare]].
 
 ## Catalogs and Indices
+
+Catalogs and Indices usually only host metadata.
 
 ### Third-party Content Indices 
 
 [[Third-party Content Indices]] are more specialized types of products that promote metadata curation and discovery. Thoth currently supports the export of metadata to [[DOAB]]. 
-
-[[OER Discovery Platforms]] provide similar services for open textbooks.
 
 ### Knowledge Bases
 [[Knowledge Bases]] are library-agnostic global content indices. Thoth currently supports the export of metadata to [[BDSLive]], [[OCLC Knowledge Base]] and [[EBSCO Knowledge Base]].
@@ -87,13 +97,14 @@ A special category of OA Platforms and Repositories are [[Digital OER Libraries]
 
 Citation Indices, such as [[OpenCitations]], provide specific indexing for citations and references.
 
-# Thoth Open Archiving Network
+## Preservation Repositories
 
-The Thoth Open Archiving Network comprises an expanding number of institutional repositories that archive the metadata stored in Thoth and its linked data for long-term preservation purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]] such as [[DSpace]] or [[Figshare]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
+Thoth Plus member additionally have their metadata and data exported to a set of [[Preservation Networks]] under the Thoth Open Archiving Network initiative for long-term preservation purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]] such as [[DSpace]] or [[Figshare]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
 
 The following [[Preservation Repositories]] are currently connected to Thoth as part of the Thoth Open Archiving Network:
 
 * [[Internet Archive]]
+* [[Zenodo]]
 * Cambridge University Library "Apollo" Repostory (via [[DSpace]])
 * Loughborough University Library Repository (via [[Figshare]])
 
