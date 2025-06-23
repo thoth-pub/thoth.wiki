@@ -36,6 +36,8 @@ Thoth is primarily designed as a platform for Content Creators, in particular Op
 
 Publishers may use one of the available commercial [[Title Management Platforms]] or [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating collaborating with [[Open Monograph Press]] and [[Janeway]] to improve integration with their in-platform metadata management functionalities.
 
+OA ebook publishers may also find here a list of [[Useful Tools for Publishers]] developed by Thoth users.
+
 Whereas this wiki focuses on mainly on the digital OA book supply chain, many OA publishers also publish print books via one of the commercial [[Print Book Distributors]].
 
 ### Authors
