@@ -91,7 +91,7 @@ Citation Indices, such as [[OpenCitations]], provide specific indexing for citat
 
 ## Preservation Repositories
 
-Thoth Plus member additionally have their metadata and data exported to a set of [[Preservation Networks]] under the Thoth Open Archiving Network initiative for long-term preservation purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]] such as [[DSpace]] or [[Figshare]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
+Thoth Plus members additionally have their metadata and data exported to a set of [[Preservation Repositories]] under the Thoth Open Archiving Network initiative for long-term archiving purposes. These data and metadata are often preserved in specific [[Data Formats]] and [[Metadata Formats]]. Institutional repositories often operate through one of the available [[Repository Systems]] such as [[DSpace]] or [[Figshare]]. See also our blog posts [here](https://copim.pubpub.org/pub/experimenting-with-repository-workflows-for-archiving-automated-ingest/release/1?readingCollection=78821e91) and [here](https://copim.pubpub.org/pub/automated-archiving-a-case-study/release/3?readingCollection=78821e91). 
 
 The following [[Preservation Repositories]] are currently connected to Thoth as part of the Thoth Open Archiving Network:
 
