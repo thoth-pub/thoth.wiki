@@ -30,9 +30,7 @@ OAPEN can support embargo periods for books (typically up to 3 months). The book
 The OAPEN catalog can be browsed by publisher [here](https://library.oapen.org/browse?type=publisher).
 
 ## Publisher Usage Data
-OAPEN provide a reporting dashboard for publishers based on the COUNTER standard. For further information on what the dashboard provides: https://www.oapen.org/article/9629086-reporting
-
-Learn more in this short [OAPEN dashboard demo video](https://youtu.be/gACD9lTl8To?si=gCDXwuRgdBibRevf).
+OAPEN provide a reporting dashboard for publishers based on the COUNTER standard. Further information on what the dashboard provides [here](https://www.oapen.org/article/9629086-reporting). Learn more in this short [OAPEN dashboard demo video](https://youtu.be/gACD9lTl8To?si=gCDXwuRgdBibRevf).
 
 Thoth Plus publishers will be provided with credentials to [access the dashboard](https://dashboard.oapen.org/login). 
 
