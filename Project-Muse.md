@@ -49,3 +49,4 @@ For more information on submitting Open Access files and metadata, [please refer
 ## Publisher Records
 The records of open access publishers can be filtered out on Project Muse, [here](https://muse.jhu.edu/search?action=oa_browse).
 
+## Publisher Usage Reports
