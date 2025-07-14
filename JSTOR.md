@@ -17,6 +17,6 @@ Publisher records can be browsed on JSTOR by publisher [here](https://www.jstor.
 ## Publisher Usage Reports
 JSTOR provides publishers with usage reports and a self-service dashboard to track and visualize the access and interest in their collections. The dashboard offers insights into content usage, including item requests (views and downloads), user demographics, and more. Reports can be run as one-time downloads or scheduled by date and sent to any email address. 
 
-Further information on what the dashboard provides can be found [here](https://support.stewardship.jstor.org/hc/en-us/articles/4416687526679-Usage-reports-for-shared-collections-on-JSTOR#:~:text=The%20Shared%20Collections%20Usage%20Dashboard,within%20the%20selected%20date%20range.), 
+Further information on what the dashboard provides can be found [here](https://support.stewardship.jstor.org/hc/en-us/articles/4416687526679-Usage-reports-for-shared-collections-on-JSTOR#:~:text=The%20Shared%20Collections%20Usage%20Dashboard,within%20the%20selected%20date%20range.).
 
 Thoth Plus publishers will be provided with credentials to access the [Shared Collections Usage Dashboard](https://www.jstor.org/admin/dashboard/login). Help for accessing and using the dashboard can be found [here](https://support.stewardship.jstor.org/hc/en-us/articles/4416687526679-Usage-reports-for-shared-collections-on-JSTOR#:~:text=The%20Shared%20Collections%20Usage%20Dashboard,within%20the%20selected%20date%20range.).
