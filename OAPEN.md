@@ -31,6 +31,9 @@ The OAPEN catalog can be browsed by publisher [here](https://library.oapen.org/b
 
 ## Publisher Usage Data
 OAPEN provide a reporting dashboard for publishers based on the COUNTER standard. For further information on what the dashboard provides: https://www.oapen.org/article/9629086-reporting
+
 Learn more in this short [OAPEN dashboard demo video](https://youtu.be/gACD9lTl8To?si=gCDXwuRgdBibRevf).
-Thoth Plus publishers, you will be provided with credentials to [access the dashboard](https://dashboard.oapen.org/login). 
+
+Thoth Plus publishers will be provided with credentials to [access the dashboard](https://dashboard.oapen.org/login). 
+
 In addition to the OAPEN dashboard, book analytics are also displayed on each item page using the [OPERAS Metrics widget](https://metrics.operas-eu.org/).
