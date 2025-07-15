@@ -50,3 +50,8 @@ For more information on submitting Open Access files and metadata, [please refer
 The records of open access publishers can be filtered out on Project Muse, [here](https://muse.jhu.edu/search?action=oa_browse).
 
 ## Publisher Usage Reports
+Project MUSE provide a portal where publishers can access documentation, book inventories and usage statistics. Book usage statistics are available in an interactive tool featuring graphics and downloadable reports with filters for resource, country, and institution.
+
+Usage reports are COUNTER-compliant and support the SUSHI (Standardized Usage Statistics Harvesting Initiative) protocol, allowing for automated retrieval of COUNTER usage reports. Statistics for each month are updated and available for downloading by the 14th of the following month. MUSE supports reporting at the consortium level for acquisitions made via consortium purchases or subscriptions. Reports may be obtained in either Excel or XML format, providing subscribing institutions with the flexibility to import their statistics into a variety of tools. Further information on usage statistics can be found [here](https://about.muse.jhu.edu/librarians/counter_stats_information/).
+
+Thoth Plus publishers will be provided with credentials to [access the portal](https://about.muse.jhu.edu/login).
