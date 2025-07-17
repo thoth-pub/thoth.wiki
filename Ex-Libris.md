@@ -9,8 +9,6 @@ The Knowledgebases (Alma, SFX and 360KB products) are used by Ex Libris customer
 
 The CDI indexes more granular metadata (article and chapter records) and serves Ex Libris discovery products (Summon and Primo). 
 
-Ex Libris facilitate discovery but do not host full-text content; full-text content is submitted by Thoth to [ProQuest Ebook Central](https://github.com/thoth-pub/thoth/wiki/ProQuest-Ebook-Central) for access by subscribing institutions. 
-
 Content submission guidelines for the Knowledgebases can be found [here](https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Guides_and_Documentation/Ex_Libris_Knowledgebases%3A_Content_Submission_Guide), and the Central Discovery Index [here](https://knowledge.exlibrisgroup.com/Content/Knowledge_Articles/Summon/Knowledge_Articles/Ex_Libris_Central_Discovery_Index_(CDI)_Content_Submission_Guide).
 
 Thoth Plus publisher collections are submitted to the Knowledgebases and CDI. 
