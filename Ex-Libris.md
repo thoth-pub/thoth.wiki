@@ -1,13 +1,13 @@
 ProQuest's [Ex Libris](https://exlibrisgroup.com) specialises in developing integrated library systems and other library software, partnering with academic libraries globally to enhance the discoverability of content from providers like [Thoth Open Metadata](https://thoth.pub) and individual publishers. 
 
 ## Knowledgebases & Central Discovery Index
-Ex Libris achieve this by managing comprehensive Knowledgebases (for collection and title-level repositories) and a robust [Central Discovery Index](https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Content_in_Ex_Libris_Products/Central_Discovery_Index%3A_Search%2C_find%2C_and_click_to_full_text) (CDI) for granular metadata management. 
+Ex Libris achieve this by managing comprehensive Knowledgebases (for collection and title-level repositories) and a robust Central Discovery Index (CDI) for granular metadata management. 
 
 This enables the seamless discovery of titles and articles for Ex Libris customers. Direct metadata feeds from providers like Thoth, ensure accurate and timely updates for Ex Libris's extensive library community.
 
 The Knowledgebases (implemented through Alma, SFX and 360KB products) are used by Ex Libris customers to manage their subscriptions and holdings and to enable link resolvers to get the end-user from a search result in Ex Libris discovery products (Summon and Primo) to the item’s full text in the provider’s native platform. Once collections are loaded into the Knowledgebases, each subscribing customer then selects and activates the relevant package or cherry-picks the relevant titles. 
 
-The CDI indexes more granular metadata (article and chapter records) and powers Ex Libris discovery products (Summon and Primo) that act as a gateway to academic resources. 
+The [CDI]((https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Content_in_Ex_Libris_Products/Central_Discovery_Index%3A_Search%2C_find%2C_and_click_to_full_text)) indexes more granular metadata (article and chapter records) and powers Ex Libris discovery products (Summon and Primo) that act as a gateway to academic resources. 
 
 Learn more about how Ex Libris products help libraries manage electronic resources [here](https://knowledge.exlibrisgroup.com/Content/For_Content_Providers/Onboarding_Documentation/Using_Ex_Libris_Products_to_Manage_Electronic_Resources_(ERM)).
 
