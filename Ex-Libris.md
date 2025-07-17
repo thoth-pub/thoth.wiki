@@ -8,4 +8,6 @@ Content submission guidelines for the Central Discovery Index can be found [here
 
 [Alma](https://exlibrisgroup.com/products/alma-library-services-platform/) is Ex Libris's library management system. The Alma user interface guide can be found [here](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/010Getting_Started/050Alma_User_Interface_–_General_Information/The_Alma_User_Interface).
 
-## ALMA Community Zone
+The Alma Community Zone (CZ) is a platform that contains shared electronic bibliographic records and authority vocabularies. Bibliographic records in the CZ are enriched from providers (like Thoth) MARC records to a merged record. High quality bibliographic record ensures that the library receive comprehensive discovery options and detailed analytics and collection analysis of library holdings.
+
+The Alma Community Collection list can be found [here](https://copim.pubpub.org/pub/zlhzwo83/draft?access=iapf2ic2). Thoth Open Metadata are currently in the process of adding their publisher collections with an estimated completion date of end of August 2025.
