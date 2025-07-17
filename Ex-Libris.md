@@ -1,13 +1,17 @@
 ProQuest's [Ex Libris](https://exlibrisgroup.com) specialises in developing integrated library systems and other library software, partnering with academic libraries globally to enhance the discoverability of content from providers like [Thoth Open Metadata](https://thoth.pub). 
 
 ## Knowledgebases & Central Discovery Index
-Ex Libris achieve this by managing comprehensive Knowledgebases (for collection and title-level repositories) and a robust [Central Discovery Index](https://knowledge.exlibrisgroup.com/Primo/Content_Corner/Central_Discovery_Index/Documentation_and_Training/Documentation_and_Training_(English)/CDI_-_The_Central_Discovery_Index/010An_Overview_of_the_Ex_Libris_Central_Discovery_Index_(CDI)) (CDI) for granular metadata management.
+Ex Libris achieve this by managing comprehensive Knowledgebases (for collection and title-level repositories) and a robust [Central Discovery Index](https://knowledge.exlibrisgroup.com/Primo/Content_Corner/Central_Discovery_Index/Documentation_and_Training/Documentation_and_Training_(English)/CDI_-_The_Central_Discovery_Index/010An_Overview_of_the_Ex_Libris_Central_Discovery_Index_(CDI)) (CDI) for granular metadata management (articles and chapters) serving Ex Libris discovery products (Summon and Primo).
 
-This enables the seamless discovery of titles and articles for Ex Libris customers. Direct metadata feeds from providers like Thoth, ensure accurate and timely updates for Ex Libris's extensive library community. Ex Libris facilitate discovery but do not host full-text content; full-text content is submitted by Thoth to [ProQuest Ebook Central](https://github.com/thoth-pub/thoth/wiki/ProQuest-Ebook-Central) for access by subscribing institutions. 
+This enables the seamless discovery of titles and articles for Ex Libris customers. Direct metadata feeds from providers like Thoth, ensure accurate and timely updates for Ex Libris's extensive library community.
+
+The Knowledgebases (Alma, SFX and 360KB products) are used by Ex Libris customers to manage their subscriptions and holdings and to enable link resolvers to get the end-user from a search result in Ex Libris discovery products (Summon and Primo) to the item’s full text in the provider’s native platform. Once collections are loaded into the Knowledgebases, each subscribing customer then selects and activates the relevant package or cherry-picks the relevant titles
 
 Content submission guidelines for the Knowledgebases can be found [here](https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Guides_and_Documentation/Ex_Libris_Knowledgebases%3A_Content_Submission_Guide), and the Central Discovery Index [here](https://knowledge.exlibrisgroup.com/Content/Knowledge_Articles/Summon/Knowledge_Articles/Ex_Libris_Central_Discovery_Index_(CDI)_Content_Submission_Guide).
 
 Thoth Plus publisher collections are submitted to the Knowledgebases and CDI. 
+
+Ex Libris facilitate discovery but do not host full-text content; full-text content is submitted by Thoth to [ProQuest Ebook Central](https://github.com/thoth-pub/thoth/wiki/ProQuest-Ebook-Central) for access by subscribing institutions. 
 
 ## Alma for Libraries
 [Alma](https://exlibrisgroup.com/products/alma-library-services-platform/) is Ex Libris's library management system. The Alma user interface guide can be found [here](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/010Getting_Started/050Alma_User_Interface_–_General_Information/The_Alma_User_Interface).
