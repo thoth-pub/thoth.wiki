@@ -1,13 +1,13 @@
-ProQuest's [Ex Libris](https://exlibrisgroup.com) specialises in developing integrated library systems and other library software, partnering with academic libraries globally to enhance the discoverability of content from providers like [Thoth Open Metadata](https://thoth.pub). 
+ProQuest's [Ex Libris](https://exlibrisgroup.com) specialises in developing integrated library systems and other library software, partnering with academic libraries globally to enhance the discoverability of content from providers like [Thoth Open Metadata](https://thoth.pub) and individuals publishers. 
 
 ## Knowledgebases & Central Discovery Index
 Ex Libris achieve this by managing comprehensive Knowledgebases (for collection and title-level repositories) and a robust [Central Discovery Index](https://knowledge.exlibrisgroup.com/Primo/Content_Corner/Central_Discovery_Index/Documentation_and_Training/Documentation_and_Training_(English)/CDI_-_The_Central_Discovery_Index/010An_Overview_of_the_Ex_Libris_Central_Discovery_Index_(CDI)) (CDI) for granular metadata management. 
 
 This enables the seamless discovery of titles and articles for Ex Libris customers. Direct metadata feeds from providers like Thoth, ensure accurate and timely updates for Ex Libris's extensive library community.
 
-The Knowledgebases (Alma, SFX and 360KB products) are used by Ex Libris customers to manage their subscriptions and holdings and to enable link resolvers to get the end-user from a search result in Ex Libris discovery products (Summon and Primo) to the item’s full text in the provider’s native platform. Once collections are loaded into the Knowledgebases, each subscribing customer then selects and activates the relevant package or cherry-picks the relevant titles. 
+The Knowledgebases (implemented through Alma, SFX and 360KB products) are used by Ex Libris customers to manage their subscriptions and holdings and to enable link resolvers to get the end-user from a search result in Ex Libris discovery products (Summon and Primo) to the item’s full text in the provider’s native platform. Once collections are loaded into the Knowledgebases, each subscribing customer then selects and activates the relevant package or cherry-picks the relevant titles. 
 
-The CDI indexes more granular metadata (article and chapter records) and serves Ex Libris discovery products (Summon and Primo). 
+The CDI indexes more granular metadata (article and chapter records) and powers Ex Libris discovery products (Summon and Primo). 
 
 Content submission guidelines for the Knowledgebases can be found [here](https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Guides_and_Documentation/Ex_Libris_Knowledgebases%3A_Content_Submission_Guide), and the CDI [here](https://knowledge.exlibrisgroup.com/Content/Knowledge_Articles/Summon/Knowledge_Articles/Ex_Libris_Central_Discovery_Index_(CDI)_Content_Submission_Guide).
 
