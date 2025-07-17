@@ -5,7 +5,7 @@ Ex Libris achieve this by managing comprehensive Knowledgebases (for collection 
 
 This enables the seamless discovery of titles and articles for Ex Libris customers. Direct metadata feeds from providers like Thoth, ensure accurate and timely updates for Ex Libris's extensive library community. Ex Libris facilitate discovery but do not host full-text content; full-text content is submitted by Thoth to [ProQuest Ebook Central](https://github.com/thoth-pub/thoth/wiki/ProQuest-Ebook-Central) for access by subscribing institutions. 
 
-Content submission guidelines for the Central Discovery Index can be found [here](https://knowledge.exlibrisgroup.com/Content/Knowledge_Articles/Summon/Knowledge_Articles/Ex_Libris_Central_Discovery_Index_(CDI)_Content_Submission_Guide), and the Knowledgebases [here](https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Guides_and_Documentation/Ex_Libris_Knowledgebases%3A_Content_Submission_Guide).
+Content submission guidelines for the Knowledgebases can be found [here](https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Guides_and_Documentation/Ex_Libris_Knowledgebases%3A_Content_Submission_Guide), and the Central Discovery Index [here](https://knowledge.exlibrisgroup.com/Content/Knowledge_Articles/Summon/Knowledge_Articles/Ex_Libris_Central_Discovery_Index_(CDI)_Content_Submission_Guide).
 
 ## Alma for Libraries
 [Alma](https://exlibrisgroup.com/products/alma-library-services-platform/) is Ex Libris's library management system. The Alma user interface guide can be found [here](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/010Getting_Started/050Alma_User_Interface_–_General_Information/The_Alma_User_Interface).
