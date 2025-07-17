@@ -1,6 +1,4 @@
-ProQuest's [ExLibris](https://www.exlibrisgroup.com/) offers a variety of citation index/discovery services to libraries. [Alma](https://exlibrisgroup.com/products/alma-library-services-platform/) is its library management system. 
-
-ProQuest's [Ex Libris](https://exlibrisgroup.com) specialises in developing integrated library systems and other library software, partnering with academic libraries globally to enhance the discoverability of content from providers like Thoth Open Metadata. Ex Libris achieve this by managing comprehensive Knowledgebases (for collection and title-level repositories) and a robust Discovery Index (CDI) for granular metadata management. 
+ProQuest's [Ex Libris](https://exlibrisgroup.com) specialises in developing integrated library systems and other library software, partnering with academic libraries globally to enhance the discoverability of content from providers like Thoth Open Metadata. Ex Libris achieve this by managing comprehensive Knowledgebases (for collection and title-level repositories) and a robust Discovery Index (CDI) for granular metadata management. [Alma](https://exlibrisgroup.com/products/alma-library-services-platform/) is its library management system
 
 This enables the seamless discovery of titles and articles for Ex Libris customers. Ex Libris facilitate discovery but do not host full-text content; full-text content is submitted by Thoth to [ProQuest Ebook Central](https://github.com/thoth-pub/thoth/wiki/ProQuest-Ebook-Central) for access by subscribing institutions. 
 
