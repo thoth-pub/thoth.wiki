@@ -1,4 +1,4 @@
-ProQuest's [Ex Libris](https://exlibrisgroup.com) specialises in developing integrated library systems and other library software, partnering with academic libraries globally to enhance the discoverability of content from providers like [Thoth Open Metadata](https://thoth.pub) and individuals publishers. 
+ProQuest's [Ex Libris](https://exlibrisgroup.com) specialises in developing integrated library systems and other library software, partnering with academic libraries globally to enhance the discoverability of content from providers like [Thoth Open Metadata](https://thoth.pub) and individual publishers. 
 
 ## Knowledgebases & Central Discovery Index
 Ex Libris achieve this by managing comprehensive Knowledgebases (for collection and title-level repositories) and a robust [Central Discovery Index](https://knowledge.exlibrisgroup.com/Primo/Content_Corner/Central_Discovery_Index/Documentation_and_Training/Documentation_and_Training_(English)/CDI_-_The_Central_Discovery_Index/010An_Overview_of_the_Ex_Libris_Central_Discovery_Index_(CDI)) (CDI) for granular metadata management. 
