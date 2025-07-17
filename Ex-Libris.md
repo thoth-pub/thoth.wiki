@@ -6,6 +6,6 @@ Direct metadata feeds from providers like Thoth ensure accurate and timely updat
 
 Content submission guidelines for the Central Discovery Index can be found [here](https://knowledge.exlibrisgroup.com/Content/Knowledge_Articles/Summon/Knowledge_Articles/Ex_Libris_Central_Discovery_Index_(CDI)_Content_Submission_Guide), and the Knowledgebases [here](https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Guides_and_Documentation/Ex_Libris_Knowledgebases%3A_Content_Submission_Guide).
 
-[Alma](https://exlibrisgroup.com/products/alma-library-services-platform/) is Ex Libris's library management system. The ALMA user interface guide can be found [here](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/010Getting_Started/050Alma_User_Interface_–_General_Information/The_Alma_User_Interface).
+[Alma](https://exlibrisgroup.com/products/alma-library-services-platform/) is Ex Libris's library management system. The Alma user interface guide can be found [here](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/010Getting_Started/050Alma_User_Interface_–_General_Information/The_Alma_User_Interface).
 
 ## ALMA Community Zone
