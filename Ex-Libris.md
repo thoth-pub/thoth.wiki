@@ -7,7 +7,7 @@ This enables the seamless discovery of titles and articles for Ex Libris custome
 
 The Knowledgebases (implemented through Alma, SFX and 360KB products) are used by Ex Libris customers to manage their subscriptions and holdings and to enable link resolvers to get the end-user from a search result in Ex Libris discovery products (Summon and Primo) to the item’s full text in the provider’s native platform. Once collections are loaded into the Knowledgebases, each subscribing customer then selects and activates the relevant package or cherry-picks the relevant titles. 
 
-The CDI indexes more granular metadata (article and chapter records) and powers Ex Libris discovery products (Summon and Primo). 
+The CDI indexes more granular metadata (article and chapter records) and powers Ex Libris discovery products (Summon and Primo) that act as a gateway to academic resources. 
 
 Learn more about how Ex Libris products help libraries manage electronic resources [here](https://knowledge.exlibrisgroup.com/Content/For_Content_Providers/Onboarding_Documentation/Using_Ex_Libris_Products_to_Manage_Electronic_Resources_(ERM)).
 
