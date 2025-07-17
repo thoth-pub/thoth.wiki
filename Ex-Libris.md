@@ -9,6 +9,8 @@ The Knowledgebases (implemented through Alma, SFX and 360KB products) are used b
 
 The CDI indexes more granular metadata (article and chapter records) and powers Ex Libris discovery products (Summon and Primo). 
 
+Learn more about how Ex Libris products help libraries manage electronic resources [here](https://knowledge.exlibrisgroup.com/Content/For_Content_Providers/Onboarding_Documentation/Using_Ex_Libris_Products_to_Manage_Electronic_Resources_(ERM)).
+
 Content submission guidelines for the Knowledgebases can be found [here](https://knowledge.exlibrisgroup.com/Cross-Product/Providers_Page/Guides_and_Documentation/Ex_Libris_Knowledgebases%3A_Content_Submission_Guide), and the CDI [here](https://knowledge.exlibrisgroup.com/Content/Knowledge_Articles/Summon/Knowledge_Articles/Ex_Libris_Central_Discovery_Index_(CDI)_Content_Submission_Guide).
 
 Thoth Plus publisher collections are submitted to the Knowledgebases and CDI. 
