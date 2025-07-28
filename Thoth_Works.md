@@ -231,7 +231,9 @@ Examples of general notes: "Previous edition: 2017.", "Links to additional resou
 
 Indicates that the work contains a bibliography or other similar information. In MARC records, it corresponds to field 504.
 
-An example of a bibliography note is: "Includes bibliography (pages 289-321) and index.".
+Example of a bibliography note: 
+"Includes bibliography (pages 289-321) and index."
+"Includes bibliographical references."
 
 ## Table of Content
 
