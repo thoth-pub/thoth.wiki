@@ -1,8 +1,10 @@
-The [Web of Science Core Collection](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/) is a comprehensive research platform, bringing together many different types of content for searching. Journal articles, patents, websites, conference proceedings, Open Access material — all can be accessed through one interface, using a variety of powerful search and analysis tools.
+The [Web of Science](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/) is a comprehensive research platform, bringing together many different types of content for searching. Journal articles, patents, websites, conference proceedings, Open Access material — all can be accessed through one interface, using a variety of powerful search and analysis tools.
+
+[Web of Science Core Collection](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/) can be found within Web of Science. This resource offers access to journal articles in the sciences, social sciences and arts and humanities. Web of Science Core Collection contains over 100 years of valuable research, fully indexed and cross-searchable.
 
 The Web of Science Core Collection has ten indexes containing information gathered from thousands of scholarly journals, books, book series, and conferences. The [Book Citation Index (BKCI)](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/book-citation-index/) is a multidisciplinary index to the literature of the sciences, social sciences, and humanities. Thoth Plus publishers can submit books to the BKCI. 
 
-[Access the database here](https://www.webofknowledge.com/). 
+Subscribing institutions can [access the database here](https://www.webofknowledge.com/). 
 
 ## Book Criteria 
 
