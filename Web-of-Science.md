@@ -3,7 +3,7 @@ Clarivate's [Web of Science Book](https://www.webofknowledge.com/) is a citation
 ## Book Criteria 
 
 * Scholarly books for all subject categories are candidates for selection;   
-* Time span: Publication year equal to 2017 through the present;  
+* Time span: publication year equal to 2017 through the present;  
 * Not accepted: Trade or consumer books, textbooks, atlases, illustration books, photography books, reference books, handbooks, manuals, fiction without commentary, books for a general audience, or books without cited references; 
 * For detailed information on BKCI Evaluation and Selection Criteria, please [see here](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/book-evaluation-process-selection-criteria/ ).
 
