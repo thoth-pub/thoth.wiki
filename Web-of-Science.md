@@ -4,9 +4,9 @@
 
 The Web of Science Core Collection has ten indexes containing information gathered from thousands of scholarly journals, books, book series, and conferences. The [Book Citation Index (BKCI)](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/book-citation-index/) is a multidisciplinary index to the literature of the sciences, social sciences, and humanities. Thoth Plus publishers can submit books to the BKCI. 
 
-Subscribing institutions can [access the database here](https://www.webofknowledge.com/). 
+Subscribing institutions can [access Web of Science here](https://www.webofknowledge.com/). 
 
-## Book Criteria 
+## BCKI Book Criteria 
 
 * Scholarly books for all subject categories are candidates for selection;   
 * Time span: publication year equal to 2017 through the present;  
