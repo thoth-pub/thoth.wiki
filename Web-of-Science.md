@@ -1,6 +1,21 @@
-Clarivate's [Web of Science](https://www.webofknowledge.com/) is a citation index and "research intelligence platform" uses the so-called [Book Citation Index](http://wokinfo.com/products_tools/multidisciplinary/bookcitationindex/) as its index of citation.
+Clarivate's [Web of Science Book](https://www.webofknowledge.com/) is a citation index and "research intelligence platform" uses the so-called [Book Citation Index (BKCI)](http://wokinfo.com/products_tools/multidisciplinary/bookcitationindex/) as its index of citation.
 
-Clarivate was unwilling to share their ingest process with non-member presses.
+## Book Criteria 
+
+* Scholarly books for all subject categories are candidates for selection.   
+* Time span: Publication year equal to 2017 through the present.  
+* Not accepted: Trade or consumer books, textbooks, atlases, illustration books, photography books, reference books, handbooks, manuals, fiction without commentary, books for a general audience, or books without cited references. 
+* For detailed information on BKCI Evaluation and Selection Criteria, please see: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/book-evaluation-process-selection-criteria/ 
+
+## Joining the programme 
+For each new publisher to be considered for a partnership, an evaluation process is undertaken by the BKCI Editorial Team. For Thoth Plus publishers, this connection will be facilitated on behalf of the publisher. 
+
+For consideration publishers must provide:
+* a link to their website; 
+* a short description of the publishing house; 
+* their peer review and editorial policies.
+
+Publishers must have 10-20 titles in their catalogue ready for evaluation. If it is clear that the majority of a publisher’s catalogue and policies do not align with BKCI priorities and/or any of the criteria detailed [here](https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/book-evaluation-process-and-selection-criteria/), a partnership will not be established. Publishers may reapply in the future if subsequent books meet requirements.
 
 ## Publisher Records
 Publisher records on Clarivate's Web of Science Book Citation Index are not public.
