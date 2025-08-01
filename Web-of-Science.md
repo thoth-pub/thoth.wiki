@@ -18,9 +18,9 @@ For consideration publishers must provide:
 Publishers must have 10-20 titles in their catalogue ready for evaluation. If it is clear that the majority of a publisher’s catalogue and policies do not align with BKCI priorities and/or any of the criteria detailed [here](https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/book-evaluation-process-and-selection-criteria/), a partnership will not be established. Publishers may reapply in the future if subsequent books meet requirements.
 
 ## File Delivery
-> Protocol: FTP 
-> Electronic Files: A single pdf file of each book is requested:  Low resolution, web-ready files free of Adobe securities.  
-> Metadata: CSV 
+* Protocol: FTP 
+* Electronic Files: A single pdf file of each book is requested:  Low resolution, web-ready files free of Adobe securities.  
+* Metadata: CSV 
 
 ## Processing
 From submission to inclusion in BKCI, evaluation and processing of books can take 6-12 months. Clarivate state that they receive large volumes of requests for evaluation, resulting in longer evaluation timelines than customers may expect.
