@@ -4,7 +4,7 @@
 
 * File transfer: [[FTP]]
 * Content files: [[EPUB]], [[PDF]]
-* Metadata format: [[ONIX 2.1]], proprietary [[XLSX]] file
+* Metadata format: [[ONIX 2.1]], proprietary [XLSX](https://www.ebsco.com/sites/default/files/acquiadam-assets/EBSCO_MDSS_v19.2.xlsx) file
 
 Signing a full-text contract with EBSCO also appears to include indexation in:
 * [EBSCO Discovery Service](https://www.ebsco.com/publisher-support/discovery)
