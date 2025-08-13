@@ -1,7 +1,7 @@
 [Issue 102](https://github.com/thoth-pub/thoth/issues/102) Issue closed. ONIX 3.0 output for Project MUSE available.
 
 
-[Project Muse](https://muse.jhu.edu/) is an online scholarly library managed by Johns Hopkins University focused on the humanities and social sciences. 
+[Project MUSE](https://muse.jhu.edu/) is an online scholarly library managed by Johns Hopkins University focused on the humanities and social sciences. 
 
 * Preferred metadata format: [[ONIX 3.0]]
 * Other supported formats: [[XLSX]], [[ONIX 2.1]]
