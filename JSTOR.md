@@ -40,4 +40,9 @@ JSTOR provides publishers with usage reports and a self-service dashboard to tra
 
 Further information on what the dashboard provides can be found [here](https://support.stewardship.jstor.org/hc/en-us/articles/4416687526679-Usage-reports-for-shared-collections-on-JSTOR#:~:text=The%20Shared%20Collections%20Usage%20Dashboard,within%20the%20selected%20date%20range.).
 
-Thoth Plus publishers will be provided with credentials to access the [Collections Usage Dashboard](https://www.jstor.org/admin/dashboard/login). Help for accessing and using the dashboard can be found [here](https://support.stewardship.jstor.org/hc/en-us/articles/4416687526679-Usage-reports-for-shared-collections-on-JSTOR#:~:text=The%20Shared%20Collections%20Usage%20Dashboard,within%20the%20selected%20date%20range.).
+Thoth Plus publishers will be provided with credentials to access [Book Publisher Usage Reports](https://www.jstor.org/action/showLogin?redirectUri=%2Fpublisher-reports%2F). Books at JSTOR publisher reports are self-service reports that capture the usage of your books on JSTOR by institution, location, or title. The reporting system enables you to:
+* Schedule reports yourself
+* Choose to request a one-time report or a scheduled report
+* Customize your report to be cumulative or to only contain data from a certain time period
+More info about how to use the reports [here](https://support.publishers.jstor.org/hc/en-us/articles/360043921594-Book-Publisher-Usage-Reports).
+Access Book Publisher Usage Reports reports [here](https://www.jstor.org/publisher-reports/). 
