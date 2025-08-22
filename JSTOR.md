@@ -22,8 +22,6 @@ To ensure that ebooks on JSTOR are consistently accessible to users, JSTOR is pr
 
 For information on best practices for making either a PDF or an EPUB accessible, see [Accessibility Submission Guidelines](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=7ad6ebff47&e=5a50a98659). There are many great resources for making simple changes to your PDF or EPUB workflows to enhance the accessibility of your files.
 
-[Accessibility Submission Guidelines](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=7ad6ebff47&e=5a50a98659)
-
 ## Publisher Records 
 Publisher records can be browsed on JSTOR by publisher [here](https://www.jstor.org/publishers/).
 
