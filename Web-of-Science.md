@@ -25,7 +25,7 @@ Publishers must have 10-20 titles in their catalogue ready for evaluation. If it
 
 ## File Delivery
 * Protocol: FTP 
-* Electronic Files: A single pdf file of each book is requested:  Low resolution, web-ready files free of Adobe securities.  
+* Ebook files: A single pdf file of each book is requested:  Low resolution, web-ready files free of Adobe securities.  
 * Metadata: CSV 
 
 ## Processing
