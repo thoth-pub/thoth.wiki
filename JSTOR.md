@@ -20,7 +20,7 @@ To ensure that ebooks on JSTOR are consistently accessible to users, JSTOR is pr
 
 [Books at JSTOR FAQ for Accessibility Metadata & Files](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=48f5978e85&e=5a50a98659)
 
-For information on best practices for making either a PDF or an EPUB accessible, please visit JSTOR's newly updated support site at the red button below. At this link, there are many great resources for making simple changes to your PDF or EPUB workflows to enhance the accessibility of your files.
+For information on best practices for making either a PDF or an EPUB accessible, see [Accessibility Submission Guidelines](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=7ad6ebff47&e=5a50a98659). There are many great resources for making simple changes to your PDF or EPUB workflows to enhance the accessibility of your files.
 
 [Accessibility Submission Guidelines](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=7ad6ebff47&e=5a50a98659)
 
