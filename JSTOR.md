@@ -11,6 +11,19 @@
 
 JSTOR has provided [submission guidelines](https://cloud.copim.ac.uk/s/f5Z8YKGDakEb8ac) with detailed specs on required metadata fields, as well as a [ONIX 3.0 record](https://cloud.thoth.pub/s/ZwKebNNcQxTMLJi) containing "a bare bones representation of ONIX that we accept—we are also able to process metadata that is more robust, but this file includes all fields that we currently recognize."
 
+## Accessibility
+In support of the [EU Accessibility Act](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=67d54a8c31&e=5a50a98659), to improve accessibility practices for ebooks, JSTOR now hosts EPUBs, which are more inclusive and accessible by design. The goal is to ensure that all of JSTOR's ebooks are available in formats that support users with disabilities and reflect forward-thinking accessibility practices. 
+
+JSTOR will continue to host PDFs (as well as EPUBs) in response to feedback from students, researchers, and faculty that prefer PDFs as a file format. Therefore, they will still require publishers to provide PDFs, but will now accept EPUB versions as well, and encourage publishers to provide them if they are available.
+
+To ensure that ebooks on JSTOR are consistently accessible to users, JSTOR is providing publishers with two options for hosting ebooks: you can send either an accessible PDF on its own, or a standard PDF accompanied by an accessible EPUB.
+
+[Books at JSTOR FAQ for Accessibility Metadata & Files](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=48f5978e85&e=5a50a98659)
+
+For information on best practices for making either a PDF or an EPUB accessible, please visit JSTOR's newly updated support site at the red button below. At this link, there are many great resources for making simple changes to your PDF or EPUB workflows to enhance the accessibility of your files.
+
+[Accessibility Submission Guidelines](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=7ad6ebff47&e=5a50a98659)
+
 ## Publisher Records 
 Publisher records can be browsed on JSTOR by publisher [here](https://www.jstor.org/publishers/).
 
