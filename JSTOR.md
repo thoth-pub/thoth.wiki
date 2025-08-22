@@ -11,6 +11,14 @@
 
 JSTOR has provided [submission guidelines](https://cloud.copim.ac.uk/s/f5Z8YKGDakEb8ac) with detailed specs on required metadata fields, as well as a [ONIX 3.0 record](https://cloud.thoth.pub/s/ZwKebNNcQxTMLJi) containing "a bare bones representation of ONIX that we accept—we are also able to process metadata that is more robust, but this file includes all fields that we currently recognize."
 
+## Joining the programme
+More information for book publishers [here](https://support.publishers.jstor.org/hc/en-us/sections/360009367054-Book-Publishers) and how to submit content to JSTOR for Editorial Review [here](https://support.publishers.jstor.org/hc/en-us/articles/360048737094-Submitting-Content-to-JSTOR-for-Editorial-Review). 
+
+For Thoth Plus publishers: 
+* Editorial Review: Thoth will facilitate review of the press by the JSTOR editors. The review will make sure the press is a good fit for the books programme per their [editorial guidelines](https://support.publishers.jstor.org/hc/en-us/articles/360048737094-Submitting-Content-to-JSTOR-for-Editorial-Review). 
+* OA-only publisher distribution: Thoth can act as full agent on behalf of the publisher in the OA books programme on JSTOR, managing the publisher's account. 
+* Hybrid publisher distribution: If a publisher also wishes to submit other content to JSTOR, Thoth can be granted co-access to the publisher's JSTOR account. Thoth will deliver OA files and the publisher can continue to deliver other content. The publisher will remain in control of their JSTOR account. 
+
 ## Accessibility
 In support of the [EU Accessibility Act](https://ithaka.us7.list-manage.com/track/click?u=0f85d988b227aeea9acbfd8a6&id=67d54a8c31&e=5a50a98659), to improve accessibility practices for ebooks, JSTOR now hosts EPUBs, which are more inclusive and accessible by design. The goal is to ensure that all of JSTOR's ebooks are available in formats that support users with disabilities and reflect forward-thinking accessibility practices. 
 
