@@ -12,6 +12,6 @@ Conversion toolkit to/from MARCXML: https://www.loc.gov/standards/marcxml/
 ## Accessibility
 
 MARC 21 has formats for the following five types of data: Bibliographic Format, Authority Format, Holdings Format, Community Format, and Classification Data Format.
-Within the Bibliographic Format, there are specific fields to include accessibility metadata: 
-[341 - Accessibility Content](https://www.loc.gov/marc/bibliographic/bd341.html)
+Within the Bibliographic Format, there are specific fields to include accessibility metadata:<br> 
+[341 - Accessibility Content](https://www.loc.gov/marc/bibliographic/bd341.html)<br> 
 [532 - Accessibility Note](https://www.loc.gov/marc/bibliographic/bd532.html)
