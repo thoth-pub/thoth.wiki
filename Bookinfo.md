@@ -1,0 +1,1 @@
+[Bookinfo](https://bookinfo.com.br/quem-somos) is a Brazil-based commercial book aggregator active in Latin America.
