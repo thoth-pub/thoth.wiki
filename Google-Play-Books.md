@@ -2,6 +2,10 @@
 
 [Google Play Books](https://play.google.com/books/publish/), formerly Google Ebooks, is the ebook distribution platform of Google. 
 
+OCLC WorldCat is the world's largest library catalog, a cooperative database created and maintained by tens of thousands of libraries globally. It contains a comprehensive list of library collections, including not just books but also digital media, historic documents, and unique items. It can be searched by the general public on WorldCat.org to find out what libraries hold specific items and where to find them.
+
+As part of Thoth Plus dissemination services, Thoth will act on behalf of publishers to provide an automated way of submitting book metadata records to [OCLC Knowledgebase](https://help.oclc.org/Metadata_Services/WorldShare_Collection_Manager/WorldCat_knowledge_base_data_updates/Collections_available_in_the_WorldCat_knowledge_base) into the Thoth Open Metadata Collection.
+
 [ONIX 3.0 Submission specifications](https://support.google.com/books/partner/answer/6374180)
 * File transfer: online interface
 * Cover file: [[JPEG]] (150dpi)
