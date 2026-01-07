@@ -247,6 +247,10 @@ Table of content of the work.
 
 This section allows the addition of a related Work, such as a Book Chapter to an Edited book. Start by searching for an existing Related Work, and if it does not exist in that list, create a new entry.
 
+👀 _Note_: chapter-level records look the same as book-level records and will carry some data across to pre-populate fields. If you are adding chapters to Open Access books to be distributed via Thoth, the chapter-level records must include:
+* license
+* landing page url 
+
 ### Relation Type
 
 `Recommended`
