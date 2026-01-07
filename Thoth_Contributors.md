@@ -29,7 +29,7 @@ The full, serialized name of the contributor. Serialization is often culturally 
 
 ## ORCID
 
-The contributor's [[ORCID]] number.
+The contributor's [[ORCiD]] number.
 
 ## Website
 
