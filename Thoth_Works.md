@@ -273,7 +273,9 @@ Integer determining the order in which Related Works are listed, start with `1`.
 
 `Recommended if Related Work has been added`
 
-Contributors need to first be recorded in a dedicated [[Contributor|Thoth_Contributors]] record. Once this has been done, come back to this view and use the searchbar to find a [[Contributor|Thoth_Contributors]]. The **Contributor's Given Name**, **Contributor's Family Name**, and **Contributor's Full Name** are bein pulled from the [[Contributor|Thoth_Contributors]] record. 
+Contributors need to first be recorded in a dedicated [[Contributor|Thoth_Contributors]] record, available via the main interface dashboard or sidebar menu. The Contributors page will display the contributors all users have access to. In the Thoth backend, Contributor details are shared across all publishers using Thoth to avoid duplication of entries e.g. when authors have published with multiple publishers. If you can't find your Contributor in the Thoth database already, add a new one, and ideally, also include their [ORCiD](https://orcid.org/).
+
+Once this has been done, come back to the book- or chapter-level view and use the searchbar to find a [[Contributor|Thoth_Contributors]]. The **Contributor' via the s Given Name**, **Contributor's Family Name**, and **Contributor's Full Name** are being pulled from the [[Contributor|Thoth_Contributors]] record. 
 
 👀 _Note_: Once the Contributor record has been loaded, it is possible to edit this entry to reflect the contributor's choice of name at the point of publication. To provide an example, a Contributor with full name of John W. H. Smith _could_ choose to be credited as John Smith. The Thoth database will store this variation together with a link to the central [[Contributor|Thoth_Contributors]] record.
 
@@ -303,7 +305,7 @@ In case the `Work` is an `Edited Book`, **do _not_ add chapter contributors as A
 
 `Recommended` 
 
-The biography of the contributor at the time of contribution.
+If you have the detail available, add the biography of the contributor at the time of contribution.
 
 ### Main 
 
