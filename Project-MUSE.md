@@ -35,6 +35,7 @@ Regardless of format, the following fields are required for a metadata feed to s
 * Bookmark each section of the ebook PDF, including the Cover, Front Matter, TOC, Chapters, and Back Matter.
 * Prepare the cover image file (JPEG, GIF, or PNG) for submission with the ebook PDF and name it with the same eISBN as the book PDF. (Do not submit the cover as a PDF. It will overwrite your book PDF.)
 * Submit the book PDF and the cover image file using the Project MUSE book uploader.
+* While Project MUSE is processing a book, publishers have access to their inventories to check progress. 
 
 ## Preparing and Submitting Book EPUB Files
 
@@ -43,6 +44,8 @@ Project MUSE accepts EPUB 3 files, which are converted to HTML 5 and served to u
 Once the EPUB 3 file has been formatted correctly, name the file after the book’s ISBN-13 (ie. 9780000000000.epub). This allows it to be easily matched with the corresponding metadata in our database.
 
 Submit the EPUB, along with the cover JPEG and PDF, using the Project MUSE book uploader or via your established DAM vendor channel.
+
+While Project MUSE is processing a book, publishers have access to their inventories to check progress. 
 
 For more information on submitting Open Access files and metadata, [please refer to these detailed instructions](https://about.muse.jhu.edu/pub/docs/oa-books-instructions).
 
