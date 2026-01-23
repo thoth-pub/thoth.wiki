@@ -1,0 +1,5 @@
+[Peer Review Information Service for Monographs](https://doabooks.org/en/publishers/prism) (PRISM) is a descriptive set of metadata fields that has been developed via [OPERAS](https://www.operas-eu.org/services/).
+
+To operationalise documentation of publishers’ peer review practices, DOAB has integrated PRISM as an optional data set in its catalogue.
+
+As part of Thoth Open Metadata’s close collaboration with OAPEN and DOAB via the [Trusted Platform Network](https://doabooks.org/en/publishers/doab-trusted-platform-network), the team is currently scoping the implementation of dedicated PRISM metadata fields in the Thoth metadata schema, which could then directly be submitted to DOAB as part of the general book registration process. This is part of a larger development package to facilitate a more automated, direct metadata exchange between OAPEN, DOAB, and Thoth, by streamlining data submission to OAPEN’s DSpace repository via the [SWORD](https://en.wikipedia.org/wiki/SWORD_(protocol)) protocol.
