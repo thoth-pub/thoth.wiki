@@ -19,10 +19,10 @@ The catalog of Google Books can be searched by publisher via their [Advanced Sea
 ## Usage Reports for Publishers
 Analytics and reports can be accessed by logging into the [Google Play Books Partner Centre](https://play.google.com/books/publish/u/0/).  
 
-You can [find several reports](https://support.google.com/books/partner/answer/9266485?hl=en&ref_topic=3324029&sjid=10289657782552041467-EU) about your sales, transactions, and traffic in the Partner Center:
+You can [find several reports](https://support.google.com/books/partner/answer/9266485?hl=en&ref_topic=3324029&sjid=10289657782552041467-EU) about your sales, transactions, and traffic:
 * Google Play Earnings Reports: Information about your monthly earnings with Google Play.
 * Sales summary reports: Net sales grouped by book and country.
 * Sales transactions reports: Details for each transaction.
 * Google Books preview traffic reports: Page views and visits on Google Books.
 
-You can find insights about your account, sales, and earnings in the Partner Center. [How to review analytics in the Partner Centre.](https://support.google.com/books/partner/answer/10311066?hl=en&sjid=1327727980776368230-EU)
+You can also find insights about your account, sales, and earnings. [How to review analytics in the Partner Centre.](https://support.google.com/books/partner/answer/10311066?hl=en&sjid=1327727980776368230-EU)
