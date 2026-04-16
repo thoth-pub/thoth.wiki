@@ -32,4 +32,4 @@ Publishers must have 10-20 titles in their catalogue ready for evaluation. If it
 From submission to inclusion in BKCI, evaluation and processing of books can take 6-12 months. Clarivate state that they receive large volumes of requests for evaluation, resulting in longer evaluation timelines than customers may expect.
 
 ## Publisher Records
-Publisher records on Clarivate's Web of Science Book Citation Index are not public but the list of available publisher collections can be [viewed here](http://wokinfo.com/mbl/publishers/). The 'Master Book List' can be [viewed here](http://wokinfo.com/mbl/?utm_source=false&utm_medium=false&utm_campaign=false). 
+Publisher records on Clarivate's Web of Science Book Citation Index are not public.
