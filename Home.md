@@ -34,7 +34,7 @@ Additionally, Thoth is working with University Libraries in the context of the [
 
 Thoth is primarily designed as a platform for Content Creators, in particular Open Access and Hybrid-Model Publishers. Thoth provides integrated services for the maintenance, management, and dissemination of metadata records in a wide variety of [[Metadata Formats]] to a large selection of [Content Platforms](#content-platforms) and [Catalogs and Indices](#catalogs-and-indices).
 
-Publishers may use one of the available commercial [[Title Management Platforms]] or [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating collaborating with [[Open Monograph Press]] and [[Janeway]] to improve integration with their in-platform metadata management functionalities.
+Publishers may use one of the available commercial [[Title Management Platforms]] or [[Publishing Platforms]], which allow authors, editors, and publishers to collaborate in a digital, in-browser environment. Thoth is currently collaborating with [[Open Monograph Press]], [[Pressbooks]], and [[Janeway]] to improve integration with their in-platform metadata management functionalities.
 
 OA ebook publishers may also find here a list of [[Useful Tools for Publishers]] developed by Thoth users.
 
